@@ -428,17 +428,17 @@ const Navbar = () => {
                     onClick={() => setOpenDropdown((prev) => (prev === link.name ? null : link.name))}
                     aria-expanded={isDropdownOpen}
                     aria-haspopup="true"
-                    className={`px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 cursor-pointer ${
+                    className={`group px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 cursor-pointer ${
                       isActive
                         ? "bg-[#76248a] text-white shadow-xs scale-105"
-                        : "text-gray-700 hover:text-white hover:bg-gray-100 hover:scale-105 active:scale-95"
+                        : "text-gray-700 hover:text-[#76248a] hover:bg-gray-100 hover:scale-105 active:scale-95"
                     }`}
                   >
                     <span>{link.name}</span>
                     <i
                       className={`fa-solid fa-chevron-down text-[9px] transition-transform duration-200 ${
                         isDropdownOpen ? "rotate-180" : ""
-                      } ${isActive ? "text-white" : "text-gray-400 group-hover:text-white"}`}
+                      } ${isActive ? "text-white" : "text-gray-400 group-hover:text-[#76248a]"}`}
                     ></i>
                   </button>
 
@@ -461,9 +461,9 @@ const Navbar = () => {
                           <i
                             className={`${
                               isCareServices ? "fa-solid fa-hand-holding-heart" : "fa-solid fa-users"
-                            } text-white text-xs`}
+                            } text-[#76248a] text-xs`}
                           ></i>
-                          <span className="text-[11px] font-extrabold uppercase tracking-wider text-white">
+                          <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#76248a]">
                             {isCareServices ? "Care Services Directory" : "About Akirapa"}
                           </span>
                         </div>
@@ -500,15 +500,15 @@ const Navbar = () => {
                               onClick={() => setOpenDropdown(null)}
                               className={`group/sub flex items-center gap-2.5 p-2 rounded-xl transition-all duration-200 ${
                                 isSubActive
-                                  ? "bg-purple-50 text-white font-bold"
-                                  : "text-gray-700 hover:text-white hover:bg-gray-50"
+                                  ? "bg-purple-50 text-[#76248a] font-bold"
+                                  : "text-gray-700 hover:text-[#76248a] hover:bg-gray-50"
                               }`}
                             >
                               <div
                                 className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200 ${
                                   isSubActive
                                     ? "bg-[#76248a] text-white shadow-xs"
-                                    : "bg-purple-50 text-white group-hover/sub:bg-[#76248a] group-hover/sub:text-white"
+                                    : "bg-purple-50 text-[#76248a] group-hover/sub:bg-[#76248a] group-hover/sub:text-white"
                                 }`}
                               >
                                 <i className={`${sub.icon} text-xs`}></i>
@@ -519,7 +519,7 @@ const Navbar = () => {
                                     {sub.name}
                                   </span>
                                   {isSubActive && (
-                                    <i className="fa-solid fa-check text-[10px] text-white shrink-0 ml-1"></i>
+                                    <i className="fa-solid fa-check text-[10px] text-[#76248a] shrink-0 ml-1"></i>
                                   )}
                                 </div>
                                 <p className="text-[11px] text-gray-500 font-normal leading-tight line-clamp-1 group-hover/sub:text-gray-600">
@@ -540,7 +540,7 @@ const Navbar = () => {
                           <Link
                             to="/contact"
                             onClick={() => setOpenDropdown(null)}
-                            className="text-white hover:text-[#561868] font-bold text-[11px] underline flex items-center gap-1"
+                            className="text-[#76248a] hover:text-[#561868] font-bold text-[11px] underline flex items-center gap-1"
                           >
                             <span>Free Assessment</span>
                             <i className="fa-solid fa-chevron-right text-[8px]"></i>
@@ -562,10 +562,10 @@ const Navbar = () => {
                     ? "bg-[#76248a] text-white shadow-xs scale-105"
                     : isAkiVault
                     ? "bg-[#76248a] hover:bg-[#561868] text-white shadow-xs hover:scale-105 active:scale-95"
-                    : "text-gray-700 hover:text-white hover:bg-gray-100 hover:scale-105 active:scale-95"
+                    : "text-gray-700 hover:text-[#76248a] hover:bg-gray-100 hover:scale-105 active:scale-95"
                 }`}
               >
-                {isAkiVault && <i className="fa-solid fa-shield-halved text-xs text-white"></i>}
+                {isAkiVault && <i className="fa-solid fa-shield-halved text-xs text-[#40ddd3]"></i>}
                 <span>{link.name}</span>
               </Link>
             );
@@ -579,7 +579,7 @@ const Navbar = () => {
           <div className="flex flex-col gap-1.5">
             {/* Quick CTA Buttons */}
             <div className="grid grid-cols-2 gap-2 mb-3">
-              <Button variant="outline" asChild className="w-full h-11 border-2 border-[#76248a] text-white font-bold rounded-xl text-xs active:scale-95">
+              <Button variant="outline" asChild className="w-full h-11 border-2 border-[#76248a] text-[#76248a] font-bold rounded-xl text-xs active:scale-95">
                 <Link to="/pricing" onClick={() => setIsOpen(false)}>
                   Pricing &amp; Rates
                 </Link>
@@ -606,7 +606,7 @@ const Navbar = () => {
                       className={`px-4 py-3 rounded-xl text-base font-bold transition-all duration-200 flex items-center justify-between ${
                         isActive
                           ? "bg-[#76248a] text-white shadow-sm"
-                          : "text-gray-700 hover:text-white hover:bg-gray-100"
+                          : "text-gray-700 hover:text-[#76248a] hover:bg-gray-100"
                       }`}
                     >
                       <span className="flex items-center gap-2">
@@ -620,7 +620,7 @@ const Navbar = () => {
                       <i
                         className={`fa-solid fa-chevron-down text-xs transition-transform duration-200 ${
                           isMenuOpen ? "rotate-180" : ""
-                        } ${isActive ? "text-white" : "text-gray-400"}`}
+                        } ${isActive ? "text-[#40ddd3]" : "text-gray-400"}`}
                       ></i>
                     </button>
 
@@ -639,18 +639,18 @@ const Navbar = () => {
                               className={`px-3 py-2.5 rounded-lg text-sm font-bold transition-all duration-150 flex items-center justify-between ${
                                 isSubActive
                                   ? "bg-[#76248a] text-white shadow-xs"
-                                  : "text-gray-700 hover:text-white hover:bg-white"
+                                  : "text-gray-700 hover:text-[#76248a] hover:bg-white"
                               }`}
                             >
                               <span className="flex items-center gap-2.5">
                                 <i
                                   className={`${sub.icon} text-xs ${
-                                    isSubActive ? "text-white" : "text-white"
+                                    isSubActive ? "text-[#40ddd3]" : "text-[#76248a]"
                                   }`}
                                 ></i>
                                 <span>{sub.name}</span>
                               </span>
-                              {isSubActive && <i className="fa-solid fa-check text-xs text-white"></i>}
+                              {isSubActive && <i className="fa-solid fa-check text-xs text-[#40ddd3]"></i>}
                             </Link>
                           );
                         })}
@@ -670,32 +670,32 @@ const Navbar = () => {
                       ? "bg-[#76248a] text-white shadow-sm"
                       : isAkiVault
                       ? "bg-[#76248a] hover:bg-[#561868] text-white shadow-sm"
-                      : "text-gray-700 hover:text-white hover:bg-gray-100"
+                      : "text-gray-700 hover:text-[#76248a] hover:bg-gray-100"
                   }`}
                 >
                   <span className="flex items-center gap-2">
-                    {isAkiVault && <i className="fa-solid fa-shield-halved text-sm text-white"></i>}
+                    {isAkiVault && <i className="fa-solid fa-shield-halved text-sm text-[#40ddd3]"></i>}
                     {link.name}
                   </span>
-                  {isActive && <i className="fa-solid fa-check text-xs text-white"></i>}
+                  {isActive && <i className="fa-solid fa-check text-xs text-[#40ddd3]"></i>}
                 </Link>
               );
             })}
 
             {/* Contact Info + Social */}
             <div className="px-4 py-3 border-t border-gray-100 mt-2 space-y-2.5 text-sm text-gray-600 bg-gray-50/70 rounded-2xl">
-              <div className="flex items-center gap-2 font-bold text-white">
-                <i className="fa-solid fa-phone text-white"></i>
+              <div className="flex items-center gap-2 font-bold text-[#76248a]">
+                <i className="fa-solid fa-phone text-[#76248a]"></i>
                 <a href="tel:+17812269910" className="hover:underline">
                   24/7 Helpline: +1 781-226-9910
                 </a>
               </div>
               <div className="flex items-center gap-2 text-xs text-gray-600">
-                <i className="fa-solid fa-envelope text-white"></i>
+                <i className="fa-solid fa-envelope text-[#76248a]"></i>
                 <span>info@akirapahomecareus.com</span>
               </div>
               <div className="flex items-center gap-2 text-xs text-gray-600">
-                <i className="fa-solid fa-location-dot text-white"></i>
+                <i className="fa-solid fa-location-dot text-[#76248a]"></i>
                 <span>281 Cambridge Street, Burlington, MA</span>
               </div>
               <div className="flex items-center gap-3 pt-2">
