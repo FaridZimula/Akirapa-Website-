@@ -5,6 +5,8 @@ import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
+import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
+import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 export default function LocationDetail() {
   const { slug } = useParams<{ slug: string }>();
@@ -85,7 +87,7 @@ export default function LocationDetail() {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden">
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 christmas-hero-gradient text-white overflow-hidden border-b border-[#d4af37]/35">
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/CARE GIVER  (4).jpg"
@@ -94,9 +96,12 @@ export default function LocationDetail() {
             loading="eager"
             fetchPriority="high"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#76248a]/95 via-[#76248a]/85 to-[#561868]/95" />
-          <div className="absolute -top-10 -right-10 w-80 h-80 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#431052]/95 via-[#76248a]/82 to-[#14533c]/92" />
+          <div className="absolute -top-10 -right-10 w-80 h-80 rounded-full bg-[#f3d98b]/20 blur-3xl pointer-events-none" />
         </div>
+        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
+        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
+        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
           <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
@@ -157,14 +162,14 @@ export default function LocationDetail() {
             <p className="text-gray-700 text-base sm:text-lg leading-relaxed">
               {locationData.fullOverview}
             </p>
-            <div className="p-6 rounded-2xl bg-purple-50/70 border border-[#76248a]/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div className="p-6 rounded-2xl bg-gradient-to-r from-purple-50/80 via-[#fdfbf7] to-amber-50/40 border border-[#d4af37]/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
                 <h3 className="text-base font-bold text-[#76248a]">Zip Codes Served in {locationData.cityName}:</h3>
                 <p className="text-sm text-gray-700 font-semibold mt-1">
                   {locationData.zipCodes.join(", ")}
                 </p>
               </div>
-              <Button asChild className="bg-[#76248a] hover:bg-[#561868] text-white font-bold rounded-xl text-xs sm:text-sm">
+              <Button asChild className="bg-gradient-to-r from-[#76248a] to-[#561868] hover:from-[#561868] hover:to-[#14533c] text-white font-bold rounded-xl text-xs sm:text-sm">
                 <Link to="/pricing">Explore Care Plans &amp; Options</Link>
               </Button>
             </div>
@@ -173,7 +178,7 @@ export default function LocationDetail() {
           {/* Popular Services in This Location */}
           <div className="max-w-5xl mx-auto space-y-8">
             <div className="text-center space-y-2">
-              <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider bg-purple-50 px-3 py-1 rounded-full inline-block">
+              <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider bg-purple-50 border border-[#d4af37]/30 px-3 py-1 rounded-full inline-block">
                 Tailored Clinical Solutions
               </span>
               <h2 className="text-2xl sm:text-3xl font-black text-gray-900">
@@ -185,19 +190,19 @@ export default function LocationDetail() {
               {locationData.popularServices.map((service, idx) => (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl bg-white border border-gray-200 hover:border-[#76248a]/40 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+                  className="p-6 rounded-2xl christmas-card-frost border flex flex-col justify-between"
                 >
                   <div className="space-y-3">
-                    <div className="w-10 h-10 rounded-xl bg-purple-50 text-[#76248a] flex items-center justify-center font-bold">
+                    <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#76248a] to-[#14533c] text-[#f3d98b] flex items-center justify-center font-bold ring-1 ring-[#f3d98b]/40">
                       <i className="fa-solid fa-heart-pulse text-base"></i>
                     </div>
                     <h3 className="text-lg font-bold text-gray-900">{service.title}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed">{service.description}</p>
                   </div>
-                  <div className="pt-4 mt-4 border-t border-gray-100">
+                  <div className="pt-4 mt-4 border-t border-[#d4af37]/20">
                     <Link
                       to={`/services/${service.slug}`}
-                      className="text-xs font-bold text-[#76248a] hover:text-[#561868] inline-flex items-center gap-1.5"
+                      className="text-xs font-bold text-[#76248a] hover:text-[#14533c] inline-flex items-center gap-1.5"
                     >
                       <span>Explore {service.title}</span>
                       <i className="fa-solid fa-arrow-right text-[10px]"></i>
@@ -296,7 +301,10 @@ export default function LocationDetail() {
           </div>
 
           {/* Call to Action Banner */}
-          <div className="bg-gradient-to-r from-[#561868] to-[#76248a] rounded-3xl p-8 sm:p-12 text-white text-center max-w-4xl mx-auto space-y-6 shadow-xl">
+          <div className="christmas-luxury-panel rounded-3xl p-8 sm:p-12 text-white text-center max-w-4xl mx-auto space-y-6 relative overflow-hidden">
+            <FairyLightsStrand className="absolute top-0 inset-x-0 opacity-85" />
+            <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
+            <FestiveCornerFlourish position="bottom-left" variant="frost" className="opacity-20" />
             <h2 className="text-2xl sm:text-3xl font-black">
               Ready to Discuss Care for Your Loved One in {locationData.cityName}?
             </h2>

@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { useToast } from "@/hooks/use-toast";
+import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
+import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 export const CareQuoteCalculator: React.FC = () => {
   const { toast } = useToast();
@@ -47,7 +49,11 @@ export const CareQuoteCalculator: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#76248a] rounded-3xl p-5 sm:p-8 md:p-12 lg:p-14 shadow-2xl text-white relative overflow-hidden border border-white/20 card-hover-pro card-shine">
+    <div className="christmas-luxury-panel rounded-3xl p-5 sm:p-8 md:p-12 lg:p-14 text-white relative overflow-hidden card-hover-pro card-shine">
+      <div className="absolute inset-0 christmas-snow-pattern opacity-20 pointer-events-none" />
+      <FairyLightsStrand className="absolute top-0 inset-x-0 opacity-80" />
+      <FestiveCornerFlourish position="top-left" variant="gold" className="opacity-25" />
+      <FestiveCornerFlourish position="bottom-right" variant="frost" className="opacity-25" />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
         
         {/* Left Column - Heading & Call to Action text */}

@@ -654,6 +654,122 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+    .christmas-snowfall {
+      display: none !important;
+    }
+  }
+
+  /* =========================================================
+     Premium Christmas & Winter Luxury UI/UX System
+     Palette: Royal Plum (#76248a) + Champagne Gold (#d4af37)
+              + Winter Evergreen (#14533c) + Frost Cyan (#40ddd3)
+     ========================================================= */
+
+  @keyframes snowDrift {
+    0% {
+      transform: translate3d(0, -8vh, 0) rotate(0deg);
+      opacity: 0;
+    }
+    10% {
+      opacity: var(--snow-opacity, 0.5);
+    }
+    50% {
+      transform: translate3d(var(--snow-sway, 18px), 52vh, 0) rotate(180deg);
+    }
+    90% {
+      opacity: var(--snow-opacity, 0.5);
+    }
+    100% {
+      transform: translate3d(calc(var(--snow-sway, 18px) * -0.5), 108vh, 0) rotate(360deg);
+      opacity: 0;
+    }
+  }
+
+  .animate-snow-drift {
+    animation: snowDrift var(--snow-duration, 16s) linear infinite;
+    animation-delay: var(--snow-delay, 0s);
+    will-change: transform, opacity;
+  }
+
+  @keyframes fairyTwinkle {
+    0%, 100% {
+      opacity: 0.45;
+      transform: scale(0.92);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.18);
+    }
+  }
+
+  .animate-fairy-twinkle {
+    animation: fairyTwinkle 2.8s ease-in-out infinite;
+  }
+
+  @keyframes goldShimmer {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .christmas-gold-divider {
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(212, 175, 55, 0.35) 15%,
+      rgba(243, 217, 139, 0.9) 50%,
+      rgba(212, 175, 55, 0.35) 85%,
+      transparent 100%
+    );
+  }
+
+  .christmas-hero-gradient {
+    background: linear-gradient(135deg, #431052 0%, #76248a 48%, #164937 100%);
+  }
+
+  .christmas-card-frost {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(253, 251, 247, 0.96) 100%);
+    border-color: rgba(212, 175, 55, 0.25);
+    box-shadow: 0 10px 30px -10px rgba(74, 18, 89, 0.1), 0 4px 12px -4px rgba(212, 175, 55, 0.08);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.3s ease;
+  }
+
+  .christmas-card-frost:hover {
+    transform: translateY(-4px);
+    border-color: rgba(212, 175, 55, 0.55);
+    box-shadow: 0 20px 38px -10px rgba(74, 18, 89, 0.16), 0 0 24px -4px rgba(212, 175, 55, 0.18);
+  }
+
+  .christmas-luxury-panel {
+    background: linear-gradient(135deg, #4e1460 0%, #6d1f80 52%, #134a36 100%);
+    border: 1px solid rgba(243, 217, 139, 0.35);
+    box-shadow: 0 20px 45px -12px rgba(42, 8, 54, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+
+  .christmas-evergreen-panel {
+    background: linear-gradient(145deg, #0f3d2e 0%, #16523d 55%, #1d644b 100%);
+    border: 1px solid rgba(243, 217, 139, 0.3);
+    box-shadow: 0 20px 45px -12px rgba(11, 53, 38, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  }
+
+  .christmas-snow-pattern {
+    background-image: radial-gradient(rgba(243, 217, 139, 0.22) 1px, transparent 1px),
+                      radial-gradient(rgba(64, 221, 211, 0.16) 1px, transparent 1px);
+    background-size: 32px 32px, 48px 48px;
+    background-position: 0 0, 16px 16px;
+  }
+
+  .christmas-gold-ring {
+    box-shadow: 0 0 0 2px rgba(243, 217, 139, 0.65), 0 8px 24px -4px rgba(212, 175, 55, 0.35);
   }
 }
 

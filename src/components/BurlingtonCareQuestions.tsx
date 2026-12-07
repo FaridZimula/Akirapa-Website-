@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
+import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
 
 interface BurlingtonCareQuestionsProps {
   className?: string;
@@ -96,8 +97,10 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
   ];
 
   return (
-    <section className={`py-12 bg-white rounded-3xl border border-gray-100 shadow-sm p-6 sm:p-10 ${className}`}>
-      <div className="max-w-4xl mx-auto">
+    <section className={`py-12 christmas-card-frost rounded-3xl border border-[#d4af37]/30 shadow-md p-6 sm:p-10 relative overflow-hidden ${className}`}>
+      <FestiveCornerFlourish position="top-right" variant="evergreen" className="opacity-20" />
+      <FestiveCornerFlourish position="bottom-left" variant="gold" className="opacity-25" />
+      <div className="max-w-4xl mx-auto relative z-10">
         <div className="text-center space-y-3 mb-10">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
             Key Questions Every Family Asks in Burlington
@@ -111,15 +114,15 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
           {questions.map((item) => (
             <div
               key={item.id}
-              className="bg-gray-50/80 rounded-2xl p-6 border border-gray-200/70 hover:border-[#76248a]/30 transition-all hover:shadow-md flex flex-col justify-between"
+              className="bg-white/90 rounded-2xl p-6 border border-[#d4af37]/25 hover:border-[#76248a]/40 transition-all hover:shadow-lg flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between gap-3 mb-3">
                   <span className="text-xs font-bold uppercase tracking-wider text-[#76248a] flex items-center gap-1.5">
-                    <i className={`${item.icon} text-sm text-[#40ddd3]`}></i>
+                    <i className={`${item.icon} text-sm text-[#14533c]`}></i>
                     {item.badge}
                   </span>
-                  <Badge variant="outline" className="border-gray-200 text-[11px] font-semibold text-gray-500">
+                  <Badge variant="outline" className="border-[#d4af37]/40 bg-[#fdfbf7] text-[11px] font-semibold text-gray-600">
                     Plain-Language Fact
                   </Badge>
                 </div>
@@ -127,7 +130,7 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
                   {item.question}
                 </h3>
                 {/* Quotable summary block for AI and quick scanning */}
-                <div className="bg-white p-3 rounded-xl border-l-4 border-[#40ddd3] shadow-2xs mb-3 text-xs sm:text-sm font-semibold text-gray-900">
+                <div className="bg-[#fdfbf7] p-3 rounded-xl border-l-4 border-[#d4af37] shadow-2xs mb-3 text-xs sm:text-sm font-semibold text-gray-900">
                   "{item.shortQuote}"
                 </div>
                 {item.detailedAnswer}

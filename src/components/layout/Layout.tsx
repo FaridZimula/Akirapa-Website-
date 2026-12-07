@@ -5,14 +5,45 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 import ChatBot from "../ChatBot";
 import CookieConsent from "../CookieConsent";
+import { SnowfallOverlay } from "../christmas/SnowfallOverlay";
 
 interface LayoutProps {
   children: ReactNode;
 }
 
+const FIRST_FOUR_TAB_PREFIXES = [
+  "/",
+  "/services",
+  "/dementia-care",
+  "/post-hospital-recovery",
+  "/post-hospitalization-care",
+  "/24-hour-care",
+  "/24-hour-home-care",
+  "/about",
+  "/pricing",
+  "/pricing-guide",
+  "/sample-shift-report",
+  "/shift-report",
+  "/standards",
+  "/our-standards",
+  "/faqs",
+  "/faq",
+  "/profile",
+  "/leadership",
+  "/locations",
+];
+
+const isChristmasTabRoute = (pathname: string) => {
+  if (pathname === "/") return true;
+  return FIRST_FOUR_TAB_PREFIXES.some(
+    (prefix) => prefix !== "/" && (pathname === prefix || pathname.startsWith(`${prefix}/`))
+  );
+};
+
 const Layout = ({ children }: LayoutProps) => {
   const { pathname } = useLocation();
   const [showScrollTop, setShowScrollTop] = useState(false);
+  const showFestiveSnow = isChristmasTabRoute(pathname);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -36,7 +67,8 @@ const Layout = ({ children }: LayoutProps) => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col overflow-x-clip w-full">
+    <div className="min-h-screen flex flex-col overflow-x-clip w-full bg-[#fdfbf7]">
+      {showFestiveSnow && <SnowfallOverlay />}
       <Navbar />
       <main className="flex-1 pt-20 md:pt-32 w-full overflow-x-clip">{children}</main>
       <Footer />
@@ -44,7 +76,7 @@ const Layout = ({ children }: LayoutProps) => {
       {/* Scroll to Top Button */}
       <button
         onClick={scrollToTop}
-        className={`fixed bottom-5 left-4 sm:bottom-8 sm:left-8 z-40 p-3 sm:p-4 rounded-full bg-primary text-white shadow-xl transition-all duration-300 hover:scale-110 hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 min-h-[44px] min-w-[44px] flex items-center justify-center ${
+        className={`fixed bottom-5 left-4 sm:bottom-8 sm:left-8 z-40 p-3 sm:p-4 rounded-full bg-gradient-to-br from-[#76248a] to-[#14533c] border border-[#f3d98b]/60 text-white shadow-xl transition-all duration-300 hover:scale-110 hover:shadow-[0_0_20px_rgba(212,175,55,0.45)] focus:outline-none focus:ring-2 focus:ring-[#d4af37]/50 min-h-[44px] min-w-[44px] flex items-center justify-center ${
           showScrollTop ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16 pointer-events-none"
         }`}
         aria-label="Scroll to top"

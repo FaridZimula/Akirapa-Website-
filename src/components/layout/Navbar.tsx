@@ -1,6 +1,8 @@
 import { useState, useRef, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
+import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
+import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
 
 interface SubLink {
   name: string;
@@ -246,18 +248,19 @@ const Navbar = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
       {/* Mobile Purple Header (Visible on screens < lg) */}
-      <div className="bg-[#76248a] text-white py-3 px-3.5 block lg:hidden border-b border-white/10 shadow-sm">
-        <div className="flex items-center justify-between gap-3">
+      <div className="bg-gradient-to-r from-[#431052] via-[#76248a] to-[#144736] text-white py-3 px-3.5 block lg:hidden border-b border-[#f3d98b]/40 shadow-md relative overflow-hidden">
+        <div className="absolute inset-0 christmas-snow-pattern opacity-25 pointer-events-none" />
+        <div className="flex items-center justify-between gap-3 relative z-10">
           {/* Left: Logo & Brand Name */}
           <Link to="/" className="flex items-center gap-2.5 shrink-0" title="Akirapa Home Care">
-            <div className="w-11 h-11 rounded-full bg-white border-2 border-white shadow-md flex items-center justify-center p-1 overflow-hidden shrink-0">
+            <div className="w-11 h-11 rounded-full bg-white border-2 border-[#f3d98b] shadow-[0_0_12px_rgba(243,217,139,0.45)] flex items-center justify-center p-1 overflow-hidden shrink-0">
               <img src="/akirapa-logo.png" alt="Akirapa" className="w-full h-full object-contain" />
             </div>
             <div>
               <span className="block text-xs font-black text-white uppercase tracking-wider leading-tight">
                 Akirapa
               </span>
-              <span className="block text-[10px] font-extrabold text-white uppercase">
+              <span className="block text-[10px] font-extrabold text-[#f3d98b] uppercase">
                 Home Care
               </span>
             </div>
@@ -272,7 +275,7 @@ const Navbar = () => {
             >
               781-226-9910
             </a>
-            <span className="text-[10px] text-white/80 block mt-0.5 font-medium">24/7 Helpline</span>
+            <span className="text-[10px] text-[#f3d98b] block mt-0.5 font-semibold">24/7 Helpline</span>
           </div>
 
           {/* Right: Hamburger Menu Toggle */}
@@ -280,7 +283,7 @@ const Navbar = () => {
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={isOpen}
-            className="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-all active:scale-90 min-h-[42px] min-w-[42px] flex items-center justify-center border border-white/15"
+            className="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-all active:scale-90 min-h-[42px] min-w-[42px] flex items-center justify-center border border-[#f3d98b]/40"
           >
             {isOpen ? (
               <i className="fa-solid fa-xmark text-xl transition-transform rotate-90 duration-300"></i>
@@ -289,14 +292,18 @@ const Navbar = () => {
             )}
           </button>
         </div>
+        <FairyLightsStrand className="mt-1 -mb-2 opacity-90" />
       </div>
 
       {/* Prominent Desktop Purple Header Bar */}
-      <div className="bg-[#76248a] text-white hidden lg:block border-b border-white/15 shadow-sm">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-7 xl:py-8 min-h-[120px] lg:min-h-[132px] xl:min-h-[140px] flex items-center justify-between gap-6 whitespace-nowrap">
+      <div className="bg-gradient-to-r from-[#431052] via-[#76248a] to-[#144736] text-white hidden lg:block border-b border-[#f3d98b]/40 shadow-md relative overflow-hidden">
+        <div className="absolute inset-0 christmas-snow-pattern opacity-25 pointer-events-none" />
+        <FestiveCornerFlourish position="top-left" variant="gold" className="opacity-25" />
+        <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-7 xl:py-8 min-h-[120px] lg:min-h-[132px] xl:min-h-[140px] flex items-center justify-between gap-6 whitespace-nowrap relative z-10">
           {/* Left: Logo */}
           <Link to="/" className="flex flex-col items-center group shrink-0" title="Akirapa Home Care - Massachusetts">
-            <div className="w-14 h-14 xl:w-16 xl:h-16 rounded-full bg-white border-2 xl:border-[3px] border-white shadow-md flex items-center justify-center p-1.5 overflow-hidden transition-all duration-300 group-hover:scale-105 group-hover:shadow-lg">
+            <div className="w-14 h-14 xl:w-16 xl:h-16 rounded-full bg-white border-2 xl:border-[3px] border-[#f3d98b] shadow-[0_0_18px_rgba(243,217,139,0.45)] flex items-center justify-center p-1.5 overflow-hidden transition-all duration-300 group-hover:scale-105 group-hover:shadow-[0_0_24px_rgba(243,217,139,0.7)]">
               <img
                 src="/akirapa-logo.png"
                 alt="Akirapa Home Care"
@@ -312,32 +319,32 @@ const Navbar = () => {
           <div className="flex flex-col items-center justify-center text-center shrink-0">
             <div className="flex items-center gap-2 mb-2">
               <span className="relative flex h-2.5 w-2.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#40ddd3] opacity-75"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#f3d98b] opacity-80"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#40ddd3]"></span>
               </span>
-              <span className="text-[11px] xl:text-[12px] font-extrabold uppercase tracking-widest text-white">
+              <span className="text-[11px] xl:text-[12px] font-extrabold uppercase tracking-widest text-[#f3d98b]">
                 24/7 Helpline
               </span>
             </div>
             <a
               href="tel:+17812269910"
-              className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[46px] font-black text-white hover:text-white tracking-tight transition-colors duration-200 leading-none drop-shadow-sm flex items-center gap-3 group my-1.5"
+              className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[46px] font-black text-white hover:text-[#f3d98b] tracking-tight transition-colors duration-200 leading-none drop-shadow-sm flex items-center gap-3 group my-1.5"
               title="Call 24/7 Helpline +1 781-226-9910"
             >
-              <i className="fa-solid fa-phone text-2xl sm:text-3xl lg:text-[36px] xl:text-[40px] text-white group-hover:scale-110 transition-transform"></i>
-              <span className="text-white group-hover:text-white transition-colors">+1 781-226-9910</span>
+              <i className="fa-solid fa-phone text-2xl sm:text-3xl lg:text-[36px] xl:text-[40px] text-[#f3d98b] group-hover:scale-110 transition-transform"></i>
+              <span className="text-white group-hover:text-[#f3d98b] transition-colors">+1 781-226-9910</span>
             </a>
             <div className="flex items-center gap-3.5 mt-2 text-xs xl:text-[13.5px] text-white/90">
               <a
                 href="mailto:info@akirapahomecareus.com"
-                className="flex items-center gap-1.5 font-semibold hover:text-white transition-colors"
+                className="flex items-center gap-1.5 font-semibold hover:text-[#f3d98b] transition-colors"
               >
-                <i className="fa-solid fa-envelope text-white text-xs"></i>
+                <i className="fa-solid fa-envelope text-[#f3d98b] text-xs"></i>
                 <span>info@akirapahomecareus.com</span>
               </a>
-              <span className="text-white/40">•</span>
-              <div className="flex items-center gap-1.5 text-white/80 font-medium">
-                <i className="fa-solid fa-location-dot text-white text-xs"></i>
+              <span className="text-[#f3d98b]/50">•</span>
+              <div className="flex items-center gap-1.5 text-white/85 font-medium">
+                <i className="fa-solid fa-location-dot text-[#40ddd3] text-xs"></i>
                 <span>281 Cambridge St, Burlington, MA</span>
               </div>
             </div>
@@ -352,7 +359,7 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 aria-label="Instagram @akirapahomecare"
                 title="Follow Akirapa on Instagram"
-                className="w-8 h-8 rounded-lg bg-white border-2 border-white hover:bg-[#40ddd3] text-[#76248a] hover:text-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
+                className="w-8 h-8 rounded-lg bg-white border-2 border-[#f3d98b]/80 hover:bg-[#40ddd3] text-[#76248a] hover:text-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
               >
                 <i className="fa-brands fa-instagram text-sm"></i>
               </a>
@@ -362,7 +369,7 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 aria-label="X @akirapahomecare"
                 title="Follow Akirapa on X"
-                className="w-8 h-8 rounded-lg bg-white border-2 border-white hover:bg-[#40ddd3] text-[#76248a] hover:text-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
+                className="w-8 h-8 rounded-lg bg-white border-2 border-[#f3d98b]/80 hover:bg-[#40ddd3] text-[#76248a] hover:text-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
               >
                 <i className="fa-brands fa-x-twitter text-sm"></i>
               </a>
@@ -372,7 +379,7 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 aria-label="Facebook Akirapa Home Care"
                 title="Follow Akirapa on Facebook"
-                className="w-8 h-8 rounded-lg bg-white border-2 border-white hover:bg-[#40ddd3] text-[#76248a] hover:text-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
+                className="w-8 h-8 rounded-lg bg-white border-2 border-[#f3d98b]/80 hover:bg-[#40ddd3] text-[#76248a] hover:text-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
               >
                 <i className="fa-brands fa-facebook-f text-sm"></i>
               </a>
@@ -381,7 +388,7 @@ const Navbar = () => {
               href="https://www.google.com/search?q=Akirapa+Home+Care+Inc.+Burlington+MA#lrd=0x89e39f0e7f3ceda9:0xb8173043064ff6df,3,,,,"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-white/95 hover:bg-[#40ddd3] text-gray-900 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-sm transition-all duration-200 hover:scale-105"
+              className="inline-flex items-center gap-2 bg-white/95 hover:bg-[#40ddd3] text-gray-900 border border-[#f3d98b]/70 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-sm transition-all duration-200 hover:scale-105"
             >
               <svg className="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
@@ -400,13 +407,14 @@ const Navbar = () => {
             </a>
           </div>
         </div>
+        <FairyLightsStrand className="absolute bottom-0 inset-x-0" />
       </div>
 
       {/* Centered Floating Nav Dock */}
       <div className="hidden lg:flex justify-center w-full px-4 pointer-events-none">
         <nav
           ref={navDockRef}
-          className="pointer-events-auto bg-white/95 backdrop-blur-md rounded-b-2xl xl:rounded-b-3xl border border-t-0 border-gray-200/90 shadow-[0_14px_36px_rgba(0,0,0,0.14),0_4px_12px_rgba(118,36,138,0.08)] px-3.5 xl:px-5 py-2 inline-flex items-center justify-center gap-1 xl:gap-2 transition-all duration-300 hover:shadow-[0_18px_44px_rgba(0,0,0,0.18),0_6px_16px_rgba(118,36,138,0.12)]"
+          className="pointer-events-auto bg-[#fdfbf7]/95 backdrop-blur-xl rounded-b-2xl xl:rounded-b-3xl border border-t-0 border-[#d4af37]/35 shadow-[0_14px_36px_rgba(42,8,54,0.16),0_4px_14px_rgba(212,175,55,0.14)] px-3.5 xl:px-5 py-2 inline-flex items-center justify-center gap-1 xl:gap-2 transition-all duration-300 hover:shadow-[0_18px_44px_rgba(42,8,54,0.2),0_6px_18px_rgba(212,175,55,0.2)]"
         >
           {navLinks.map((link) => {
             const isActive = isItemActive(link);
@@ -430,15 +438,15 @@ const Navbar = () => {
                     aria-haspopup="true"
                     className={`group px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 cursor-pointer ${
                       isActive
-                        ? "bg-[#76248a] text-white shadow-xs scale-105"
-                        : "text-gray-700 hover:text-[#76248a] hover:bg-gray-100 hover:scale-105 active:scale-95"
+                        ? "bg-gradient-to-r from-[#76248a] to-[#561868] text-white ring-1 ring-[#f3d98b]/70 shadow-sm scale-105"
+                        : "text-gray-700 hover:text-[#76248a] hover:bg-[#f3d98b]/15 hover:scale-105 active:scale-95"
                     }`}
                   >
                     <span>{link.name}</span>
                     <i
                       className={`fa-solid fa-chevron-down text-[9px] transition-transform duration-200 ${
                         isDropdownOpen ? "rotate-180" : ""
-                      } ${isActive ? "text-white" : "text-gray-400 group-hover:text-[#76248a]"}`}
+                      } ${isActive ? "text-[#f3d98b]" : "text-gray-400 group-hover:text-[#76248a]"}`}
                     ></i>
                   </button>
 
@@ -454,7 +462,7 @@ const Navbar = () => {
                         : "opacity-0 -translate-y-2 pointer-events-none invisible"
                     }`}
                   >
-                    <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 p-3 overflow-hidden ring-1 ring-black/5">
+                    <div className="bg-[#fdfbf7]/98 backdrop-blur-xl rounded-2xl shadow-2xl border border-[#d4af37]/30 p-3 overflow-hidden ring-1 ring-[#76248a]/10">
                       {/* Dropdown Header */}
                       <div className="px-3 py-2 mb-1.5 border-b border-gray-100 flex items-center justify-between">
                         <div className="flex items-center gap-2">
@@ -559,10 +567,10 @@ const Navbar = () => {
                 to={link.path}
                 className={`px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 ${
                   isActive
-                    ? "bg-[#76248a] text-white shadow-xs scale-105"
+                    ? "bg-gradient-to-r from-[#76248a] to-[#561868] text-white ring-1 ring-[#f3d98b]/70 shadow-sm scale-105"
                     : isAkiVault
-                    ? "bg-[#76248a] hover:bg-[#561868] text-white shadow-xs hover:scale-105 active:scale-95"
-                    : "text-gray-700 hover:text-[#76248a] hover:bg-gray-100 hover:scale-105 active:scale-95"
+                    ? "bg-gradient-to-r from-[#76248a] to-[#14533c] hover:from-[#561868] hover:to-[#0f3d2e] text-white ring-1 ring-[#f3d98b]/50 shadow-xs hover:scale-105 active:scale-95"
+                    : "text-gray-700 hover:text-[#76248a] hover:bg-[#f3d98b]/15 hover:scale-105 active:scale-95"
                 }`}
               >
                 {isAkiVault && <i className="fa-solid fa-shield-halved text-xs text-[#40ddd3]"></i>}
