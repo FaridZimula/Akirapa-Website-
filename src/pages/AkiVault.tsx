@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
 import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
-import { HollySprigIcon } from "@/components/christmas/SantaHatOrnament";
 
 const comparisonData = [
   {
@@ -107,7 +106,7 @@ export default function AkiVault() {
         ]}
       />
 
-      {/* Hero Header - Bright Christmas */}
+      {/* Hero Header - Bright Christmas Company Purple */}
       <section id="hero" className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
         <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-20" />
         <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none z-0" />
@@ -117,20 +116,20 @@ export default function AkiVault() {
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md text-[#fef08a] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border border-[#fde047]/40 mb-5">
-            <HollySprigIcon className="w-4 h-4 shrink-0" />
+            <i className="fa-solid fa-snowflake text-[#40ddd3]"></i>
             <span>Akirapa Digital Care Infrastructure</span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight max-w-4xl mx-auto mb-6">
-            Inside <span className="text-[#fef08a]">AkiVault</span>: Why Akirapa Redefines Senior In-Home Care
+            Inside <span className="text-[#40ddd3]">AkiVault</span>: Why Akirapa Redefines Senior In-Home Care
           </h1>
 
           <p className="text-lg sm:text-xl text-white/95 font-medium max-w-3xl mx-auto leading-relaxed mb-8">
-            Traditional caregiving relies on paper logs and guesswork. Akirapa’s proprietary system combines <span className="text-[#fef08a] font-bold">GPS Geofencing</span>, <span className="text-[#fef08a] font-bold">Automated 8-Point Welfare Checks</span>, and <span className="text-[#fef08a] font-bold">Dedicated Care Pods</span> to guarantee safety and total transparency.
+            Traditional caregiving relies on paper logs and guesswork. Akirapa’s proprietary system combines <span className="text-[#40ddd3] font-bold">GPS Geofencing</span>, <span className="text-[#40ddd3] font-bold">Automated 8-Point Welfare Checks</span>, and <span className="text-[#40ddd3] font-bold">Dedicated Care Pods</span> to guarantee safety and total transparency.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button asChild size="lg" className="bg-[#15803d] hover:bg-[#166534] text-white font-extrabold text-base h-14 px-8 rounded-2xl shadow-lg border-2 border-[#fde047]">
+            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-extrabold text-base h-14 px-8 rounded-2xl shadow-lg border-2 border-[#fde047]">
               <a href="https://akivualt.vercel.app/" target="_blank" rel="noopener noreferrer">
                 Experience Akirapa Care
               </a>
@@ -164,10 +163,10 @@ export default function AkiVault() {
       </section>
 
       {/* Side-by-Side Comparison Matrix Section */}
-      <section id="comparison" className="py-16 md:py-24 xmas-winter-sky border-b border-red-100">
+      <section id="comparison" className="py-16 md:py-24 xmas-winter-sky border-b border-purple-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
-            <span className="text-[#b91c1c] font-extrabold text-sm uppercase tracking-wider bg-red-50 border border-red-200 px-3 py-1 rounded-full">
+            <span className="text-[#76248a] font-extrabold text-sm uppercase tracking-wider bg-purple-50 border border-purple-200 px-3 py-1 rounded-full">
               Head-to-Head Comparison
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
@@ -182,38 +181,38 @@ export default function AkiVault() {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse min-w-[700px]">
                 <thead>
-                  <tr className="bg-[#dc2626] text-white">
+                  <tr className="bg-[#76248a] text-white">
                     <th className="p-5 text-base font-bold w-1/4">Key Capability</th>
-                    <th className="p-5 text-base font-bold w-1/3 bg-red-950/25">Traditional Care Agencies</th>
-                    <th className="p-5 text-base font-bold w-1/3 bg-[#15803d] text-white border-l border-[#fde047]/40">
+                    <th className="p-5 text-base font-bold w-1/3 bg-[#561868]/60">Traditional Care Agencies</th>
+                    <th className="p-5 text-base font-bold w-1/3 bg-[#40ddd3] text-gray-950 border-l border-[#fde047]/40">
                       <div className="flex items-center gap-2">
-                        <i className="fa-solid fa-shield-halved text-[#fef08a] text-lg"></i>
+                        <i className="fa-solid fa-shield-halved text-[#561868] text-lg"></i>
                         <span>Akirapa Home Care System</span>
                       </div>
                     </th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-red-100">
+                <tbody className="divide-y divide-purple-100">
                   {comparisonData.map((item, idx) => (
-                    <tr key={idx} className={idx % 2 === 0 ? "bg-white" : "bg-red-50/20"}>
+                    <tr key={idx} className={idx % 2 === 0 ? "bg-white" : "bg-purple-50/20"}>
                       <td className="p-5 font-bold text-gray-900 text-sm sm:text-base">
                         <div className="flex items-center gap-2">
-                          <i className="fa-solid fa-angle-right text-[#dc2626]"></i>
+                          <i className="fa-solid fa-angle-right text-[#76248a]"></i>
                           <span>{item.feature}</span>
                         </div>
-                        <span className="inline-block mt-1 text-[11px] font-bold text-[#b91c1c] bg-red-50 border border-red-100 px-2 py-0.5 rounded">
+                        <span className="inline-block mt-1 text-[11px] font-bold text-[#76248a] bg-purple-50 border border-purple-100 px-2 py-0.5 rounded">
                           {item.advantage}
                         </span>
                       </td>
-                      <td className="p-5 text-sm text-gray-600 bg-red-50/40">
+                      <td className="p-5 text-sm text-gray-600 bg-rose-50/30">
                         <div className="flex items-start gap-2">
-                          <i className="fa-solid fa-xmark text-red-500 mt-1 shrink-0"></i>
+                          <i className="fa-solid fa-xmark text-rose-500 mt-1 shrink-0"></i>
                           <span>{item.traditional}</span>
                         </div>
                       </td>
-                      <td className="p-5 text-sm font-semibold text-gray-900 bg-emerald-50/60 border-l-2 border-[#15803d]">
+                      <td className="p-5 text-sm font-semibold text-gray-900 bg-[#40ddd3]/10 border-l-2 border-[#40ddd3]">
                         <div className="flex items-start gap-2">
-                          <i className="fa-solid fa-circle-check text-[#15803d] mt-1 shrink-0"></i>
+                          <i className="fa-solid fa-circle-check text-[#218981] mt-1 shrink-0"></i>
                           <span>{item.akirapa}</span>
                         </div>
                       </td>
@@ -227,10 +226,10 @@ export default function AkiVault() {
       </section>
 
       {/* 6 Technology Pillars Grid */}
-      <section id="pillars" className="py-16 md:py-24 bg-white border-b border-red-100">
+      <section id="pillars" className="py-16 md:py-24 bg-white border-b border-purple-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-[#b91c1c] font-extrabold text-sm uppercase tracking-wider bg-red-50 border border-red-200 px-3 py-1 rounded-full">
+            <span className="text-[#76248a] font-extrabold text-sm uppercase tracking-wider bg-purple-50 border border-purple-200 px-3 py-1 rounded-full">
               System Architecture
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
@@ -242,34 +241,23 @@ export default function AkiVault() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {technologyPillars.map((pillar, index) => {
-              const isGreen = index % 2 === 1;
-              return (
+            {technologyPillars.map((pillar, index) => (
               <div
                 key={index}
                 data-aos="fade-up"
                 data-aos-delay={index * 100}
                 className="xmas-snow-card rounded-3xl p-8 card-hover-pro card-shine group relative overflow-hidden"
               >
-                <div className={`w-14 h-14 rounded-2xl text-white flex items-center justify-center mb-6 shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 ${
-                  isGreen ? "bg-[#15803d] group-hover:bg-[#166534]" : "bg-[#dc2626] group-hover:bg-[#b91c1c]"
-                }`}>
+                <div className="w-14 h-14 rounded-2xl bg-[#76248a] text-white flex items-center justify-center mb-6 shadow-md group-hover:bg-[#40ddd3] group-hover:text-[#561868] transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
                   <i className={`fa-solid ${pillar.icon} text-2xl`}></i>
                 </div>
-                <span className={`text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full transition-colors ${
-                  isGreen
-                    ? "text-[#15803d] bg-emerald-50 border border-emerald-200 group-hover:bg-[#15803d] group-hover:text-white"
-                    : "text-[#b91c1c] bg-red-50 border border-red-200 group-hover:bg-[#dc2626] group-hover:text-white"
-                }`}>
+                <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#76248a] bg-purple-50 border border-purple-200 px-2.5 py-1 rounded-full transition-colors group-hover:bg-[#76248a] group-hover:text-white">
                   {pillar.badge}
                 </span>
-                <h3 className={`text-xl font-bold text-gray-900 mt-3 mb-2 transition-colors ${
-                  isGreen ? "group-hover:text-[#15803d]" : "group-hover:text-[#b91c1c]"
-                }`}>{pillar.title}</h3>
+                <h3 className="text-xl font-bold text-gray-900 mt-3 mb-2 group-hover:text-[#76248a] transition-colors">{pillar.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{pillar.description}</p>
               </div>
-              );
-            })}
+            ))}
           </div>
         </div>
       </section>
@@ -278,7 +266,7 @@ export default function AkiVault() {
       <section className="py-16 md:py-24 xmas-winter-sky">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
-            <span className="text-[#15803d] font-extrabold text-sm uppercase tracking-wider bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+            <span className="text-[#76248a] font-extrabold text-sm uppercase tracking-wider bg-purple-50 border border-purple-200 px-3 py-1 rounded-full">
               Tailored Experience
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
@@ -295,8 +283,8 @@ export default function AkiVault() {
               onClick={() => setActiveRoleTab("family")}
               className={`flex-1 min-w-[100px] py-2.5 sm:py-3 px-2 sm:px-6 rounded-xl sm:rounded-2xl font-bold text-xs sm:text-base transition-all duration-300 flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer ${
                 activeRoleTab === "family"
-                  ? "bg-[#dc2626] text-white shadow-xl ring-2 ring-[#fde047] scale-[1.02]"
-                  : "bg-white text-gray-700 hover:bg-red-50 hover:text-[#b91c1c] active:scale-95 border border-red-100"
+                  ? "bg-[#76248a] text-white shadow-xl ring-2 ring-[#fde047] scale-[1.02]"
+                  : "bg-white text-gray-700 hover:bg-purple-50 hover:text-[#76248a] active:scale-95 border border-purple-100"
               }`}
             >
               <i className="fa-solid fa-house-medical text-xs sm:text-sm"></i>
@@ -306,8 +294,8 @@ export default function AkiVault() {
               onClick={() => setActiveRoleTab("caregiver")}
               className={`flex-1 min-w-[100px] py-2.5 sm:py-3 px-2 sm:px-6 rounded-xl sm:rounded-2xl font-bold text-xs sm:text-base transition-all duration-300 flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer ${
                 activeRoleTab === "caregiver"
-                  ? "bg-[#15803d] text-white shadow-xl ring-2 ring-[#fde047] scale-[1.02]"
-                  : "bg-white text-gray-700 hover:bg-emerald-50 hover:text-[#15803d] active:scale-95 border border-red-100"
+                  ? "bg-[#76248a] text-white shadow-xl ring-2 ring-[#fde047] scale-[1.02]"
+                  : "bg-white text-gray-700 hover:bg-purple-50 hover:text-[#76248a] active:scale-95 border border-purple-100"
               }`}
             >
               <i className="fa-solid fa-user-nurse text-xs sm:text-sm"></i>
@@ -317,8 +305,8 @@ export default function AkiVault() {
               onClick={() => setActiveRoleTab("coordinator")}
               className={`flex-1 min-w-[100px] py-2.5 sm:py-3 px-2 sm:px-6 rounded-xl sm:rounded-2xl font-bold text-xs sm:text-base transition-all duration-300 flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer ${
                 activeRoleTab === "coordinator"
-                  ? "bg-[#dc2626] text-white shadow-xl ring-2 ring-[#fde047] scale-[1.02]"
-                  : "bg-white text-gray-700 hover:bg-red-50 hover:text-[#b91c1c] active:scale-95 border border-red-100"
+                  ? "bg-[#76248a] text-white shadow-xl ring-2 ring-[#fde047] scale-[1.02]"
+                  : "bg-white text-gray-700 hover:bg-purple-50 hover:text-[#76248a] active:scale-95 border border-purple-100"
               }`}
             >
               <i className="fa-solid fa-clipboard-user text-xs sm:text-sm"></i>
@@ -331,7 +319,7 @@ export default function AkiVault() {
             {activeRoleTab === "family" && (
               <div className="space-y-6 animate-fade-in">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-red-50 text-[#dc2626] border border-red-100 flex items-center justify-center font-bold text-xl">
+                  <div className="w-12 h-12 rounded-xl bg-purple-50 text-[#76248a] border border-purple-100 flex items-center justify-center font-bold text-xl">
                     <i className="fa-solid fa-heart"></i>
                   </div>
                   <div>
@@ -341,15 +329,15 @@ export default function AkiVault() {
                 </div>
                 <ul className="space-y-3 text-gray-700 font-medium">
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#dc2626] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Real-Time Notifications: Know the exact minute your caregiver arrives and clocks out via GPS.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#dc2626] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Shift Notes & Vitals: Read caregiver daily updates, mood ratings, and meal logs.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#dc2626] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Red-Flag Early Warning: Get notified instantly if appetite drops, pain increases, or confusion occurs.</span>
                   </li>
                 </ul>
@@ -359,7 +347,7 @@ export default function AkiVault() {
             {activeRoleTab === "caregiver" && (
               <div id="caregivers" className="space-y-6 animate-fade-in">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-emerald-50 text-[#15803d] border border-emerald-100 flex items-center justify-center font-bold text-xl">
+                  <div className="w-12 h-12 rounded-xl bg-[#40ddd3]/20 text-[#218981] border border-[#40ddd3]/30 flex items-center justify-center font-bold text-xl">
                     <i className="fa-solid fa-user-nurse"></i>
                   </div>
                   <div>
@@ -369,15 +357,15 @@ export default function AkiVault() {
                 </div>
                 <ul className="space-y-3 text-gray-700 font-medium">
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#15803d] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>One-Tap GPS Clock-In: Automatic location check-in without cumbersome paperwork.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#15803d] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Structured Task Checklist: Personalized client care tasks (medication checks, meals, mobility).</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#15803d] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Guided Welfare Check: Simple 8-point check-off ensures every shift detail is safely documented.</span>
                   </li>
                 </ul>
@@ -397,15 +385,15 @@ export default function AkiVault() {
                 </div>
                 <ul className="space-y-3 text-gray-700 font-medium">
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#dc2626] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Live Shift Monitor: Instant dashboard view of confirmed, in-progress, and completed shifts.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#dc2626] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Care Pod Matcher: Intelligent caregiver recommendations based on proximity, skills, and client history.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#dc2626] mt-1"></i>
+                    <i className="fa-solid fa-circle-check text-[#76248a] mt-1"></i>
                     <span>Audit & Compliance Logs: Full timestamped trail of overrides, distance metrics, and shift notes.</span>
                   </li>
                 </ul>
@@ -424,7 +412,7 @@ export default function AkiVault() {
             Contact our Burlington, MA senior care team to learn how the Akirapa Home Care System provides unparalleled peace of mind.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-            <Button asChild size="lg" className="bg-[#15803d] hover:bg-[#166534] text-white font-extrabold text-base h-14 px-8 rounded-2xl shadow-xl border-2 border-[#fde047]">
+            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-extrabold text-base h-14 px-8 rounded-2xl shadow-xl border-2 border-[#fde047]">
               <Link to="/contact">Schedule Free Consultation</Link>
             </Button>
             <a

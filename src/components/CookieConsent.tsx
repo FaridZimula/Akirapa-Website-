@@ -85,20 +85,20 @@ export const CookieConsent = () => {
       aria-label="Cookie and Privacy Consent Banner"
       className="fixed bottom-3 left-3 right-3 sm:bottom-6 sm:left-6 sm:right-auto sm:max-w-xl z-50 animate-in fade-in slide-in-from-bottom-5 duration-500"
     >
-      <div className="bg-white/95 backdrop-blur-xl border border-red-100 shadow-2xl rounded-2xl p-5 sm:p-6 text-gray-900 ring-1 ring-red-900/5 relative overflow-hidden">
+      <div className="bg-white/95 backdrop-blur-xl border border-purple-100 shadow-2xl rounded-2xl p-5 sm:p-6 text-gray-900 ring-1 ring-purple-900/5 relative overflow-hidden">
         <div className="h-1 w-full xmas-candy-border absolute top-0 left-0 right-0" />
         {!showPreferences ? (
           <div>
             <div className="flex items-start justify-between gap-3 mb-3">
               <div className="flex items-center gap-2.5">
-                <div className="w-9 h-9 rounded-xl bg-red-50 text-[#dc2626] flex items-center justify-center shrink-0 border border-red-100">
-                  <Shield className="w-5 h-5 text-[#dc2626]" />
+                <div className="w-9 h-9 rounded-xl bg-purple-50 text-[#76248a] flex items-center justify-center shrink-0 border border-purple-100">
+                  <Shield className="w-5 h-5 text-[#76248a]" />
                 </div>
                 <div>
                   <h3 className="font-extrabold text-sm sm:text-base text-gray-900 leading-tight">
                     Privacy, HIPAA & Cookie Notice
                   </h3>
-                  <span className="text-[11px] font-semibold text-[#fef08a] bg-[#dc2626] px-2 py-0.5 rounded-full inline-block mt-0.5">
+                  <span className="text-[11px] font-semibold text-[#40ddd3] bg-[#76248a] px-2 py-0.5 rounded-full inline-block mt-0.5">
                     Massachusetts Healthcare Compliant
                   </span>
                 </div>
@@ -124,7 +124,7 @@ export const CookieConsent = () => {
             <div className="flex flex-wrap items-center gap-2 pt-1 border-t border-gray-100 text-xs">
               <Link
                 to="/privacy"
-                className="text-[#b91c1c] hover:text-[#991b1b] font-bold underline underline-offset-2 flex items-center gap-1"
+                className="text-[#76248a] hover:text-[#561868] font-bold underline underline-offset-2 flex items-center gap-1"
               >
                 <Info className="w-3.5 h-3.5" />
                 Privacy Policy & HIPAA Notice
@@ -132,7 +132,7 @@ export const CookieConsent = () => {
               <span className="text-gray-300">•</span>
               <Link
                 to="/terms"
-                className="text-[#b91c1c] hover:text-[#991b1b] font-bold underline underline-offset-2"
+                className="text-[#76248a] hover:text-[#561868] font-bold underline underline-offset-2"
               >
                 Terms of Service
               </Link>
@@ -149,9 +149,9 @@ export const CookieConsent = () => {
               <button
                 type="button"
                 onClick={handleAcceptAll}
-                className="flex-1 bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold text-xs sm:text-sm py-2.5 px-4 rounded-xl shadow-md transition-all hover:scale-[1.02] flex items-center justify-center gap-1.5"
+                className="flex-1 bg-[#76248a] hover:bg-[#561868] text-white font-extrabold text-xs sm:text-sm py-2.5 px-4 rounded-xl shadow-md transition-all hover:scale-[1.02] flex items-center justify-center gap-1.5"
               >
-                <Check className="w-4 h-4 text-[#fef08a]" />
+                <Check className="w-4 h-4 text-[#40ddd3]" />
                 Accept All Cookies
               </button>
 
@@ -177,7 +177,7 @@ export const CookieConsent = () => {
           <div>
             <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-3">
               <div className="flex items-center gap-2">
-                <Settings2 className="w-5 h-5 text-[#dc2626]" />
+                <Settings2 className="w-5 h-5 text-[#76248a]" />
                 <h3 className="font-extrabold text-sm sm:text-base text-gray-900">
                   Cookie & Privacy Preferences
                 </h3>
@@ -216,7 +216,7 @@ export const CookieConsent = () => {
                     htmlFor="carePref"
                     className="font-bold text-gray-900 flex items-center gap-1.5 cursor-pointer"
                   >
-                    <Cookie className="w-3.5 h-3.5 text-[#dc2626]" />
+                    <Cookie className="w-3.5 h-3.5 text-[#76248a]" />
                     Care Coordination & AkiVault™ Tokens
                   </label>
                   <input
@@ -226,7 +226,7 @@ export const CookieConsent = () => {
                     onChange={(e) =>
                       setPreferences({ ...preferences, careCoordination: e.target.checked })
                     }
-                    className="rounded text-[#dc2626] focus:ring-[#fde047] w-4 h-4 cursor-pointer"
+                    className="rounded text-[#76248a] focus:ring-[#40ddd3] w-4 h-4 cursor-pointer"
                   />
                 </div>
                 <p className="text-gray-600 text-[11px] leading-relaxed">
@@ -242,7 +242,7 @@ export const CookieConsent = () => {
                     htmlFor="analyticsPref"
                     className="font-bold text-gray-900 flex items-center gap-1.5 cursor-pointer"
                   >
-                    <Cookie className="w-3.5 h-3.5 text-[#15803d]" />
+                    <Cookie className="w-3.5 h-3.5 text-[#40ddd3]" />
                     Performance & User Experience Analytics
                   </label>
                   <input
@@ -252,7 +252,7 @@ export const CookieConsent = () => {
                     onChange={(e) =>
                       setPreferences({ ...preferences, analytics: e.target.checked })
                     }
-                    className="rounded text-[#15803d] focus:ring-[#15803d] w-4 h-4 cursor-pointer"
+                    className="rounded text-[#76248a] focus:ring-[#40ddd3] w-4 h-4 cursor-pointer"
                   />
                 </div>
                 <p className="text-gray-600 text-[11px] leading-relaxed">
@@ -266,14 +266,14 @@ export const CookieConsent = () => {
               <button
                 type="button"
                 onClick={handleSavePreferences}
-                className="flex-1 bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold text-xs py-2 px-3 rounded-xl transition-all shadow-sm"
+                className="flex-1 bg-[#76248a] hover:bg-[#561868] text-white font-extrabold text-xs py-2 px-3 rounded-xl transition-all shadow-sm"
               >
                 Save Preferences
               </button>
               <button
                 type="button"
                 onClick={handleAcceptAll}
-                className="bg-[#15803d] hover:bg-[#166534] text-white font-extrabold text-xs py-2 px-3 rounded-xl transition-all shadow-sm"
+                className="bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold text-xs py-2 px-3 rounded-xl transition-all shadow-sm"
               >
                 Accept All
               </button>

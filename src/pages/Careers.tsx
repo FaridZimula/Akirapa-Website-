@@ -11,7 +11,6 @@ import { useData, JobOpening } from "@/context/DataContext";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
 import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
-import { HollySprigIcon } from "@/components/christmas/SantaHatOrnament";
 
 interface JobOpening {
   id: string;
@@ -336,7 +335,7 @@ const Careers = () => {
         schemaExtra={jobPostingSchemas}
       />
 
-      {/* Hero Header - Bright Christmas */}
+      {/* Hero Header - Bright Christmas Company Purple */}
       <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
         <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-20" />
         <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none z-0" />
@@ -350,12 +349,12 @@ const Careers = () => {
             alt="Akirapa Caregivers Careers"
             className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#dc2626]/70 via-[#b91c1c]/65 to-[#dc2626]/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#76248a]/70 via-[#561868]/65 to-[#76248a]/80" />
         </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10">
           <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md text-[#fef08a] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border border-[#fde047]/40">
-            <HollySprigIcon className="w-4 h-4 shrink-0" />
+            <i className="fa-solid fa-snowflake text-[#40ddd3]"></i>
             <span>Hiring Compassionate Professionals</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-black text-white drop-shadow-sm">
@@ -370,10 +369,10 @@ const Careers = () => {
 
       {/* Employee Benefits Cards Section (Hidden when viewing a specific job detail) */}
       {!activeDetailJob && (
-        <section className="py-12 bg-white border-b border-red-100">
+        <section className="py-12 bg-white border-b border-purple-100">
           <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div className="text-center max-w-2xl mx-auto space-y-2">
-              <h2 className="text-3xl font-extrabold text-[#b91c1c] tracking-tight">
+              <h2 className="text-3xl font-extrabold text-[#76248a] tracking-tight">
                 Why Work With Akirapa Home Care?
               </h2>
               <p className="text-gray-600 text-sm">
@@ -383,7 +382,7 @@ const Careers = () => {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
-                <div className="w-10 h-10 rounded-xl bg-[#dc2626] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
+                <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-dollar-sign"></i>
                 </div>
                 <h3 className="font-bold text-gray-900 text-base">Competitive Rates</h3>
@@ -393,7 +392,7 @@ const Careers = () => {
               </div>
 
               <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
-                <div className="w-10 h-10 rounded-xl bg-[#15803d] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
+                <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-clock"></i>
                 </div>
                 <h3 className="font-bold text-gray-900 text-base">Flexible Shift Choice</h3>
@@ -403,7 +402,7 @@ const Careers = () => {
               </div>
 
               <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
-                <div className="w-10 h-10 rounded-xl bg-[#dc2626] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
+                <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-graduation-cap"></i>
                 </div>
                 <h3 className="font-bold text-gray-900 text-base">Paid Nurse Training</h3>
@@ -413,7 +412,7 @@ const Careers = () => {
               </div>
 
               <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
-                <div className="w-10 h-10 rounded-xl bg-[#15803d] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
+                <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-headset"></i>
                 </div>
                 <h3 className="font-bold text-gray-900 text-base">24/7 RN Backing</h3>
@@ -444,7 +443,7 @@ const Careers = () => {
                     setActiveDetailJob(null);
                     setSubmitted(false);
                   }}
-                  className="inline-flex items-center gap-2 bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all hover:scale-105 group cursor-pointer"
+                  className="inline-flex items-center gap-2 bg-[#76248a] hover:bg-[#561868] text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all hover:scale-105 group cursor-pointer"
                 >
                   <i className="fa-solid fa-arrow-left text-xs text-white transition-transform group-hover:-translate-x-1"></i>
                   <span>Back to all jobs</span>
@@ -453,29 +452,29 @@ const Careers = () => {
 
               {/* Job Header Card */}
               <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 space-y-4">
-                <h2 className="text-2xl sm:text-4xl font-extrabold text-[#b91c1c] tracking-tight leading-tight">
+                <h2 className="text-2xl sm:text-4xl font-extrabold text-[#76248a] tracking-tight leading-tight">
                   {activeDetailJob.title}
                 </h2>
 
                 {/* Metadata Badges Line */}
                 <div className="flex flex-wrap items-center gap-y-2 gap-x-4 text-xs sm:text-sm text-gray-600 font-medium">
                   <span className="flex items-center gap-1.5">
-                    <i className="fa-solid fa-calendar-days text-[#dc2626]"></i>
+                    <i className="fa-solid fa-calendar-days text-[#76248a]"></i>
                     Posted: {activeDetailJob.postedDate}
                   </span>
                   <span className="text-gray-300">|</span>
                   <span className="flex items-center gap-1.5">
-                    <i className="fa-solid fa-location-dot text-[#dc2626]"></i>
+                    <i className="fa-solid fa-location-dot text-[#76248a]"></i>
                     {activeDetailJob.city}, {activeDetailJob.state}, USA
                   </span>
                   <span className="text-gray-300">|</span>
                   <span className="flex items-center gap-1.5 text-gray-800 font-bold">
-                    <i className="fa-solid fa-money-bill-wave text-[#15803d]"></i>
+                    <i className="fa-solid fa-money-bill-wave text-[#76248a]"></i>
                     Competitive pay plus overtime opportunities
                   </span>
                   <span className="text-gray-300">|</span>
                   <span className="flex items-center gap-1.5">
-                    <i className="fa-solid fa-briefcase text-[#dc2626]"></i>
+                    <i className="fa-solid fa-briefcase text-[#76248a]"></i>
                     {activeDetailJob.employmentType}
                   </span>
                 </div>
@@ -488,8 +487,8 @@ const Careers = () => {
                 <div className="lg:col-span-7 xmas-snow-card rounded-3xl p-5 sm:p-8 space-y-6 sm:space-y-8 text-left">
                   
                   {/* Culture Headline */}
-                  <div className="space-y-3 border-b border-red-100 pb-6">
-                    <h3 className="text-2xl font-extrabold text-[#b91c1c] leading-snug">
+                  <div className="space-y-3 border-b border-purple-100 pb-6">
+                    <h3 className="text-2xl font-extrabold text-[#76248a] leading-snug">
                       There is something different about Akirapa. Our Caregivers feel it right away.
                     </h3>
                     <p className="text-gray-700 text-sm leading-relaxed">
@@ -515,38 +514,38 @@ const Careers = () => {
                   </div>
 
                   {/* What we offer */}
-                  <div className="space-y-3 border-b border-red-100 pb-6">
+                  <div className="space-y-3 border-b border-purple-100 pb-6">
                     <h4 className="text-lg font-bold text-gray-900">What we offer</h4>
                     <ul className="space-y-2 text-sm text-gray-700">
                       <li className="flex items-start gap-2">
-                        <i className="fa-solid fa-circle-check text-[#15803d] mt-1 shrink-0"></i>
+                        <i className="fa-solid fa-circle-check text-[#76248a] mt-1 shrink-0"></i>
                         <span><strong>Competitive pay</strong> with overtime opportunities</span>
                       </li>
                       <li className="flex items-start gap-2">
-                        <i className="fa-solid fa-circle-check text-[#15803d] mt-1 shrink-0"></i>
+                        <i className="fa-solid fa-circle-check text-[#76248a] mt-1 shrink-0"></i>
                         <span>Direct weekly pay deposits & referral bonuses</span>
                       </li>
                       <li className="flex items-start gap-2">
-                        <i className="fa-solid fa-circle-check text-[#15803d] mt-1 shrink-0"></i>
+                        <i className="fa-solid fa-circle-check text-[#76248a] mt-1 shrink-0"></i>
                         <span>Paid time off and bereavement support</span>
                       </li>
                       <li className="flex items-start gap-2">
-                        <i className="fa-solid fa-circle-check text-[#15803d] mt-1 shrink-0"></i>
+                        <i className="fa-solid fa-circle-check text-[#76248a] mt-1 shrink-0"></i>
                         <span>Ongoing professional development and room to grow within Akirapa</span>
                       </li>
                       <li className="flex items-start gap-2">
-                        <i className="fa-solid fa-circle-check text-[#15803d] mt-1 shrink-0"></i>
+                        <i className="fa-solid fa-circle-check text-[#76248a] mt-1 shrink-0"></i>
                         <span>Paid orientation and nurse-led specialized Dementia training</span>
                       </li>
                       <li className="flex items-start gap-2">
-                        <i className="fa-solid fa-circle-check text-[#15803d] mt-1 shrink-0"></i>
+                        <i className="fa-solid fa-circle-check text-[#76248a] mt-1 shrink-0"></i>
                         <span><strong>24/7 local RN support</strong> so you are never on your own</span>
                       </li>
                     </ul>
                   </div>
 
                   {/* Who does well here */}
-                  <div className="space-y-3 border-b border-red-100 pb-6">
+                  <div className="space-y-3 border-b border-purple-100 pb-6">
                     <h4 className="text-lg font-bold text-gray-900">Who does well here</h4>
                     <p className="text-gray-700 text-sm leading-relaxed">
                       You have a personal reason you do this work. You communicate warmly and listen well. You are flexible about travel and scheduling. You show up for every client the way you would want someone to show up for the people you love most. You will be proud of the caregivers you work alongside.
@@ -554,17 +553,17 @@ const Careers = () => {
                   </div>
 
                   {/* What we need from you */}
-                  <div className="space-y-3 border-b border-red-100 pb-6">
+                  <div className="space-y-3 border-b border-purple-100 pb-6">
                     <h4 className="text-lg font-bold text-gray-900">What we need from you</h4>
                     <ul className="space-y-2 text-sm text-gray-700">
                       {activeDetailJob.requirements.map((req, idx) => (
                         <li key={idx} className="flex items-start gap-2">
-                          <i className="fa-solid fa-check text-[#dc2626] font-bold mt-1 shrink-0"></i>
+                          <i className="fa-solid fa-check text-[#40ddd3] font-bold mt-1 shrink-0"></i>
                           <span>{req}</span>
                         </li>
                       ))}
                       <li className="flex items-start gap-2">
-                        <i className="fa-solid fa-check text-[#dc2626] font-bold mt-1 shrink-0"></i>
+                        <i className="fa-solid fa-check text-[#40ddd3] font-bold mt-1 shrink-0"></i>
                         <span>Legal authorization to work in the U.S.</span>
                       </li>
                     </ul>
@@ -586,9 +585,9 @@ const Careers = () => {
                   <div className="xmas-snow-card rounded-3xl overflow-hidden">
                     
                     {/* Header */}
-                    <div className="bg-gradient-to-r from-[#dc2626] to-[#b91c1c] text-white p-6 text-center space-y-1">
+                    <div className="bg-gradient-to-r from-[#76248a] to-[#561868] text-white p-6 text-center space-y-1">
                       <h3 className="text-xl font-extrabold text-white">Apply Now</h3>
-                      <p className="text-[#fef08a] text-xs font-semibold">
+                      <p className="text-[#40ddd3] text-xs font-semibold">
                         with our quick 3 minute Application!
                       </p>
                     </div>
@@ -729,15 +728,15 @@ const Careers = () => {
                               id="quickAgreed"
                               checked={quickForm.agreed}
                               onChange={(e) => setQuickForm({ ...quickForm, agreed: e.target.checked })}
-                              className="mt-0.5 rounded text-[#dc2626] focus:ring-[#fde047]"
+                              className="mt-0.5 rounded text-[#76248a] focus:ring-[#40ddd3]"
                             />
                             <label htmlFor="quickAgreed" className="text-[11px] text-gray-600 leading-snug cursor-pointer">
                               I agree to Akirapa Home Care's{" "}
-                              <Link to="/privacy" target="_blank" className="text-[#b91c1c] font-bold underline hover:text-[#991b1b]">
+                              <Link to="/privacy" target="_blank" className="text-[#76248a] font-bold underline hover:text-[#40ddd3]">
                                 Privacy Policy
                               </Link>{" "}
                               and{" "}
-                              <Link to="/terms" target="_blank" className="text-[#b91c1c] font-bold underline hover:text-[#991b1b]">
+                              <Link to="/terms" target="_blank" className="text-[#76248a] font-bold underline hover:text-[#40ddd3]">
                                 Terms of Service
                               </Link>.*
                             </label>
@@ -747,7 +746,7 @@ const Careers = () => {
                           <Button
                             type="submit"
                             disabled={loading}
-                            className="w-full bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold text-sm py-3.5 rounded-xl shadow-md transition-all hover:scale-105"
+                            className="w-full bg-[#76248a] hover:bg-[#561868] text-white font-extrabold text-sm py-3.5 rounded-xl shadow-md transition-all hover:scale-105"
                           >
                             {loading ? (
                               <span className="flex items-center gap-2">
@@ -769,7 +768,7 @@ const Careers = () => {
                           <button
                             type="button"
                             onClick={() => setSubmitted(false)}
-                            className="text-xs font-bold text-[#b91c1c] underline pt-2 block mx-auto"
+                            className="text-xs font-bold text-[#76248a] underline pt-2 block mx-auto"
                           >
                             Submit another response
                           </button>
@@ -780,7 +779,7 @@ const Careers = () => {
 
                   {/* Sidebar Job Alerts Card */}
                   <div className="xmas-snow-card rounded-2xl overflow-hidden">
-                    <div className="bg-[#15803d] text-white p-4 font-bold text-center text-sm">
+                    <div className="bg-[#76248a] text-white p-4 font-bold text-center text-sm">
                       Sign Up For Job Alerts!
                     </div>
                     <div className="bg-white p-5 space-y-3">
@@ -814,7 +813,7 @@ const Careers = () => {
                               id="alertAgreedDetail"
                               checked={alertAgreed}
                               onChange={(e) => setAlertAgreed(e.target.checked)}
-                              className="mt-0.5 rounded text-[#15803d]"
+                              className="mt-0.5 rounded text-[#76248a]"
                             />
                             <label htmlFor="alertAgreedDetail" className="text-[11px] text-gray-500 leading-tight">
                               I agree to job alert notifications.
@@ -822,7 +821,7 @@ const Careers = () => {
                           </div>
                           <Button
                             type="submit"
-                            className="w-full bg-[#15803d] hover:bg-[#166534] text-white font-extrabold text-xs py-2 rounded-xl"
+                            className="w-full bg-[#76248a] hover:bg-[#561868] text-white font-extrabold text-xs py-2 rounded-xl"
                           >
                             Send Me Jobs
                           </Button>
@@ -848,7 +847,7 @@ const Careers = () => {
               
               {/* Header */}
               <div className="space-y-2 text-left">
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#b91c1c] tracking-tight">
+                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#76248a] tracking-tight">
                   Current Job Listings
                 </h2>
                 <p className="text-gray-600 text-sm sm:text-base">
@@ -866,7 +865,7 @@ const Careers = () => {
                       placeholder="Search for job titles or locations..."
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
-                      className="pl-10 h-12 rounded-xl bg-gray-50 border-red-100 text-gray-800 text-sm focus:ring-[#dc2626]"
+                      className="pl-10 h-12 rounded-xl bg-gray-50 border-purple-100 text-gray-800 text-sm focus:ring-[#40ddd3]"
                     />
                     <i className="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-sm"></i>
                   </div>
@@ -875,7 +874,7 @@ const Careers = () => {
                     <button
                       type="button"
                       onClick={clearFilters}
-                      className="text-xs font-bold text-[#b91c1c] hover:underline self-end sm:self-center px-2 py-1"
+                      className="text-xs font-bold text-[#76248a] hover:underline self-end sm:self-center px-2 py-1"
                     >
                       Clear Filters
                     </button>
@@ -887,7 +886,7 @@ const Careers = () => {
                   <select
                     value={cityFilter}
                     onChange={(e) => setCityFilter(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-red-100 text-gray-700 text-xs font-medium focus:ring-[#dc2626]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="All">All Cities</option>
                     <option value="Burlington">Burlington, MA</option>
@@ -900,7 +899,7 @@ const Careers = () => {
                   <select
                     value={employmentTypeFilter}
                     onChange={(e) => setEmploymentTypeFilter(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-red-100 text-gray-700 text-xs font-medium focus:ring-[#dc2626]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="All">Employment Type</option>
                     <option value="Full Time">Full Time</option>
@@ -912,7 +911,7 @@ const Careers = () => {
                   <select
                     value={payTypeFilter}
                     onChange={(e) => setPayTypeFilter(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-red-100 text-gray-700 text-xs font-medium focus:ring-[#dc2626]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="All">Pay Frequency</option>
                     <option value="Hourly">Hourly Rate</option>
@@ -922,7 +921,7 @@ const Careers = () => {
                   <select
                     value={sortBy}
                     onChange={(e) => setSortBy(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-red-100 text-gray-700 text-xs font-medium focus:ring-[#dc2626]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="recent">Sort By: Recent</option>
                     <option value="title">Sort By: Title</option>
@@ -931,7 +930,7 @@ const Careers = () => {
                 </div>
 
                 {/* Jobs Status Counter Bar */}
-                <div className="pt-2 border-t border-red-100 flex items-center justify-between text-xs text-gray-500 italic">
+                <div className="pt-2 border-t border-purple-100 flex items-center justify-between text-xs text-gray-500 italic">
                   <span>Number of Jobs: <strong className="text-gray-800 not-italic font-bold">{filteredJobs.length}</strong></span>
                   <span>Click any title or Apply Now to open full job details</span>
                 </div>
@@ -943,14 +942,14 @@ const Careers = () => {
                 {/* Left Column: List of Job Openings */}
                 <div className="lg:col-span-8 xmas-snow-card rounded-2xl p-6 sm:p-8 text-left space-y-6">
                   {filteredJobs.length > 0 ? (
-                    <div className="divide-y divide-red-100">
+                    <div className="divide-y divide-purple-100">
                       {filteredJobs.map((job) => (
                         <div key={job.id} className="py-6 first:pt-0 last:pb-0 space-y-3">
                           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div className="space-y-1">
                               <h3
                                 onClick={() => handleSelectJobForDetail(job)}
-                                className="text-lg sm:text-xl font-bold text-[#b91c1c] hover:text-[#991b1b] cursor-pointer transition-colors leading-snug"
+                                className="text-lg sm:text-xl font-bold text-[#76248a] hover:text-[#561868] cursor-pointer transition-colors leading-snug"
                               >
                                 {job.title}
                               </h3>
@@ -965,7 +964,7 @@ const Careers = () => {
                             <div className="w-full sm:w-auto shrink-0 flex items-center justify-end sm:justify-start">
                               <Button
                                 onClick={() => handleSelectJobForDetail(job)}
-                                className="w-full sm:w-auto bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold text-xs px-5 py-2.5 rounded-xl shadow-xs transition-all hover:scale-105"
+                                className="w-full sm:w-auto bg-[#76248a] hover:bg-[#561868] text-white font-extrabold text-xs px-5 py-2.5 rounded-xl shadow-xs transition-all hover:scale-105"
                               >
                                 Apply Now
                               </Button>
@@ -982,7 +981,7 @@ const Careers = () => {
                       <button
                         type="button"
                         onClick={clearFilters}
-                        className="text-xs font-bold text-[#b91c1c] underline"
+                        className="text-xs font-bold text-[#76248a] underline"
                       >
                         Reset Search Filters
                       </button>
@@ -995,7 +994,7 @@ const Careers = () => {
                   
                   {/* Sidebar Card 1: Job Alerts */}
                   <div className="xmas-snow-card rounded-2xl overflow-hidden">
-                    <div className="bg-gradient-to-r from-[#dc2626] to-[#b91c1c] text-white p-4 font-bold text-center text-base tracking-wide">
+                    <div className="bg-gradient-to-r from-[#76248a] to-[#561868] text-white p-4 font-bold text-center text-base tracking-wide">
                       Sign Up For Job Alerts!
                     </div>
                     <div className="bg-white p-6 space-y-4">
@@ -1036,7 +1035,7 @@ const Careers = () => {
                               id="alertAgreedList"
                               checked={alertAgreed}
                               onChange={(e) => setAlertAgreed(e.target.checked)}
-                              className="mt-0.5 rounded text-[#dc2626] focus:ring-[#fde047]"
+                              className="mt-0.5 rounded text-[#76248a] focus:ring-[#40ddd3]"
                             />
                             <label htmlFor="alertAgreedList" className="text-[11px] text-gray-500 leading-tight cursor-pointer">
                               I agree to receive job alert emails and updates from Akirapa Home Care.
@@ -1045,7 +1044,7 @@ const Careers = () => {
 
                           <Button
                             type="submit"
-                            className="w-full bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold text-sm py-2.5 rounded-xl shadow-xs transition-all"
+                            className="w-full bg-[#76248a] hover:bg-[#561868] text-white font-extrabold text-sm py-2.5 rounded-xl shadow-xs transition-all"
                           >
                             Send Me Jobs
                           </Button>
@@ -1064,24 +1063,24 @@ const Careers = () => {
 
                   {/* Sidebar Card 2: Resources & Culture */}
                   <div className="xmas-snow-card rounded-2xl p-6 space-y-4">
-                    <h4 className="font-bold text-base border-b border-red-100 pb-3 text-[#15803d]">
+                    <h4 className="font-bold text-base border-b border-purple-100 pb-3 text-[#76248a]">
                       Resources & Culture
                     </h4>
                     <ul className="space-y-3 text-xs font-semibold text-gray-700">
-                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#b91c1c]">
-                        <span className="text-[#dc2626] font-bold">›</span>
+                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#76248a]">
+                        <span className="text-[#40ddd3] font-bold">›</span>
                         <span>What It Means to Work at Akirapa</span>
                       </li>
-                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#b91c1c]">
-                        <span className="text-[#dc2626] font-bold">›</span>
+                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#76248a]">
+                        <span className="text-[#40ddd3] font-bold">›</span>
                         <span>Akirapa Caregiver Success Stories</span>
                       </li>
-                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#b91c1c]">
-                        <span className="text-[#dc2626] font-bold">›</span>
+                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#76248a]">
+                        <span className="text-[#40ddd3] font-bold">›</span>
                         <span>Our Caregiver Interview & Hiring Process</span>
                       </li>
-                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#b91c1c]">
-                        <span className="text-[#dc2626] font-bold">›</span>
+                      <li className="flex items-center gap-1.5 cursor-pointer hover:text-[#76248a]">
+                        <span className="text-[#40ddd3] font-bold">›</span>
                         <span>Paid Nurse-Led Dementia Training</span>
                       </li>
                     </ul>

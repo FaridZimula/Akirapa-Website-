@@ -185,8 +185,8 @@ export default function CaseStudiesAndTestimonials() {
         </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-star text-sm text-[#b91c1c]"></i>
+          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-[#561868] font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-star text-sm text-[#561868]"></i>
             Real Stories · Documented Outcomes
           </div>
 
@@ -214,8 +214,8 @@ export default function CaseStudiesAndTestimonials() {
       <section className="py-16 sm:py-20 bg-white">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <div className="inline-flex items-center gap-2 bg-red-50 text-[#b91c1c] border border-red-200 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider mb-3">
-              <i className="fa-solid fa-video text-[#dc2626]"></i>
+            <div className="inline-flex items-center gap-2 bg-purple-50 text-[#76248a] border border-purple-200 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider mb-3">
+              <i className="fa-solid fa-video text-[#76248a]"></i>
               Consented Family Voices
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -247,7 +247,7 @@ export default function CaseStudiesAndTestimonials() {
                     
                     {/* Play Button Icon */}
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="w-14 h-14 rounded-full bg-[#dc2626] text-white border-2 border-[#fde047] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                      <div className="w-14 h-14 rounded-full bg-[#76248a] text-white border-2 border-[#40ddd3] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                         <i className="fa-solid fa-play text-lg ml-1"></i>
                       </div>
                     </div>
@@ -259,28 +259,28 @@ export default function CaseStudiesAndTestimonials() {
                   </div>
 
                   <div className="p-6">
-                    <Badge variant="outline" className="text-[10px] font-bold text-[#b91c1c] bg-red-50 border-red-200 mb-3">
+                    <Badge variant="outline" className="text-[10px] font-bold text-[#76248a] bg-purple-50 border-purple-200 mb-3">
                       {video.consentBadge}
                     </Badge>
 
-                    <h3 className="text-lg font-bold text-gray-900 mb-2 leading-snug group-hover:text-[#b91c1c] transition-colors">
+                    <h3 className="text-lg font-bold text-gray-900 mb-2 leading-snug group-hover:text-[#76248a] transition-colors">
                       "{video.headline}"
                     </h3>
 
-                    <blockquote className="text-xs sm:text-sm text-gray-600 italic border-l-2 border-[#dc2626] pl-3 my-3">
+                    <blockquote className="text-xs sm:text-sm text-gray-600 italic border-l-2 border-[#40ddd3] pl-3 my-3">
                       "{video.quote}"
                     </blockquote>
                   </div>
                 </div>
 
-                <div className="p-6 pt-0 border-t border-red-100 flex items-center justify-between">
+                <div className="p-6 pt-0 border-t border-purple-100 flex items-center justify-between">
                   <div>
                     <strong className="text-sm font-bold text-gray-900 block">{video.name}</strong>
                     <span className="text-xs text-gray-500">{video.relation} · {video.location}</span>
                   </div>
                   <button
                     onClick={() => setActiveVideoModal(video)}
-                    className="text-xs font-bold text-[#b91c1c] hover:underline flex items-center gap-1"
+                    className="text-xs font-bold text-[#76248a] hover:underline flex items-center gap-1"
                   >
                     <span>Read Story</span>
                     <i className="fa-solid fa-arrow-right text-[10px]"></i>
@@ -293,12 +293,12 @@ export default function CaseStudiesAndTestimonials() {
       </section>
 
       {/* Section 2: Clinical Recovery Case Studies */}
-      <section className="py-16 sm:py-20 xmas-winter-sky border-t border-red-100">
+      <section className="py-16 sm:py-20 xmas-winter-sky border-t border-purple-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div>
-              <div className="inline-flex items-center gap-2 bg-emerald-50 text-[#15803d] border border-emerald-200 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider mb-3">
-                <i className="fa-solid fa-clipboard-check text-[#15803d]"></i>
+              <div className="inline-flex items-center gap-2 bg-purple-50 text-[#76248a] border border-purple-200 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider mb-3">
+                <i className="fa-solid fa-clipboard-check text-[#40ddd3]"></i>
                 Anonymized Case Studies
               </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -323,8 +323,8 @@ export default function CaseStudiesAndTestimonials() {
                   onClick={() => setSelectedFilter(tab.id)}
                   className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                     selectedFilter === tab.id
-                      ? "bg-[#dc2626] text-white shadow-sm"
-                      : "bg-white text-gray-700 border border-red-100 hover:bg-red-50"
+                      ? "bg-[#76248a] text-white shadow-sm"
+                      : "bg-white text-gray-700 border border-purple-100 hover:bg-purple-50"
                   }`}
                 >
                   {tab.label}
@@ -339,9 +339,9 @@ export default function CaseStudiesAndTestimonials() {
                 key={study.id}
                 className="xmas-snow-card rounded-3xl p-6 sm:p-10 hover:shadow-lg transition-all"
               >
-                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-red-100 pb-6 mb-6">
+                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-purple-100 pb-6 mb-6">
                   <div>
-                    <div className="flex flex-wrap items-center gap-2 text-xs font-bold text-[#b91c1c] uppercase tracking-wider mb-1">
+                    <div className="flex flex-wrap items-center gap-2 text-xs font-bold text-[#76248a] uppercase tracking-wider mb-1">
                       <span>{study.location}</span>
                       <span>·</span>
                       <span className="text-gray-500 font-normal">{study.timeframe}</span>
@@ -357,8 +357,8 @@ export default function CaseStudiesAndTestimonials() {
                   {/* Outcome Metrics */}
                   <div className="flex flex-wrap gap-3">
                     {study.metrics.map((m, mIdx) => (
-                      <div key={mIdx} className="bg-red-50 p-3 rounded-2xl border border-red-100 text-center min-w-[110px]">
-                        <span className="text-xs font-bold text-[#b91c1c] block">{m.value}</span>
+                      <div key={mIdx} className="bg-purple-50 p-3 rounded-2xl border border-purple-100 text-center min-w-[110px]">
+                        <span className="text-xs font-bold text-[#76248a] block">{m.value}</span>
                         <span className="text-[10px] text-gray-500 uppercase tracking-wider">{m.label}</span>
                       </div>
                     ))}
@@ -373,16 +373,16 @@ export default function CaseStudiesAndTestimonials() {
                     <p className="text-gray-700 leading-relaxed">{study.challenge}</p>
                   </div>
 
-                  <div className="bg-red-50/60 p-4 rounded-2xl border border-red-100">
-                    <strong className="text-[#b91c1c] font-bold block mb-2 flex items-center gap-1.5">
-                      <i className="fa-solid fa-user-nurse text-[#dc2626]"></i> Akirapa Intervention
+                  <div className="bg-purple-50/60 p-4 rounded-2xl border border-purple-100">
+                    <strong className="text-[#76248a] font-bold block mb-2 flex items-center gap-1.5">
+                      <i className="fa-solid fa-user-nurse text-[#76248a]"></i> Akirapa Intervention
                     </strong>
                     <p className="text-gray-700 leading-relaxed">{study.intervention}</p>
                   </div>
 
-                  <div className="bg-emerald-50/60 p-4 rounded-2xl border border-emerald-100">
-                    <strong className="text-emerald-950 font-bold block mb-2 flex items-center gap-1.5">
-                      <i className="fa-solid fa-circle-check text-emerald-600"></i> Documented Outcome
+                  <div className="bg-sky-50/70 p-4 rounded-2xl border border-sky-100">
+                    <strong className="text-sky-950 font-bold block mb-2 flex items-center gap-1.5">
+                      <i className="fa-solid fa-circle-check text-[#0d9488]"></i> Documented Outcome
                     </strong>
                     <p className="text-gray-700 leading-relaxed">{study.outcome}</p>
                   </div>
@@ -394,7 +394,7 @@ export default function CaseStudiesAndTestimonials() {
           {/* Real Shift Report Cross-Link */}
           <div className="mt-12 xmas-red-panel text-white rounded-3xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
             <div className="space-y-2 text-center md:text-left">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#fef08a]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#40ddd3]">
                 Want to see the actual daily documentation?
               </span>
               <h3 className="text-2xl sm:text-3xl font-black">
@@ -404,7 +404,7 @@ export default function CaseStudiesAndTestimonials() {
                 See the exact 8-point welfare check, GPS verification timestamps, and CNA shift notes that made these outcomes possible.
               </p>
             </div>
-            <Button asChild size="lg" className="bg-[#15803d] hover:bg-[#166534] text-white border-2 border-[#fde047] font-black px-6 rounded-xl shrink-0 shadow-md">
+            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] border-2 border-[#fde047] font-black px-6 rounded-xl shrink-0 shadow-md">
               <Link to="/sample-shift-report">Explore Realistic Shift Report</Link>
             </Button>
           </div>
@@ -415,16 +415,16 @@ export default function CaseStudiesAndTestimonials() {
       {/* Video Modal with Full Transcript */}
       {activeVideoModal && (
         <div className="fixed inset-0 z-50 bg-gray-950/80 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto border border-red-100">
+          <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto border border-purple-100">
             <button
               onClick={() => setActiveVideoModal(null)}
-              className="absolute top-4 right-4 w-9 h-9 rounded-full bg-red-50 hover:bg-red-100 text-[#b91c1c] flex items-center justify-center"
+              className="absolute top-4 right-4 w-9 h-9 rounded-full bg-purple-50 hover:bg-purple-100 text-[#76248a] flex items-center justify-center"
             >
               <i className="fa-solid fa-xmark text-lg"></i>
             </button>
 
             <div className="flex items-center gap-2 mb-3">
-              <Badge className="bg-[#dc2626] text-white text-[11px] font-bold">
+              <Badge className="bg-[#76248a] text-white text-[11px] font-bold">
                 {activeVideoModal.consentBadge}
               </Badge>
               <span className="text-xs text-gray-500 font-mono">Duration: {activeVideoModal.duration}</span>
@@ -446,7 +446,7 @@ export default function CaseStudiesAndTestimonials() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-gray-950/80 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#dc2626] text-white border border-[#fde047] flex items-center justify-center font-bold">
+                  <div className="w-10 h-10 rounded-full bg-[#76248a] text-white border border-[#40ddd3] flex items-center justify-center font-bold">
                     <i className="fa-solid fa-play text-sm ml-0.5"></i>
                   </div>
                   <div className="text-xs">
@@ -458,8 +458,8 @@ export default function CaseStudiesAndTestimonials() {
             </div>
 
             {/* Complete Transcript */}
-            <div className="bg-red-50/50 p-4 rounded-2xl border border-red-100 mb-6">
-              <strong className="text-xs font-bold uppercase tracking-wider text-[#b91c1c] block mb-2">
+            <div className="bg-purple-50/50 p-4 rounded-2xl border border-purple-100 mb-6">
+              <strong className="text-xs font-bold uppercase tracking-wider text-[#76248a] block mb-2">
                 Complete Interview Transcript:
               </strong>
               <p className="text-xs sm:text-sm text-gray-700 leading-relaxed italic">
@@ -471,7 +471,7 @@ export default function CaseStudiesAndTestimonials() {
               <Button onClick={() => setActiveVideoModal(null)} variant="outline" className="rounded-xl text-xs font-bold">
                 Close
               </Button>
-              <Button asChild className="bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold rounded-xl text-xs">
+              <Button asChild className="bg-[#76248a] hover:bg-[#561868] text-white font-bold rounded-xl text-xs">
                 <Link to="/contact">Discuss Mom's Care with Mary, RN</Link>
               </Button>
             </div>
@@ -480,7 +480,7 @@ export default function CaseStudiesAndTestimonials() {
       )}
 
       {/* Bottom CTA */}
-      <section className="py-16 bg-white border-t border-red-100 text-center">
+      <section className="py-16 bg-white border-t border-purple-100 text-center">
         <div className="container-narrow mx-auto px-4 max-w-2xl space-y-5">
           <h2 className="text-2xl sm:text-3xl font-black text-gray-900">
             Write Your Family's Relief Story Today
@@ -489,10 +489,10 @@ export default function CaseStudiesAndTestimonials() {
             No parent should face a difficult health decline alone, and no adult child should have to bear the burden without help. Book a free in-home assessment today.
           </p>
           <div className="flex flex-wrap justify-center gap-4 pt-2">
-            <Button asChild size="lg" className="bg-[#dc2626] hover:bg-[#b91c1c] text-white font-black px-6 rounded-xl shadow-md button-shimmer">
+            <Button asChild size="lg" className="bg-[#76248a] hover:bg-[#561868] text-white font-black px-6 rounded-xl shadow-md button-shimmer">
               <Link to="/contact">Schedule Free In-Home Assessment</Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-2 border-[#15803d] text-[#15803d] hover:bg-emerald-50 font-bold px-6 rounded-xl">
+            <Button asChild variant="outline" size="lg" className="border-2 border-[#76248a] text-[#76248a] hover:bg-purple-50 font-bold px-6 rounded-xl">
               <Link to="/pricing">Review Transparent Rates</Link>
             </Button>
           </div>

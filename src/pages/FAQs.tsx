@@ -196,8 +196,8 @@ export default function FAQs() {
         <div className="absolute inset-0 xmas-snow-dots opacity-45 pointer-events-none"></div>
         <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-20 text-center">
-          <Badge className="bg-[#fef08a] text-gray-950 hover:bg-[#fde047] font-black uppercase tracking-wider text-xs px-3.5 py-1 mb-4 shadow-sm inline-flex items-center gap-1.5">
-            <i className="fa-solid fa-circle-question text-[#b91c1c]"></i> Help &amp; Guidance Center
+          <Badge className="bg-[#40ddd3] text-[#561868] hover:bg-[#34c4ba] font-black uppercase tracking-wider text-xs px-3.5 py-1 mb-4 shadow-sm inline-flex items-center gap-1.5">
+            <i className="fa-solid fa-circle-question text-[#561868]"></i> Help &amp; Guidance Center
           </Badge>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight max-w-4xl mx-auto leading-tight mb-4">
             Frequently Asked Questions
@@ -214,7 +214,7 @@ export default function FAQs() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search questions (e.g. transportation, CNA, staffing, cost)..."
-              className="w-full pl-11 pr-10 py-3.5 rounded-2xl bg-white text-gray-900 placeholder-gray-400 font-medium text-sm sm:text-base shadow-xl border border-white/20 focus:outline-hidden focus:ring-2 focus:ring-[#fde047]"
+              className="w-full pl-11 pr-10 py-3.5 rounded-2xl bg-white text-gray-900 placeholder-gray-400 font-medium text-sm sm:text-base shadow-xl border border-white/20 focus:outline-hidden focus:ring-2 focus:ring-[#40ddd3]"
             />
             {searchQuery && (
               <button
@@ -243,11 +243,11 @@ export default function FAQs() {
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs ${
                     active
-                      ? "bg-[#dc2626] text-white shadow-md scale-105"
-                      : "bg-white text-gray-700 hover:bg-red-50 border border-red-100"
+                      ? "bg-[#76248a] text-white shadow-md scale-105"
+                      : "bg-white text-gray-700 hover:bg-purple-50 border border-purple-100"
                   }`}
                 >
-                  <i className={`${cat.icon} ${active ? "text-[#fef08a]" : "text-[#dc2626]"}`}></i>
+                  <i className={`${cat.icon} ${active ? "text-[#40ddd3]" : "text-[#76248a]"}`}></i>
                   <span>{cat.label}</span>
                 </button>
               );
@@ -255,15 +255,15 @@ export default function FAQs() {
           </div>
 
           {/* Control Bar: Result count & Expand/Collapse */}
-          <div className="flex items-center justify-between border-b border-red-100 pb-4 mb-6 text-sm text-gray-600">
+          <div className="flex items-center justify-between border-b border-purple-100 pb-4 mb-6 text-sm text-gray-600">
             <span className="font-semibold">
-              Showing <span className="text-[#b91c1c] font-bold">{filteredFaqs.length}</span> questions
+              Showing <span className="text-[#76248a] font-bold">{filteredFaqs.length}</span> questions
               {selectedCategory !== "all" && ` in ${CATEGORIES.find((c) => c.id === selectedCategory)?.label}`}
             </span>
             <div className="flex items-center gap-3">
               <button
                 onClick={expandAll}
-                className="text-xs font-bold text-[#b91c1c] hover:underline"
+                className="text-xs font-bold text-[#76248a] hover:underline"
               >
                 Expand All
               </button>
@@ -279,8 +279,8 @@ export default function FAQs() {
 
           {/* FAQ Accordion List */}
           {filteredFaqs.length === 0 ? (
-            <div className="text-center py-16 bg-white rounded-2xl border border-red-100 p-8 shadow-xs">
-              <div className="w-14 h-14 rounded-full bg-red-50 text-[#dc2626] flex items-center justify-center mx-auto mb-4 text-2xl">
+            <div className="text-center py-16 bg-white rounded-2xl border border-purple-100 p-8 shadow-xs">
+              <div className="w-14 h-14 rounded-full bg-purple-50 text-[#76248a] flex items-center justify-center mx-auto mb-4 text-2xl">
                 <i className="fa-solid fa-question"></i>
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">No matching questions found</h3>
@@ -292,7 +292,7 @@ export default function FAQs() {
                   setSearchQuery("");
                   setSelectedCategory("all");
                 }}
-                className="bg-[#dc2626] text-white hover:bg-[#b91c1c] font-bold"
+                className="bg-[#76248a] text-white hover:bg-[#561868] font-bold"
               >
                 View All Questions
               </Button>
@@ -306,8 +306,8 @@ export default function FAQs() {
                     key={faq.id}
                     className={`rounded-2xl transition-all duration-300 border bg-white ${
                       isOpen
-                        ? "border-[#dc2626]/40 shadow-md ring-1 ring-[#dc2626]/10"
-                        : "border-red-100 hover:border-red-200 shadow-xs"
+                        ? "border-[#76248a]/40 shadow-md ring-1 ring-[#76248a]/10"
+                        : "border-purple-100 hover:border-purple-200 shadow-xs"
                     }`}
                   >
                     <button
@@ -317,11 +317,11 @@ export default function FAQs() {
                     >
                       <div className="flex-1 pr-2">
                         <div className="flex items-center gap-2 mb-1.5">
-                          <span className="text-[11px] uppercase font-black tracking-wider text-[#b91c1c] bg-red-50 px-2 py-0.5 rounded-md border border-red-100">
+                          <span className="text-[11px] uppercase font-black tracking-wider text-[#76248a] bg-purple-50 px-2 py-0.5 rounded-md border border-purple-100">
                             {faq.categoryLabel}
                           </span>
                           {faq.highlight && (
-                            <span className="text-[10px] uppercase font-extrabold tracking-wider text-[#166534] bg-green-100 px-2 py-0.5 rounded-md">
+                            <span className="text-[10px] uppercase font-extrabold tracking-wider text-[#0f766e] bg-[#40ddd3]/20 px-2 py-0.5 rounded-md">
                               Popular Question
                             </span>
                           )}
@@ -333,8 +333,8 @@ export default function FAQs() {
                       <div
                         className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 transition-transform duration-300 ${
                           isOpen
-                            ? "bg-[#dc2626] text-white rotate-180"
-                            : "bg-red-50 text-[#b91c1c]"
+                            ? "bg-[#76248a] text-white rotate-180"
+                            : "bg-purple-50 text-[#76248a]"
                         }`}
                       >
                         <i className="fa-solid fa-chevron-down text-sm"></i>
@@ -359,7 +359,7 @@ export default function FAQs() {
             <ChristmasGarlandStrip className="absolute top-0 inset-x-0" />
             <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left pt-2">
               <div className="space-y-3 max-w-xl">
-                <span className="text-xs uppercase tracking-wider font-extrabold text-[#fef08a]">
+                <span className="text-xs uppercase tracking-wider font-extrabold text-[#40ddd3]">
                   Have a Question Not Listed Here?
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-black text-white leading-tight">
@@ -370,10 +370,10 @@ export default function FAQs() {
                 </p>
                 <div className="pt-2 flex flex-wrap gap-4 justify-center md:justify-start text-xs text-white/90">
                   <span className="flex items-center gap-1.5">
-                    <i className="fa-solid fa-phone text-[#fef08a]"></i> +1 781-226-9910 (24/7 Helpline)
+                    <i className="fa-solid fa-phone text-[#40ddd3]"></i> +1 781-226-9910 (24/7 Helpline)
                   </span>
                   <span className="flex items-center gap-1.5">
-                    <i className="fa-solid fa-location-dot text-[#fef08a]"></i> 281 Cambridge Street, Burlington, MA 01803
+                    <i className="fa-solid fa-location-dot text-[#40ddd3]"></i> 281 Cambridge Street, Burlington, MA 01803
                   </span>
                 </div>
               </div>
@@ -381,9 +381,9 @@ export default function FAQs() {
               <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
                 <a
                   href="tel:+17812269910"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-black text-sm transition-all duration-300 shadow-lg hover:scale-105"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-black text-sm transition-all duration-300 shadow-lg hover:scale-105"
                 >
-                  <i className="fa-solid fa-phone text-[#b91c1c]"></i>
+                  <i className="fa-solid fa-phone text-[#561868]"></i>
                   <span>Call Us Now</span>
                 </a>
                 <Link

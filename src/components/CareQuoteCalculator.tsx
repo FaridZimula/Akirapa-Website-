@@ -165,7 +165,7 @@ export const CareQuoteCalculator: React.FC = () => {
               <div>
                 <button
                   type="submit"
-                  className="w-full h-12 sm:h-14 bg-[#15803d] hover:bg-[#166534] text-white border-2 border-[#fde047] font-black tracking-wider uppercase text-sm sm:text-base rounded-xl shadow-lg transition-all duration-300 hover:scale-[1.03] active:scale-[0.98] button-shimmer flex items-center justify-center cursor-pointer"
+                  className="w-full h-12 sm:h-14 bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] border-2 border-[#fef08a] font-black tracking-wider uppercase text-sm sm:text-base rounded-xl shadow-lg transition-all duration-300 hover:scale-[1.03] active:scale-[0.98] button-shimmer flex items-center justify-center cursor-pointer"
                 >
                   SUBMIT
                 </button>

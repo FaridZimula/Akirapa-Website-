@@ -35,9 +35,9 @@ const renderArticleContent = (content: string) => {
           {currentList.map((item, idx) => (
             <div
               key={idx}
-              className="flex items-start gap-4 p-4 rounded-2xl bg-red-50/40 border border-red-100 shadow-xs hover:border-[#dc2626]/40 transition-colors text-left"
+              className="flex items-start gap-4 p-4 rounded-2xl bg-purple-50/40 border border-purple-100 shadow-xs hover:border-[#76248a]/40 transition-colors text-left"
             >
-              <div className="flex-shrink-0 w-8 h-8 rounded-xl bg-[#dc2626] text-white font-black flex items-center justify-center text-sm shadow-sm mt-0.5">
+              <div className="flex-shrink-0 w-8 h-8 rounded-xl bg-[#76248a] text-white font-black flex items-center justify-center text-sm shadow-sm mt-0.5">
                 {item.num ? item.num : <i className="fa-solid fa-check text-xs"></i>}
               </div>
               <div className="space-y-1 text-left flex-1">
@@ -75,15 +75,15 @@ const renderArticleContent = (content: string) => {
     if (heading2Match) {
       flushList();
       elements.push(
-        <h2 key={index} className="text-2xl font-black text-[#b91c1c] mt-8 mb-4 text-left border-b border-red-100 pb-2">
+        <h2 key={index} className="text-2xl font-black text-[#561868] mt-8 mb-4 text-left border-b border-purple-100 pb-2">
           {parseBoldText(heading2Match[1])}
         </h2>
       );
     } else if (heading3Match) {
       flushList();
       elements.push(
-        <h3 key={index} className="text-xl font-bold text-[#dc2626] mt-6 mb-3 text-left flex items-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-[#15803d] inline-block"></span>
+        <h3 key={index} className="text-xl font-bold text-[#76248a] mt-6 mb-3 text-left flex items-center gap-2">
+          <span className="w-2 h-2 rounded-full bg-[#40ddd3] inline-block"></span>
           {parseBoldText(heading3Match[1])}
         </h3>
       );
@@ -206,7 +206,7 @@ const BlogPostPage = () => {
             alt={post.title}
             className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#dc2626]/70 via-[#b91c1c]/65 to-[#dc2626]/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#76248a]/70 via-[#561868]/65 to-[#76248a]/80" />
         </div>
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-4">
           <div className="flex items-center gap-2 text-xs text-white/80 font-medium">
@@ -221,22 +221,22 @@ const BlogPostPage = () => {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-white/90 font-medium pt-1">
             <span className="flex items-center gap-1.5">
-              <i className="fa-solid fa-user text-[#fef08a]"></i>
+              <i className="fa-solid fa-user text-[#40ddd3]"></i>
               {post.author}
             </span>
             <span className="flex items-center gap-1.5">
-              <i className="fa-solid fa-calendar-days text-[#fef08a]"></i>
+              <i className="fa-solid fa-calendar-days text-[#40ddd3]"></i>
               {post.date}
             </span>
             <span className="flex items-center gap-1.5">
-              <i className="fa-solid fa-clock text-[#fef08a]"></i>
+              <i className="fa-solid fa-clock text-[#40ddd3]"></i>
               {post.readTime}
             </span>
             <span className="bg-white/20 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide border border-white/20">
               {post.category}
             </span>
-            <span className="flex items-center gap-1.5 bg-white/15 text-[#fef08a] text-xs font-bold px-3 py-1 rounded-full border border-[#fde047]/40">
-              <i className="fa-regular fa-eye text-[#fef08a]"></i>
+            <span className="flex items-center gap-1.5 bg-[#40ddd3]/20 text-[#40ddd3] text-xs font-bold px-3 py-1 rounded-full border border-[#40ddd3]/40">
+              <i className="fa-regular fa-eye text-[#40ddd3]"></i>
               <span>{views.toLocaleString()} views</span>
             </span>
           </div>
@@ -262,7 +262,7 @@ const BlogPostPage = () => {
                 </div>
 
                 {/* Excerpt highlight */}
-                <p className="font-semibold text-lg text-gray-900 text-left border-l-4 border-[#dc2626] pl-4 py-1 bg-red-50/70 rounded-r-xl">
+                <p className="font-semibold text-lg text-gray-900 text-left border-l-4 border-[#76248a] pl-4 py-1 bg-purple-50/70 rounded-r-xl">
                   {post.excerpt}
                 </p>
 
@@ -301,29 +301,29 @@ const BlogPostPage = () => {
                 )}
 
                 {/* CTA Box */}
-                <div className="p-6 rounded-2xl bg-red-50/70 border border-red-200 mt-8 text-left space-y-2">
-                  <h3 className="font-bold text-[#b91c1c] text-lg text-left">
+                <div className="p-6 rounded-2xl bg-purple-50/70 border border-purple-200 mt-8 text-left space-y-2">
+                  <h3 className="font-bold text-[#76248a] text-lg text-left">
                     Need Dedicated Care Support in Burlington, MA?
                   </h3>
                   <p className="text-gray-700 text-sm leading-relaxed text-left">
                     At Akirapa Home Care headquartered at 281 Cambridge Street, Burlington, MA 01803, our certified nursing assistants and care managers work closely with families across Greater Boston to implement these strategies seamlessly. Whether your family needs hourly support or continuous 24/7 care, we are here to support your journey.
                   </p>
                   <div className="pt-3 flex flex-col sm:flex-row gap-3">
-                    <Button asChild className="bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold rounded-xl">
+                    <Button asChild className="bg-[#76248a] hover:bg-[#561868] text-white font-bold rounded-xl">
                       <Link to="/contact">Schedule Free Assessment</Link>
                     </Button>
-                    <Button asChild variant="outline" className="border-[#dc2626] text-[#b91c1c] hover:bg-red-50 rounded-xl">
+                    <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] hover:bg-purple-50 rounded-xl">
                       <Link to="/contact">View Burlington Office</Link>
                     </Button>
-                    <Button asChild variant="outline" className="border-[#15803d] text-[#15803d] hover:bg-emerald-50 rounded-xl">
+                    <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] hover:bg-purple-50 rounded-xl">
                       <a href="tel:+17812269910">Call +1 781-226-9910</a>
                     </Button>
                   </div>
                 </div>
 
                 {/* Back Link */}
-                <div className="pt-4 border-t border-red-100">
-                  <Button asChild variant="outline" className="border-[#dc2626] text-[#b91c1c] hover:bg-red-50">
+                <div className="pt-4 border-t border-purple-100">
+                  <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] hover:bg-purple-50">
                     <Link to="/blog">← Back to All Articles</Link>
                   </Button>
                 </div>
@@ -342,7 +342,7 @@ const BlogPostPage = () => {
                       to={`/blog/${p.slug}`}
                       className="flex items-start gap-3 group"
                     >
-                      <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 border border-red-100">
+                      <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 border border-purple-100">
                         <img
                           src={p.image}
                           alt={p.title}
@@ -350,7 +350,7 @@ const BlogPostPage = () => {
                         />
                       </div>
                       <div className="space-y-1">
-                        <p className="font-bold text-sm text-gray-900 group-hover:text-[#b91c1c] transition-colors leading-snug">
+                        <p className="font-bold text-sm text-gray-900 group-hover:text-[#76248a] transition-colors leading-snug">
                           {p.title}
                         </p>
                         <span className="text-xs text-gray-500">{p.readTime}</span>
@@ -362,7 +362,7 @@ const BlogPostPage = () => {
 
               {/* Contact CTA */}
               <div className="xmas-red-panel text-white p-6 rounded-3xl shadow-lg space-y-4">
-                <i className="fa-solid fa-phone-volume text-3xl text-[#fef08a]"></i>
+                <i className="fa-solid fa-phone-volume text-3xl text-[#40ddd3]"></i>
                 <h3 className="font-black text-white text-lg leading-snug">
                   Ready for a Free Care Assessment?
                 </h3>
@@ -371,9 +371,9 @@ const BlogPostPage = () => {
                 </p>
                 <a
                   href="tel:+17812269910"
-                  className="flex items-center gap-2 bg-[#15803d] hover:bg-[#166534] text-white font-extrabold px-5 py-3 rounded-xl transition-all hover:scale-105 text-sm border border-[#fde047]"
+                  className="flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-extrabold px-5 py-3 rounded-xl transition-all hover:scale-105 text-sm border border-[#fde047]"
                 >
-                  <i className="fa-solid fa-phone text-[#fef08a]"></i>
+                  <i className="fa-solid fa-phone text-[#561868]"></i>
                   Call +1 781-226-9910
                 </a>
               </div>

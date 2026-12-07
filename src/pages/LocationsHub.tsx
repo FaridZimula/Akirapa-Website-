@@ -6,7 +6,6 @@ import { massachusettsLocations } from "@/data/massachusettsLocations";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
 import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
-import { HollySprigIcon } from "@/components/christmas/SantaHatOrnament";
 
 export default function LocationsHub() {
   const hubItemListSchema = {
@@ -43,8 +42,8 @@ export default function LocationsHub() {
         <div className="absolute inset-0 xmas-snow-dots opacity-45 pointer-events-none" />
         <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-6 relative z-20">
-          <span className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-map-location-dot text-[#b91c1c]"></i>
+          <span className="inline-flex items-center gap-2 bg-[#40ddd3] text-[#561868] font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-map-location-dot text-[#561868]"></i>
             <span>Middlesex County & Greater Massachusetts</span>
           </span>
 
@@ -59,9 +58,9 @@ export default function LocationsHub() {
           <div className="pt-2">
             <a
               href="tel:+17812269910"
-              className="inline-flex items-center gap-2 bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-black px-8 py-3.5 rounded-2xl shadow-lg transition-transform hover:scale-105 active:scale-95 text-sm sm:text-base button-shimmer"
+              className="inline-flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-black px-8 py-3.5 rounded-2xl shadow-lg transition-transform hover:scale-105 active:scale-95 text-sm sm:text-base button-shimmer"
             >
-              <i className="fa-solid fa-phone text-[#b91c1c]"></i>
+              <i className="fa-solid fa-phone text-[#561868]"></i>
               <span>24/7 Care Helpline: +1 781-226-9910</span>
             </a>
           </div>
@@ -70,7 +69,7 @@ export default function LocationsHub() {
       </section>
 
       {/* Locations Grid */}
-      <section className="py-16 md:py-24 bg-white border-b border-red-100">
+      <section className="py-16 md:py-24 bg-white border-b border-purple-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-4">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-gray-900">
@@ -89,13 +88,13 @@ export default function LocationsHub() {
                   key={loc.slug}
                   className={`rounded-2xl p-6 border transition-all duration-300 flex flex-col justify-between relative ${
                     isHQ
-                      ? "bg-red-50/60 border-[#dc2626] shadow-md ring-2 ring-[#fde047]"
-                      : "xmas-snow-card hover:border-[#dc2626]/50"
+                      ? "bg-purple-50/70 border-[#76248a] shadow-md ring-2 ring-[#fde047]"
+                      : "xmas-snow-card hover:border-[#76248a]/50"
                   }`}
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <span className="text-xs font-black uppercase tracking-wider text-[#b91c1c] bg-white px-3 py-1 rounded-full border border-red-200">
+                      <span className="text-xs font-black uppercase tracking-wider text-[#76248a] bg-white px-3 py-1 rounded-full border border-purple-200">
                         {isHQ ? "★ Headquarters" : loc.county}
                       </span>
                       <span className="text-xs font-semibold text-gray-500">
@@ -117,15 +116,15 @@ export default function LocationsHub() {
                     </p>
                   </div>
 
-                  <div className="pt-6 mt-4 border-t border-red-100 flex items-center justify-between">
+                  <div className="pt-6 mt-4 border-t border-purple-100 flex items-center justify-between">
                     <Link
                       to={`/locations/${loc.slug}`}
-                      className="text-sm font-bold text-[#b91c1c] hover:text-[#991b1b] inline-flex items-center gap-1.5"
+                      className="text-sm font-bold text-[#76248a] hover:text-[#561868] inline-flex items-center gap-1.5"
                     >
                       <span>View {loc.cityName} Care Page</span>
                       <i className="fa-solid fa-arrow-right text-xs"></i>
                     </Link>
-                    <span className="text-[11px] font-bold bg-green-100 text-[#166534] px-2 py-0.5 rounded-full">
+                    <span className="text-[11px] font-bold bg-[#40ddd3]/20 text-[#0f766e] px-2 py-0.5 rounded-full">
                       CNAs Available
                     </span>
                   </div>
@@ -136,7 +135,6 @@ export default function LocationsHub() {
 
           {/* Quick FAQ / Guidance */}
           <div className="xmas-snow-card rounded-3xl p-8 max-w-4xl mx-auto space-y-4 relative overflow-hidden">
-            <HollySprigIcon className="w-10 h-8 absolute top-5 right-6 opacity-85" />
             <h3 className="text-xl font-bold text-gray-900">
               Don't See Your Exact Massachusetts Town Listed?
             </h3>
@@ -144,7 +142,7 @@ export default function LocationsHub() {
               We frequently accommodate clients throughout Middlesex, Suffolk, Essex, and Norfolk Counties. Contact our Burlington care coordination office at <strong>+1 781-226-9910</strong> to confirm caregiver availability in your neighborhood.
             </p>
             <div className="pt-2">
-              <Button asChild className="bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold rounded-xl text-sm">
+              <Button asChild className="bg-[#76248a] hover:bg-[#561868] text-white font-bold rounded-xl text-sm">
                 <Link to="/contact">Request Care Assessment</Link>
               </Button>
             </div>

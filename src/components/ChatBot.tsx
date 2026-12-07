@@ -130,8 +130,8 @@ export const ChatBot = () => {
     <div className="fixed bottom-36 right-4 sm:bottom-36 sm:right-8 z-50 flex flex-col items-end pointer-events-auto">
       {/* Floating Tooltip Bubble when unopened */}
       {!isOpen && showTooltip && (
-        <div className="hidden sm:flex mb-3 max-w-[calc(100vw-3rem)] bg-white/95 backdrop-blur-md text-[#b91c1c] font-bold text-xs py-2 px-3.5 sm:px-4 rounded-2xl shadow-xl border border-red-200 items-center gap-2 animate-bounce">
-          <i className="fa-solid fa-comments text-[#dc2626] shrink-0"></i>
+        <div className="hidden sm:flex mb-3 max-w-[calc(100vw-3rem)] bg-white/95 backdrop-blur-md text-[#76248a] font-bold text-xs py-2 px-3.5 sm:px-4 rounded-2xl shadow-xl border border-[#76248a]/20 items-center gap-2 animate-bounce">
+          <i className="fa-solid fa-comments text-[#76248a] shrink-0"></i>
           <span className="truncate">Chat with Akirapa Assistant</span>
           <button
             onClick={(e) => { e.stopPropagation(); setShowTooltip(false); }}
@@ -147,20 +147,20 @@ export const ChatBot = () => {
       {!isOpen && (
         <button
           onClick={toggleChat}
-          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#dc2626] to-[#b91c1c] hover:from-[#b91c1c] hover:to-[#991b1b] text-white shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group border-2 border-[#fde047] focus:outline-none focus:ring-2 focus:ring-[#dc2626]/50"
+          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#76248a] to-[#561868] hover:from-[#561868] hover:to-[#76248a] text-white shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group border-2 border-[#fde047] focus:outline-none focus:ring-2 focus:ring-[#76248a]/50"
           aria-label="Open Live Chatbot"
         >
           <SantaHatOrnament className="w-7 h-7 -top-3.5 -left-1.5" />
-          <div className="absolute -top-1 -right-1 w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full bg-[#fde047] border-2 border-white animate-pulse" />
+          <div className="absolute -top-1 -right-1 w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full bg-[#40ddd3] border-2 border-white animate-pulse" />
           <i className="fa-solid fa-robot text-xl sm:text-2xl text-white transition-transform group-hover:rotate-12"></i>
         </button>
       )}
 
       {/* Interactive Floating Chat Window */}
       {isOpen && (
-        <div className="w-[calc(100vw-2rem)] sm:w-[380px] max-w-[380px] h-[520px] max-h-[75vh] bg-white rounded-3xl shadow-2xl border border-red-100 flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-300">
+        <div className="w-[calc(100vw-2rem)] sm:w-[380px] max-w-[380px] h-[520px] max-h-[75vh] bg-white rounded-3xl shadow-2xl border border-purple-100 flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-300">
           {/* Header */}
-          <div className="bg-gradient-to-r from-[#dc2626] via-[#b91c1c] to-[#dc2626] text-white p-4 flex items-center justify-between shadow-md border-b border-red-700/20">
+          <div className="bg-gradient-to-r from-[#561868] via-[#76248a] to-[#561868] text-white p-4 flex items-center justify-between shadow-md border-b border-purple-900/20">
             <div className="flex items-center gap-3">
               <div className="relative w-10 h-10 rounded-2xl bg-white/20 flex items-center justify-center border border-[#fde047]/60">
                 <SantaHatOrnament className="w-6 h-6 -top-2.5 -left-1.5" />
@@ -169,7 +169,7 @@ export const ChatBot = () => {
               <div>
                 <h3 className="font-extrabold text-sm leading-tight text-white">Akirapa Assistant</h3>
                 <div className="flex items-center gap-1.5 pt-0.5">
-                  <span className="w-2 h-2 rounded-full bg-[#fde047] animate-pulse"></span>
+                  <span className="w-2 h-2 rounded-full bg-[#40ddd3] animate-pulse"></span>
                   <span className="text-[11px] text-white/95 font-medium">24/7 Support Online</span>
                 </div>
               </div>
@@ -200,15 +200,15 @@ export const ChatBot = () => {
                 className={`flex gap-2 ${msg.sender === "user" ? "justify-end" : "justify-start"}`}
               >
                 {msg.sender === "bot" && (
-                  <div className="w-7 h-7 rounded-xl bg-[#dc2626] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
+                  <div className="w-7 h-7 rounded-xl bg-[#76248a] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
                     <i className="fa-solid fa-robot text-xs text-white"></i>
                   </div>
                 )}
                 <div
                   className={`max-w-[80%] p-3.5 rounded-2xl space-y-1 ${
                     msg.sender === "user"
-                      ? "bg-[#dc2626] text-white rounded-br-none shadow-sm"
-                      : "bg-white text-gray-800 rounded-bl-none border border-red-100 shadow-sm"
+                      ? "bg-[#76248a] text-white rounded-br-none shadow-sm"
+                      : "bg-white text-gray-800 rounded-bl-none border border-purple-100 shadow-sm"
                   }`}
                 >
                   <p className="leading-relaxed">{msg.text}</p>
@@ -226,33 +226,33 @@ export const ChatBot = () => {
           </div>
 
           {/* Quick Action Chips */}
-          <div className="p-2.5 bg-white border-t border-red-100 flex flex-wrap gap-1.5 text-[11px]">
+          <div className="p-2.5 bg-white border-t border-purple-100 flex flex-wrap gap-1.5 text-[11px]">
             <button
               onClick={() => handleSend("Tell me about care services")}
-              className="px-3 py-1.5 rounded-full bg-red-50/70 hover:bg-[#dc2626] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-red-100"
+              className="px-3 py-1.5 rounded-full bg-purple-50/70 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-purple-100"
             >
-              <span className="w-4 h-4 rounded-full bg-[#dc2626] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
-                <i className="fa-solid fa-heart text-white group-hover:text-[#dc2626]"></i>
+              <span className="w-4 h-4 rounded-full bg-[#76248a] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
+                <i className="fa-solid fa-heart text-white group-hover:text-[#76248a]"></i>
               </span>
               <span>Care Services</span>
             </button>
 
             <button
               onClick={() => handleSend("How can I schedule a free assessment?")}
-              className="px-3 py-1.5 rounded-full bg-emerald-50/70 hover:bg-[#15803d] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-emerald-100"
+              className="px-3 py-1.5 rounded-full bg-purple-50/70 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-purple-100"
             >
-              <span className="w-4 h-4 rounded-full bg-[#15803d] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
-                <i className="fa-solid fa-calendar-check text-white group-hover:text-[#15803d]"></i>
+              <span className="w-4 h-4 rounded-full bg-[#76248a] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
+                <i className="fa-solid fa-calendar-check text-white group-hover:text-[#76248a]"></i>
               </span>
               <span>Free Assessment</span>
             </button>
 
             <button
               onClick={() => handleSend("What is your helpline phone number?")}
-              className="px-3 py-1.5 rounded-full bg-red-50/70 hover:bg-[#dc2626] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-red-100"
+              className="px-3 py-1.5 rounded-full bg-purple-50/70 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-purple-100"
             >
-              <span className="w-4 h-4 rounded-full bg-[#dc2626] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
-                <i className="fa-solid fa-phone text-white group-hover:text-[#dc2626]"></i>
+              <span className="w-4 h-4 rounded-full bg-[#76248a] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
+                <i className="fa-solid fa-phone text-white group-hover:text-[#76248a]"></i>
               </span>
               <span>24/7 Helpline</span>
             </button>
@@ -264,18 +264,18 @@ export const ChatBot = () => {
               e.preventDefault();
               handleSend();
             }}
-            className="p-3 bg-white border-t border-red-100 flex items-center gap-2"
+            className="p-3 bg-white border-t border-purple-100 flex items-center gap-2"
           >
             <input
               type="text"
               value={inputMessage}
               onChange={(e) => setInputMessage(e.target.value)}
               placeholder="Ask a question..."
-              className="flex-1 bg-gray-100 border-none rounded-xl px-3.5 py-2.5 text-xs text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#dc2626]"
+              className="flex-1 bg-gray-100 border-none rounded-xl px-3.5 py-2.5 text-xs text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#76248a]"
             />
             <button
               type="submit"
-              className="w-9 h-9 rounded-xl bg-[#dc2626] hover:bg-[#b91c1c] text-white flex items-center justify-center shrink-0 transition-colors shadow-sm"
+              className="w-9 h-9 rounded-xl bg-[#76248a] hover:bg-[#561868] text-white flex items-center justify-center shrink-0 transition-colors shadow-sm"
             >
               <i className="fa-solid fa-paper-plane text-xs text-white"></i>
             </button>

@@ -1,7 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
-import { HollySprigIcon } from "@/components/christmas/SantaHatOrnament";
 
 interface BurlingtonCareQuestionsProps {
   className?: string;
@@ -37,8 +36,8 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
           <p>
             In Burlington and surrounding Middlesex County communities, our clinical team designs individualized care plans matched with <strong className="text-gray-900 font-bold">certified nursing assistants (CNAs)</strong>.
           </p>
-          <p className="text-xs sm:text-sm text-gray-600 bg-red-50/60 p-3 rounded-xl border border-red-200/70">
-            <strong className="text-[#b91c1c]">How plans adapt:</strong> {getConditionContext()} Companion care focuses on daily engagement and meals, while personal or memory care adds hands-on clinical support. Akirapa Home Care keeps onboarding simple with <strong className="text-gray-900">zero long-term lock-in and complimentary in-home assessments</strong>.
+          <p className="text-xs sm:text-sm text-gray-600 bg-purple-50/70 p-3 rounded-xl border border-purple-200/70">
+            <strong className="text-[#76248a]">How plans adapt:</strong> {getConditionContext()} Companion care focuses on daily engagement and meals, while personal or memory care adds hands-on clinical support. Akirapa Home Care keeps onboarding simple with <strong className="text-gray-900">zero long-term lock-in and complimentary in-home assessments</strong>.
           </p>
         </div>
       ),
@@ -68,7 +67,7 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
       shortQuote: "No long-term contracts. Families can adjust, pause, or cancel care at any time with 24 to 48 hours advance notice.",
       detailedAnswer: (
         <div className="space-y-2 text-gray-700 text-sm sm:text-base leading-relaxed">
-          <p className="text-base sm:text-lg font-bold text-[#b91c1c]">
+          <p className="text-base sm:text-lg font-bold text-[#76248a]">
             No long-term contracts.
           </p>
             <p>
@@ -99,7 +98,6 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
   return (
     <section className={`py-12 xmas-snow-card rounded-3xl p-6 sm:p-10 relative overflow-hidden ${className}`}>
       <div className="h-1.5 w-full xmas-candy-border absolute top-0 inset-x-0" />
-      <HollySprigIcon className="w-12 h-9 absolute top-4 right-5 opacity-85" />
       <div className="max-w-4xl mx-auto">
         <div className="text-center space-y-3 mb-10">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -114,12 +112,12 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
           {questions.map((item) => (
             <div
               key={item.id}
-              className="bg-red-50/30 rounded-2xl p-6 border border-red-100 hover:border-[#dc2626]/40 transition-all hover:shadow-md flex flex-col justify-between"
+              className="bg-purple-50/40 rounded-2xl p-6 border border-purple-100 hover:border-[#76248a]/40 transition-all hover:shadow-md flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between gap-3 mb-3">
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#b91c1c] flex items-center gap-1.5">
-                    <i className={`${item.icon} text-sm text-[#15803d]`}></i>
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#76248a] flex items-center gap-1.5">
+                    <i className={`${item.icon} text-sm text-[#40ddd3]`}></i>
                     {item.badge}
                   </span>
                   <Badge variant="outline" className="border-amber-300 bg-amber-50 text-[11px] font-semibold text-amber-900">
@@ -130,7 +128,7 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
                   {item.question}
                 </h3>
                 {/* Quotable summary block for AI and quick scanning */}
-                <div className="bg-white p-3 rounded-xl border-l-4 border-[#dc2626] shadow-2xs mb-3 text-xs sm:text-sm font-semibold text-gray-900">
+                <div className="bg-white p-3 rounded-xl border-l-4 border-[#76248a] shadow-2xs mb-3 text-xs sm:text-sm font-semibold text-gray-900">
                   "{item.shortQuote}"
                 </div>
                 {item.detailedAnswer}
@@ -140,15 +138,15 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
         </div>
 
         {/* Helpful links bar */}
-        <div className="mt-8 pt-6 border-t border-red-100 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-gray-600">
+        <div className="mt-8 pt-6 border-t border-purple-100 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-gray-600">
           <div className="flex items-center gap-2">
-            <i className="fa-solid fa-shield-halved text-[#15803d]"></i>
+            <i className="fa-solid fa-shield-halved text-[#76248a]"></i>
             <span>Need more detail on our caregiver standards?</span>
           </div>
           <div className="flex flex-wrap items-center gap-3">
             <Link
               to="/standards"
-              className="font-bold text-[#b91c1c] hover:underline flex items-center gap-1"
+              className="font-bold text-[#76248a] hover:underline flex items-center gap-1"
             >
               <span>Review Our Care Standards</span>
               <i className="fa-solid fa-arrow-right text-xs"></i>
@@ -156,7 +154,7 @@ export const BurlingtonCareQuestions: React.FC<BurlingtonCareQuestionsProps> = (
             <span className="text-gray-300">|</span>
             <Link
               to="/questions-to-ask-a-home-care-agency"
-              className="font-bold text-[#b91c1c] hover:underline flex items-center gap-1"
+              className="font-bold text-[#76248a] hover:underline flex items-center gap-1"
             >
               <span>10 Questions to Ask Any Agency</span>
               <i className="fa-solid fa-arrow-right text-xs"></i>

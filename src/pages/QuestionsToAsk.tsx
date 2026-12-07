@@ -168,8 +168,8 @@ export default function QuestionsToAsk() {
         </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-list-check text-sm text-[#b91c1c]"></i>
+          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-[#561868] font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-list-check text-sm text-[#561868]"></i>
             Objective Consumer Guide
           </div>
 
@@ -184,12 +184,12 @@ export default function QuestionsToAsk() {
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button
               onClick={() => window.print()}
-              className="bg-white hover:bg-red-50 text-gray-900 font-bold px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-sm transition-all"
+              className="bg-white hover:bg-purple-50 text-gray-900 font-bold px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-sm transition-all"
             >
-              <i className="fa-solid fa-print text-[#dc2626]"></i>
+              <i className="fa-solid fa-print text-[#76248a]"></i>
               <span>Print This Checklist</span>
             </button>
-            <Button asChild variant="outline" className="border-2 border-white/70 text-white hover:bg-white hover:text-[#b91c1c] font-bold px-5 py-2.5 rounded-xl text-sm">
+            <Button asChild variant="outline" className="border-2 border-white/70 text-white hover:bg-white hover:text-[#76248a] font-bold px-5 py-2.5 rounded-xl text-sm">
               <Link to="/pricing">See Our Transparent Pricing</Link>
             </Button>
           </div>
@@ -198,10 +198,10 @@ export default function QuestionsToAsk() {
       </section>
 
       {/* Filter and Overview */}
-      <section className="bg-white border-b border-red-100 py-6 sticky top-20 z-20 shadow-2xs">
+      <section className="bg-white border-b border-purple-100 py-6 sticky top-20 z-20 shadow-2xs">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-gray-700">
-            <i className="fa-solid fa-filter text-[#dc2626]"></i>
+            <i className="fa-solid fa-filter text-[#76248a]"></i>
             <span>Filter by Category:</span>
           </div>
 
@@ -217,8 +217,8 @@ export default function QuestionsToAsk() {
                 onClick={() => setActiveCategory(tab.id)}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
                   activeCategory === tab.id
-                    ? "bg-[#dc2626] text-white shadow-xs"
-                    : "bg-red-50 text-gray-700 hover:bg-red-100 border border-red-100"
+                    ? "bg-[#76248a] text-white shadow-xs"
+                    : "bg-purple-50 text-gray-700 hover:bg-purple-100 border border-purple-100"
                 }`}
               >
                 {tab.label}
@@ -239,14 +239,14 @@ export default function QuestionsToAsk() {
             >
               <div className="flex items-center justify-between gap-4 mb-4">
                 <div className="flex items-center gap-3">
-                  <span className="w-10 h-10 rounded-2xl bg-red-50 text-[#b91c1c] border border-red-200 font-mono font-black text-sm flex items-center justify-center shrink-0">
+                  <span className="w-10 h-10 rounded-2xl bg-purple-50 text-[#76248a] border border-purple-200 font-mono font-black text-sm flex items-center justify-center shrink-0">
                     {item.number}
                   </span>
-                  <Badge variant="outline" className="border-red-100 text-xs font-bold text-gray-600 bg-red-50/40">
+                  <Badge variant="outline" className="border-purple-100 text-xs font-bold text-gray-600 bg-purple-50/40">
                     {item.category}
                   </Badge>
                 </div>
-                <span className="text-xs font-bold text-[#15803d] bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
+                <span className="text-xs font-bold text-[#0f766e] bg-[#40ddd3]/15 px-2.5 py-1 rounded-full border border-[#40ddd3]/40">
                   Fair Test Question
                 </span>
               </div>
@@ -256,8 +256,8 @@ export default function QuestionsToAsk() {
               </h2>
 
               {/* Quotable AI & Search Fact Callout Box */}
-              <div className="bg-red-50/70 p-4 rounded-2xl border-l-4 border-[#dc2626] mb-5">
-                <span className="text-[11px] uppercase tracking-wider font-extrabold text-[#b91c1c] block mb-1">
+              <div className="bg-purple-50/70 p-4 rounded-2xl border-l-4 border-[#76248a] mb-5">
+                <span className="text-[11px] uppercase tracking-wider font-extrabold text-[#76248a] block mb-1">
                   Key Plain-Language Fact (Quote This):
                 </span>
                 <p className="text-sm sm:text-base font-bold text-gray-900">
@@ -317,10 +317,10 @@ export default function QuestionsToAsk() {
             Call our team and ask us every single one of these 10 questions. We believe total transparency is the only way to earn a family's trust.
           </p>
           <div className="flex flex-wrap justify-center gap-4 pt-2">
-            <Button asChild size="lg" className="bg-[#15803d] hover:bg-[#166534] text-white border-2 border-[#fde047] font-black px-6 rounded-xl shadow-md button-shimmer">
+            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] border-2 border-[#fde047] font-black px-6 rounded-xl shadow-md button-shimmer">
               <Link to="/contact">Schedule Free Consultation</Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-[#b91c1c] font-bold px-6 rounded-xl">
+            <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-[#76248a] font-bold px-6 rounded-xl">
               <a href="tel:+17812269910">Call +1 781-226-9910</a>
             </Button>
           </div>

@@ -5,9 +5,9 @@ interface ChristmasGarlandStripProps {
 }
 
 /**
- * Seamless, unified pine garland with warm gold lights & glossy red/gold baubles.
+ * Seamless, unified frosted winter garland with warm gold lights & cyan/purple/gold ornaments.
  * Uses an SVG <pattern> with fixed tile proportions so ornaments stay perfectly round
- * across all viewport widths (mobile to 4K).
+ * across all viewport widths (mobile to 4K) and complement Akirapa Company Purple (#76248a).
  */
 export const ChristmasGarlandStrip: React.FC<ChristmasGarlandStripProps> = ({
   className = "",
@@ -25,31 +25,32 @@ export const ChristmasGarlandStrip: React.FC<ChristmasGarlandStripProps> = ({
             height="28"
             patternUnits="userSpaceOnUse"
           >
-            {/* Lush scalloped pine garland swag */}
+            {/* Soft frosted snow & silver-blue winter swag */}
             <path
-              d="M0,4 Q35,20 70,5 Q105,20 140,4 L140,0 L0,0 Z"
-              fill="#15803d"
+              d="M0,4 Q35,19 70,5 Q105,19 140,4 L140,0 L0,0 Z"
+              fill="#f8fafc"
+              fillOpacity="0.92"
             />
             <path
               d="M0,3 Q35,16 70,4 Q105,16 140,3"
               fill="none"
-              stroke="#166534"
-              strokeWidth="2.5"
+              stroke="#bae6fd"
+              strokeWidth="2"
             />
             {/* Gold wire */}
             <path
               d="M0,6 Q35,21 70,6 Q105,21 140,6"
               fill="none"
-              stroke="#fbbf24"
-              strokeWidth="1.2"
-              strokeOpacity="0.85"
+              stroke="#fde047"
+              strokeWidth="1.4"
+              strokeOpacity="0.95"
             />
-            {/* Red & Gold ornaments */}
-            <circle cx="35" cy="19" r="5" fill="#dc2626" stroke="#fbbf24" strokeWidth="1.2" />
-            <circle cx="33.5" cy="17.5" r="1.4" fill="#ffffff" fillOpacity="0.75" />
+            {/* Company Purple & Gold ornaments */}
+            <circle cx="35" cy="19" r="5" fill="#76248a" stroke="#fde047" strokeWidth="1.2" />
+            <circle cx="33.5" cy="17.5" r="1.4" fill="#ffffff" fillOpacity="0.8" />
 
-            <circle cx="105" cy="19" r="5" fill="#f59e0b" stroke="#ffffff" strokeWidth="1" />
-            <circle cx="103.5" cy="17.5" r="1.4" fill="#ffffff" fillOpacity="0.85" />
+            <circle cx="105" cy="19" r="5" fill="#40ddd3" stroke="#ffffff" strokeWidth="1.1" />
+            <circle cx="103.5" cy="17.5" r="1.4" fill="#ffffff" fillOpacity="0.9" />
 
             {/* Warm glowing fairy bulbs */}
             <circle cx="16" cy="12" r="2.6" fill="#fef08a" />

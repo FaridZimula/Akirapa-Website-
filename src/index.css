@@ -661,8 +661,8 @@
 
   /* =========================================================
      Bright, Joyful & Professional Christmas UI/UX System
-     Clean Separation: Bright Crimson Red + Snow White + Gold
-     Separate Crisp Pine Green accents (never mixed with purple)
+     Akirapa Company Purple (#76248a / #561868) + Snow White + Sparkling Gold & Cyan
+     Zero purple+green mixing; bright, cheerful winter glow
      ========================================================= */
 
   @keyframes snowFallBright {
@@ -720,31 +720,31 @@
     animation: ornamentTwinkle 2.6s ease-in-out infinite;
   }
 
-  /* Bright Festive Red Hero & Banner Surface */
+  /* Bright Festive Company Purple Hero & Banner Surface */
   .xmas-bright-hero {
-    background: linear-gradient(135deg, #b91c1c 0%, #dc2626 50%, #e11d48 100%);
+    background: linear-gradient(135deg, #561868 0%, #76248a 52%, #8e24aa 100%);
   }
 
-  /* Bright Candy-Cane / Holiday Stripe Accent */
+  /* Bright Company Purple, Snow White & Sparkling Gold Holiday Ribbon Accent */
   .xmas-candy-border {
     background: repeating-linear-gradient(
       -45deg,
-      #dc2626,
-      #dc2626 10px,
+      #76248a,
+      #76248a 10px,
       #ffffff 10px,
       #ffffff 20px,
-      #15803d 20px,
-      #15803d 26px,
-      #ffffff 26px,
-      #ffffff 36px
+      #40ddd3 20px,
+      #40ddd3 26px,
+      #fde047 26px,
+      #fde047 32px
     );
   }
 
   /* Crisp Snow-Kissed White Card */
   .xmas-snow-card {
-    background: linear-gradient(180deg, #ffffff 0%, #fffbfb 100%);
-    border: 1px solid rgba(220, 38, 38, 0.14);
-    box-shadow: 0 10px 30px -10px rgba(185, 28, 28, 0.08), 0 4px 12px -4px rgba(14, 165, 233, 0.08);
+    background: linear-gradient(180deg, #ffffff 0%, #fdfaff 100%);
+    border: 1px solid rgba(118, 36, 138, 0.15);
+    box-shadow: 0 10px 30px -10px rgba(118, 36, 138, 0.09), 0 4px 12px -4px rgba(14, 165, 233, 0.08);
     transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
                 box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
                 border-color 0.3s ease;
@@ -752,32 +752,32 @@
 
   .xmas-snow-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(220, 38, 38, 0.35);
-    box-shadow: 0 20px 38px -10px rgba(185, 28, 28, 0.14), 0 6px 18px -4px rgba(245, 158, 11, 0.16);
+    border-color: rgba(118, 36, 138, 0.38);
+    box-shadow: 0 20px 38px -10px rgba(118, 36, 138, 0.16), 0 6px 18px -4px rgba(64, 221, 211, 0.22);
   }
 
-  /* Bright Festive Red Highlight Panel (for CTA / Feature Cards) */
+  /* Bright Company Purple Highlight Panel (for CTA / Feature Cards) */
   .xmas-red-panel {
-    background: linear-gradient(135deg, #b91c1c 0%, #dc2626 55%, #991b1b 100%);
+    background: linear-gradient(135deg, #561868 0%, #76248a 55%, #8e24aa 100%);
     border: 2px solid rgba(254, 240, 138, 0.55);
-    box-shadow: 0 20px 45px -12px rgba(185, 28, 28, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 45px -12px rgba(86, 24, 104, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.25);
   }
 
-  /* Separate Crisp Pine Green Panel (never mixed with purple) */
+  /* Bright Winter Ice & Snow Panel (cleanly separated from purple) */
   .xmas-green-panel {
-    background: linear-gradient(135deg, #166534 0%, #15803d 55%, #14532d 100%);
-    border: 2px solid rgba(254, 240, 138, 0.5);
-    box-shadow: 0 20px 45px -12px rgba(21, 128, 61, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    background: linear-gradient(135deg, #76248a 0%, #561868 100%);
+    border: 2px solid rgba(64, 221, 211, 0.65);
+    box-shadow: 0 20px 45px -12px rgba(86, 24, 104, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.22);
   }
 
   /* Bright Winter Sky & Snow Sparkle Backdrop */
   .xmas-winter-sky {
-    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 55%, #fffbfb 100%);
+    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 55%, #faf5ff 100%);
   }
 
   .xmas-snow-dots {
-    background-image: radial-gradient(rgba(255, 255, 255, 0.32) 1.5px, transparent 1.5px),
-                      radial-gradient(rgba(254, 240, 138, 0.28) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(255, 255, 255, 0.35) 1.5px, transparent 1.5px),
+                      radial-gradient(rgba(254, 240, 138, 0.32) 1px, transparent 1px);
     background-size: 36px 36px, 52px 52px;
     background-position: 0 0, 18px 18px;
   }

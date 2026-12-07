@@ -112,14 +112,14 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
             alt={`${service.title} - Akirapa Home Care`}
             className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105 animate-ken-burns"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#b91c1c]/90 via-[#dc2626]/80 to-[#e11d48]/88" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#561868]/90 via-[#76248a]/80 to-[#8e24aa]/88" />
           <div className="absolute inset-0 xmas-snow-dots opacity-45 pointer-events-none" />
         </div>
         <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-20">
-          <div className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className={`${service.icon} text-sm text-[#b91c1c]`}></i>
+          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-[#561868] font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className={`${service.icon} text-sm text-[#561868]`}></i>
             <span>{service.category} • Massachusetts</span>
           </div>
 
@@ -134,12 +134,12 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
             <a
               href="tel:+17812269910"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-extrabold px-8 py-4 rounded-2xl shadow-xl transition-all duration-300 hover:scale-105 active:scale-95 button-shimmer text-base"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-extrabold px-8 py-4 rounded-2xl shadow-xl transition-all duration-300 hover:scale-105 active:scale-95 button-shimmer text-base"
             >
-              <i className="fa-solid fa-phone text-lg text-[#b91c1c]"></i>
+              <i className="fa-solid fa-phone text-lg text-[#561868]"></i>
               <span>Call 24/7: +1 781-226-9910</span>
             </a>
-            <Button asChild size="lg" variant="outline" className="w-full sm:w-auto border-2 border-white bg-white/10 text-white hover:bg-white hover:text-[#b91c1c] font-bold text-base h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105 active:scale-95">
+            <Button asChild size="lg" variant="outline" className="w-full sm:w-auto border-2 border-white bg-white/10 text-white hover:bg-white hover:text-[#76248a] font-bold text-base h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105 active:scale-95">
               <Link to="/contact">Request Free Assessment</Link>
             </Button>
           </div>
@@ -148,11 +148,11 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
       </section>
 
       {/* Main Content Section */}
-      <section className="section-padding bg-white border-b border-red-100">
+      <section className="section-padding bg-white border-b border-purple-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           {/* Detailed Definition */}
           <div className="max-w-4xl mx-auto space-y-6">
-            <span className="text-xs uppercase font-extrabold text-[#b91c1c] tracking-wider bg-red-50 border border-red-200 px-3 py-1 rounded-full inline-block">
+            <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider bg-purple-50 border border-purple-200 px-3 py-1 rounded-full inline-block">
               Comprehensive Care Overview
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 leading-tight">
@@ -168,8 +168,8 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
             {/* Who Can Benefit */}
             <div className="xmas-snow-card rounded-2xl sm:rounded-3xl p-5 sm:p-8 space-y-6 flex flex-col justify-between">
               <div className="space-y-4">
-                <div className="w-12 h-12 rounded-2xl bg-[#dc2626] text-white flex items-center justify-center shadow-xs">
-                  <i className="fa-solid fa-users text-xl text-[#fef08a]"></i>
+                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center shadow-xs">
+                  <i className="fa-solid fa-users text-xl text-[#40ddd3]"></i>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900">Who Benefits Most</h3>
                 <p className="text-gray-600 text-sm">
@@ -178,7 +178,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
                 <ul className="space-y-3 pt-2">
                   {service.whoCanBenefit.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-3 text-sm text-gray-700 leading-relaxed">
-                      <i className="fa-solid fa-circle-check text-[#dc2626] text-base shrink-0 mt-0.5"></i>
+                      <i className="fa-solid fa-circle-check text-[#76248a] text-base shrink-0 mt-0.5"></i>
                       <span>{item}</span>
                     </li>
                   ))}
@@ -189,8 +189,8 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
             {/* What is Included */}
             <div className="xmas-snow-card rounded-2xl sm:rounded-3xl p-5 sm:p-8 space-y-6 flex flex-col justify-between">
               <div className="space-y-4">
-                <div className="w-12 h-12 rounded-2xl bg-[#15803d] text-white flex items-center justify-center shadow-xs">
-                  <i className="fa-solid fa-list-check text-xl text-[#fef08a]"></i>
+                <div className="w-12 h-12 rounded-2xl bg-[#40ddd3] text-[#561868] flex items-center justify-center shadow-xs">
+                  <i className="fa-solid fa-list-check text-xl"></i>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900">What Is Included</h3>
                 <p className="text-gray-600 text-sm">
@@ -199,7 +199,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
                 <ul className="space-y-3 pt-2">
                   {service.whatIsIncluded.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-3 text-sm text-gray-700 leading-relaxed">
-                      <i className="fa-solid fa-circle-check text-[#15803d] text-base shrink-0 mt-0.5"></i>
+                      <i className="fa-solid fa-circle-check text-[#218981] text-base shrink-0 mt-0.5"></i>
                       <span>{item}</span>
                     </li>
                   ))}
@@ -210,9 +210,9 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
 
           {/* Family Planning Considerations */}
           {service.familyConsiderations && service.familyConsiderations.length > 0 && (
-            <div className="max-w-4xl mx-auto bg-red-50/60 rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 border border-red-200 shadow-sm space-y-4">
+            <div className="max-w-4xl mx-auto bg-purple-50/60 rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 border border-purple-200 shadow-sm space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#dc2626] text-white flex items-center justify-center shadow-xs">
+                <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center shadow-xs">
                   <i className="fa-solid fa-lightbulb text-lg text-[#fef08a]"></i>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900">Important Family Considerations</h3>
@@ -220,7 +220,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
               <ul className="space-y-2.5 pt-2">
                 {service.familyConsiderations.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 text-sm text-gray-700 leading-relaxed">
-                    <span className="text-[#dc2626] font-bold">›</span>
+                    <span className="text-[#76248a] font-bold">›</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -232,7 +232,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           <div className="max-w-4xl mx-auto xmas-snow-card rounded-3xl p-5 sm:p-8 text-center md:text-left space-y-4">
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="space-y-2">
-                <span className="text-xs uppercase font-extrabold text-[#b91c1c] tracking-wider bg-red-50 px-3 py-1 rounded-full">
+                <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider bg-purple-50 px-3 py-1 rounded-full">
                   Regional Coverage
                 </span>
                 <h3 className="text-xl font-bold text-gray-900">
@@ -242,7 +242,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
                   Akirapa Home Care provides {service.title.toLowerCase()} across Middlesex County including Burlington, Woburn, Lexington, Bedford, Billerica, Winchester, Arlington, Concord, and throughout Greater Boston and Massachusetts.
                 </p>
               </div>
-              <Button asChild size="lg" className="w-full md:w-auto bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold rounded-2xl shrink-0">
+              <Button asChild size="lg" className="w-full md:w-auto bg-[#76248a] hover:bg-[#561868] text-white font-extrabold rounded-2xl shrink-0">
                 <Link to="/ma-home-care-directory">Compare MA Agencies</Link>
               </Button>
             </div>
@@ -252,7 +252,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           <div className="max-w-4xl mx-auto xmas-red-panel text-white rounded-3xl p-6 sm:p-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="space-y-2 text-center md:text-left">
-                <span className="text-xs font-bold text-[#fef08a] uppercase tracking-wider block">
+                <span className="text-xs font-bold text-[#40ddd3] uppercase tracking-wider block">
                   Transparency & Proof
                 </span>
                 <h3 className="text-xl sm:text-2xl font-black">
@@ -266,7 +266,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
               <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
                 <Link
                   to="/sample-shift-report"
-                  className="px-4 py-2 rounded-xl bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-bold text-xs shadow-sm transition-all"
+                  className="px-4 py-2 rounded-xl bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-bold text-xs shadow-sm transition-all"
                 >
                   <i className="fa-solid fa-file-waveform mr-1.5"></i>
                   Real Shift Report
@@ -298,7 +298,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           {service.faqs && service.faqs.length > 0 && (
             <div className="max-w-4xl mx-auto space-y-6 pt-4">
               <div className="text-center md:text-left space-y-2">
-                <span className="text-xs uppercase font-extrabold text-[#b91c1c] tracking-wider bg-red-50 px-3 py-1 rounded-full inline-block">
+                <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider bg-purple-50 px-3 py-1 rounded-full inline-block">
                   Common Questions
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-black text-gray-900">
@@ -312,18 +312,18 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
                   return (
                     <div
                       key={idx}
-                      className="border border-red-100 rounded-2xl overflow-hidden bg-white shadow-xs transition-colors"
+                      className="border border-purple-100 rounded-2xl overflow-hidden bg-white shadow-xs transition-colors"
                     >
                       <button
                         type="button"
                         onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
-                        className="w-full p-5 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-[#b91c1c] transition-colors focus:outline-none"
+                        className="w-full p-5 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-[#76248a] transition-colors focus:outline-none"
                       >
                         <span className="text-base sm:text-lg">{faq.question}</span>
-                        <i className={`fa-solid ${isOpen ? "fa-minus" : "fa-plus"} text-sm text-[#dc2626] shrink-0`}></i>
+                        <i className={`fa-solid ${isOpen ? "fa-minus" : "fa-plus"} text-sm text-[#76248a] shrink-0`}></i>
                       </button>
                       {isOpen && (
-                        <div className="px-5 pb-5 pt-1 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-red-50">
+                        <div className="px-5 pb-5 pt-1 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-purple-50">
                           {faq.answer}
                         </div>
                       )}
@@ -336,9 +336,9 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
 
           {/* Related Services */}
           {related.length > 0 && (
-            <div className="max-w-5xl mx-auto pt-8 border-t border-red-100 space-y-6">
+            <div className="max-w-5xl mx-auto pt-8 border-t border-purple-100 space-y-6">
               <div className="text-center md:text-left space-y-1">
-                <span className="text-xs uppercase font-extrabold text-[#b91c1c] tracking-wider">
+                <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider">
                   Explore More Care Options
                 </span>
                 <h3 className="text-2xl font-black text-gray-900">
@@ -347,12 +347,10 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
               </div>
 
               <div className="grid md:grid-cols-3 gap-6">
-                {related.map((rel, idx) => (
+                {related.map((rel) => (
                   <div key={rel.slug} className="p-6 rounded-3xl xmas-snow-card flex flex-col justify-between space-y-4">
                     <div className="space-y-2">
-                      <div className={`w-10 h-10 rounded-xl text-white flex items-center justify-center text-sm shadow-xs ${
-                        idx % 2 === 0 ? "bg-[#dc2626]" : "bg-[#15803d]"
-                      }`}>
+                      <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center text-sm shadow-xs">
                         <i className={rel.icon}></i>
                       </div>
                       <h4 className="font-bold text-gray-900 text-base">{rel.title}</h4>
@@ -360,7 +358,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
                     </div>
                     <Link
                       to={`/services/${rel.slug}`}
-                      className="text-[#b91c1c] font-bold text-xs uppercase tracking-wider hover:text-[#15803d] flex items-center justify-between transition-colors pt-2 border-t border-red-100"
+                      className="text-[#76248a] font-bold text-xs uppercase tracking-wider hover:text-[#561868] flex items-center justify-between transition-colors pt-2 border-t border-purple-100"
                     >
                       <span>Learn More</span>
                       <i className="fa-solid fa-arrow-right text-xs"></i>
@@ -372,12 +370,12 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           )}
 
           {/* Local Massachusetts Communities Served */}
-          <div className="max-w-4xl mx-auto pt-8 border-t border-red-100 space-y-4">
+          <div className="max-w-4xl mx-auto pt-8 border-t border-purple-100 space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <h3 className="text-lg font-bold text-gray-900">
                 Massachusetts Communities Where We Provide {service.title}
               </h3>
-              <Link to="/locations" className="text-xs font-bold text-[#b91c1c] hover:underline">
+              <Link to="/locations" className="text-xs font-bold text-[#76248a] hover:underline">
                 View All Service Areas →
               </Link>
             </div>
@@ -386,7 +384,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
                 <Link
                   key={loc.slug}
                   to={`/locations/${loc.slug}`}
-                  className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-red-50/70 hover:bg-[#dc2626] text-gray-700 hover:text-white transition-all"
+                  className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-purple-50/70 hover:bg-[#76248a] text-gray-700 hover:text-white transition-all"
                 >
                   {loc.cityName}, MA
                 </Link>
@@ -410,12 +408,12 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
             <a
               href="tel:+17812269910"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-black text-base sm:text-lg px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105 active:scale-95 button-shimmer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-black text-base sm:text-lg px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105 active:scale-95 button-shimmer"
             >
-              <i className="fa-solid fa-phone text-lg text-[#b91c1c]"></i>
+              <i className="fa-solid fa-phone text-lg text-[#561868]"></i>
               <span>Call +1 781-226-9910</span>
             </a>
-            <Button asChild variant="outline" size="lg" className="w-full sm:w-auto border-2 border-white bg-white/10 text-white hover:bg-white hover:text-[#b91c1c] font-bold text-base sm:text-lg h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105">
+            <Button asChild variant="outline" size="lg" className="w-full sm:w-auto border-2 border-white bg-white/10 text-white hover:bg-white hover:text-[#76248a] font-bold text-base sm:text-lg h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105">
               <Link to="/contact">Book Free Consultation</Link>
             </Button>
           </div>

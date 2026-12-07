@@ -55,8 +55,8 @@ export default function SampleShiftReport() {
         <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-20">
-          <div className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-file-waveform text-sm text-[#b91c1c]"></i>
+          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-[#561868] font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-file-waveform text-sm text-[#561868]"></i>
             Real-Time Family Transparency
           </div>
 
@@ -65,14 +65,14 @@ export default function SampleShiftReport() {
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-white/95 max-w-2xl mx-auto leading-relaxed">
-            Most agencies leave families guessing what happened all day. With Akirapa's <strong className="text-[#fef08a]">AkiVault™ System</strong>, you see verified GPS arrival times, meals, vitals, mobility, and notes delivered straight to your phone.
+            Most agencies leave families guessing what happened all day. With Akirapa's <strong className="text-[#40ddd3]">AkiVault™ System</strong>, you see verified GPS arrival times, meals, vitals, mobility, and notes delivered straight to your phone.
           </p>
 
           {/* Privacy Disclaimer Callout */}
-          <div className="max-w-2xl mx-auto bg-white/15 backdrop-blur-md border border-[#fde047]/60 rounded-2xl p-4 text-xs sm:text-sm text-white flex items-start gap-3 text-left">
-            <i className="fa-solid fa-shield-halved text-[#fef08a] text-lg mt-0.5 shrink-0"></i>
+          <div className="max-w-2xl mx-auto bg-white/15 backdrop-blur-md border border-[#40ddd3]/60 rounded-2xl p-4 text-xs sm:text-sm text-white flex items-start gap-3 text-left">
+            <i className="fa-solid fa-shield-halved text-[#40ddd3] text-lg mt-0.5 shrink-0"></i>
             <div>
-              <strong className="text-[#fef08a] block uppercase tracking-wide text-xs">HIPAA & Privacy Guarantee</strong>
+              <strong className="text-[#40ddd3] block uppercase tracking-wide text-xs">HIPAA & Privacy Guarantee</strong>
               <span>This is a realistic dummy report created to demonstrate our system. We never publish real client data or protected health information. Every real report is accessible exclusively to authorized family members inside our encrypted portal.</span>
             </div>
           </div>

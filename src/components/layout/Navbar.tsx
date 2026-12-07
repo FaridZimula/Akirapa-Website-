@@ -247,8 +247,8 @@ const Navbar = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      {/* Mobile Holiday Red Header (Visible on screens < lg) */}
-      <div className="bg-gradient-to-r from-[#b91c1c] via-[#dc2626] to-[#b91c1c] text-white pt-3 pb-1 px-3.5 block lg:hidden border-b-2 border-[#fbbf24]/70 shadow-md relative overflow-hidden">
+      {/* Mobile Holiday Company Purple Header (Visible on screens < lg) */}
+      <div className="bg-gradient-to-r from-[#561868] via-[#76248a] to-[#561868] text-white pt-3 pb-1 px-3.5 block lg:hidden border-b-2 border-[#fde047]/70 shadow-md relative overflow-hidden">
         <div className="absolute inset-0 xmas-snow-dots opacity-50 pointer-events-none" />
         <div className="flex items-center justify-between gap-3 relative z-10 pb-2">
           {/* Left: Logo & Brand Name with Santa Hat */}
@@ -299,7 +299,7 @@ const Navbar = () => {
       </div>
 
       {/* Prominent Desktop Bright Christmas Header Bar */}
-      <div className="bg-gradient-to-r from-[#b91c1c] via-[#dc2626] to-[#b91c1c] text-white hidden lg:block border-b-2 border-[#fbbf24]/70 shadow-md relative overflow-hidden">
+      <div className="bg-gradient-to-r from-[#561868] via-[#76248a] to-[#561868] text-white hidden lg:block border-b-2 border-[#fde047]/70 shadow-md relative overflow-hidden">
         <div className="absolute inset-0 xmas-snow-dots opacity-50 pointer-events-none" />
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-8 lg:pt-7 lg:pb-9 xl:pt-8 xl:pb-10 min-h-[120px] lg:min-h-[132px] xl:min-h-[140px] flex items-center justify-between gap-6 whitespace-nowrap relative z-10">
           {/* Left: Logo with Santa Hat */}
@@ -323,8 +323,8 @@ const Navbar = () => {
           <div className="flex flex-col items-center justify-center text-center shrink-0">
             <div className="flex items-center gap-2 mb-2">
               <span className="relative flex h-2.5 w-2.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fde047] opacity-85"></span>
-                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#fef08a]"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#40ddd3] opacity-85"></span>
+                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#40ddd3]"></span>
               </span>
               <span className="text-[11px] xl:text-[12px] font-extrabold uppercase tracking-widest text-[#fef08a]">
                 24/7 Helpline
@@ -332,11 +332,11 @@ const Navbar = () => {
             </div>
             <a
               href="tel:+17812269910"
-              className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[46px] font-black text-white hover:text-[#fef08a] tracking-tight transition-colors duration-200 leading-none drop-shadow-sm flex items-center gap-3 group my-1.5"
+              className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[46px] font-black text-white hover:text-[#40ddd3] tracking-tight transition-colors duration-200 leading-none drop-shadow-sm flex items-center gap-3 group my-1.5"
               title="Call 24/7 Helpline +1 781-226-9910"
             >
-              <i className="fa-solid fa-phone text-2xl sm:text-3xl lg:text-[36px] xl:text-[40px] text-[#fef08a] group-hover:scale-110 transition-transform"></i>
-              <span className="text-white group-hover:text-[#fef08a] transition-colors">+1 781-226-9910</span>
+              <i className="fa-solid fa-phone text-2xl sm:text-3xl lg:text-[36px] xl:text-[40px] text-[#40ddd3] group-hover:scale-110 transition-transform"></i>
+              <span className="text-white group-hover:text-[#40ddd3] transition-colors">+1 781-226-9910</span>
             </a>
             <div className="flex items-center gap-3.5 mt-2 text-xs xl:text-[13.5px] text-white/95">
               <a
@@ -363,7 +363,7 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 aria-label="Instagram @akirapahomecare"
                 title="Follow Akirapa on Instagram"
-                className="w-8 h-8 rounded-lg bg-white border-2 border-[#fde047] hover:bg-[#15803d] text-[#b91c1c] hover:text-white hover:border-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
+                className="w-8 h-8 rounded-lg bg-white border-2 border-[#fde047] hover:bg-[#40ddd3] text-[#76248a] hover:text-[#561868] hover:border-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
               >
                 <i className="fa-brands fa-instagram text-sm"></i>
               </a>
@@ -373,7 +373,7 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 aria-label="X @akirapahomecare"
                 title="Follow Akirapa on X"
-                className="w-8 h-8 rounded-lg bg-white border-2 border-[#fde047] hover:bg-[#15803d] text-[#b91c1c] hover:text-white hover:border-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
+                className="w-8 h-8 rounded-lg bg-white border-2 border-[#fde047] hover:bg-[#40ddd3] text-[#76248a] hover:text-[#561868] hover:border-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
               >
                 <i className="fa-brands fa-x-twitter text-sm"></i>
               </a>
@@ -383,7 +383,7 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 aria-label="Facebook Akirapa Home Care"
                 title="Follow Akirapa on Facebook"
-                className="w-8 h-8 rounded-lg bg-white border-2 border-[#fde047] hover:bg-[#15803d] text-[#b91c1c] hover:text-white hover:border-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
+                className="w-8 h-8 rounded-lg bg-white border-2 border-[#fde047] hover:bg-[#40ddd3] text-[#76248a] hover:text-[#561868] hover:border-white flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm"
               >
                 <i className="fa-brands fa-facebook-f text-sm"></i>
               </a>
@@ -418,7 +418,7 @@ const Navbar = () => {
       <div className="hidden lg:flex justify-center w-full px-4 pointer-events-none">
         <nav
           ref={navDockRef}
-          className="pointer-events-auto bg-white/95 backdrop-blur-xl rounded-b-2xl xl:rounded-b-3xl border border-t-0 border-red-200/90 shadow-[0_14px_36px_rgba(185,28,28,0.14),0_4px_12px_rgba(245,158,11,0.1)] px-3.5 xl:px-5 py-2 inline-flex items-center justify-center gap-1 xl:gap-2 transition-all duration-300 hover:shadow-[0_18px_44px_rgba(185,28,28,0.18),0_6px_16px_rgba(245,158,11,0.15)]"
+          className="pointer-events-auto bg-white/95 backdrop-blur-xl rounded-b-2xl xl:rounded-b-3xl border border-t-0 border-purple-200/90 shadow-[0_14px_36px_rgba(118,36,138,0.14),0_4px_12px_rgba(64,221,211,0.12)] px-3.5 xl:px-5 py-2 inline-flex items-center justify-center gap-1 xl:gap-2 transition-all duration-300 hover:shadow-[0_18px_44px_rgba(118,36,138,0.18),0_6px_16px_rgba(253,224,71,0.18)]"
         >
           {navLinks.map((link) => {
             const isActive = isItemActive(link);
@@ -442,15 +442,15 @@ const Navbar = () => {
                     aria-haspopup="true"
                     className={`group px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 cursor-pointer ${
                       isActive
-                        ? "bg-[#dc2626] text-white shadow-sm ring-1 ring-[#fde047] scale-105"
-                        : "text-gray-700 hover:text-[#b91c1c] hover:bg-red-50 hover:scale-105 active:scale-95"
+                        ? "bg-[#76248a] text-white shadow-sm ring-1 ring-[#fde047] scale-105"
+                        : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50 hover:scale-105 active:scale-95"
                     }`}
                   >
                     <span>{link.name}</span>
                     <i
                       className={`fa-solid fa-chevron-down text-[9px] transition-transform duration-200 ${
                         isDropdownOpen ? "rotate-180" : ""
-                      } ${isActive ? "text-[#fef08a]" : "text-gray-400 group-hover:text-[#dc2626]"}`}
+                      } ${isActive ? "text-[#fef08a]" : "text-gray-400 group-hover:text-[#76248a]"}`}
                     ></i>
                   </button>
 
@@ -466,16 +466,16 @@ const Navbar = () => {
                         : "opacity-0 -translate-y-2 pointer-events-none invisible"
                     }`}
                   >
-                    <div className="bg-white rounded-2xl shadow-2xl border border-red-100 p-3 overflow-hidden ring-1 ring-red-900/5">
+                    <div className="bg-white rounded-2xl shadow-2xl border border-purple-100 p-3 overflow-hidden ring-1 ring-purple-900/5">
                       {/* Dropdown Header */}
-                      <div className="px-3 py-2 mb-1.5 border-b border-red-100 flex items-center justify-between">
+                      <div className="px-3 py-2 mb-1.5 border-b border-purple-100 flex items-center justify-between">
                         <div className="flex items-center gap-2">
                           <i
                             className={`${
                               isCareServices ? "fa-solid fa-hand-holding-heart" : "fa-solid fa-users"
-                            } text-[#dc2626] text-xs`}
+                            } text-[#76248a] text-xs`}
                           ></i>
-                          <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#b91c1c]">
+                          <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#561868]">
                             {isCareServices ? "Care Services Directory" : "About Akirapa"}
                           </span>
                         </div>
@@ -483,7 +483,7 @@ const Navbar = () => {
                           <Link
                             to="/services"
                             onClick={() => setOpenDropdown(null)}
-                            className="text-[10px] bg-green-100 hover:bg-[#15803d] text-[#166534] hover:text-white font-bold px-2.5 py-0.5 rounded-full transition-colors flex items-center gap-1"
+                            className="text-[10px] bg-purple-100 hover:bg-[#76248a] text-[#561868] hover:text-white font-bold px-2.5 py-0.5 rounded-full transition-colors flex items-center gap-1"
                           >
                             <span>All 16 Programs</span>
                             <i className="fa-solid fa-arrow-right text-[8px]"></i>
@@ -512,15 +512,15 @@ const Navbar = () => {
                               onClick={() => setOpenDropdown(null)}
                               className={`group/sub flex items-center gap-2.5 p-2 rounded-xl transition-all duration-200 ${
                                 isSubActive
-                                  ? "bg-red-50 text-[#b91c1c] font-bold"
-                                  : "text-gray-700 hover:text-[#b91c1c] hover:bg-red-50/60"
+                                  ? "bg-purple-50 text-[#76248a] font-bold"
+                                  : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50/60"
                               }`}
                             >
                               <div
                                 className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200 ${
                                   isSubActive
-                                    ? "bg-[#dc2626] text-white shadow-xs"
-                                    : "bg-red-50 text-[#dc2626] group-hover/sub:bg-[#dc2626] group-hover/sub:text-white"
+                                    ? "bg-[#76248a] text-white shadow-xs"
+                                    : "bg-purple-50 text-[#76248a] group-hover/sub:bg-[#76248a] group-hover/sub:text-white"
                                 }`}
                               >
                                 <i className={`${sub.icon} text-xs`}></i>
@@ -531,7 +531,7 @@ const Navbar = () => {
                                     {sub.name}
                                   </span>
                                   {isSubActive && (
-                                    <i className="fa-solid fa-check text-[10px] text-[#dc2626] shrink-0 ml-1"></i>
+                                    <i className="fa-solid fa-check text-[10px] text-[#76248a] shrink-0 ml-1"></i>
                                   )}
                                 </div>
                                 <p className="text-[11px] text-gray-500 font-normal leading-tight line-clamp-1 group-hover/sub:text-gray-600">
@@ -545,14 +545,14 @@ const Navbar = () => {
 
                       {/* Quick Consultation Footer Bar */}
                       {isCareServices && (
-                        <div className="mt-2 pt-2 border-t border-red-100 px-3 py-1.5 bg-red-50/40 rounded-xl flex items-center justify-between text-xs">
+                        <div className="mt-2 pt-2 border-t border-purple-100 px-3 py-1.5 bg-purple-50/40 rounded-xl flex items-center justify-between text-xs">
                           <span className="text-gray-600 font-medium text-[11px]">
                             Need help choosing the right care plan?
                           </span>
                           <Link
                             to="/contact"
                             onClick={() => setOpenDropdown(null)}
-                            className="text-[#b91c1c] hover:text-[#991b1b] font-bold text-[11px] underline flex items-center gap-1"
+                            className="text-[#76248a] hover:text-[#561868] font-bold text-[11px] underline flex items-center gap-1"
                           >
                             <span>Free Assessment</span>
                             <i className="fa-solid fa-chevron-right text-[8px]"></i>
@@ -571,13 +571,13 @@ const Navbar = () => {
                 to={link.path}
                 className={`px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 ${
                   isActive
-                    ? "bg-[#dc2626] text-white shadow-sm ring-1 ring-[#fde047] scale-105"
+                    ? "bg-[#76248a] text-white shadow-sm ring-1 ring-[#fde047] scale-105"
                     : isAkiVault
-                    ? "bg-[#15803d] hover:bg-[#166534] text-white shadow-xs hover:scale-105 active:scale-95"
-                    : "text-gray-700 hover:text-[#b91c1c] hover:bg-red-50 hover:scale-105 active:scale-95"
+                    ? "bg-[#561868] hover:bg-[#76248a] text-white shadow-xs hover:scale-105 active:scale-95"
+                    : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50 hover:scale-105 active:scale-95"
                 }`}
               >
-                {isAkiVault && <i className="fa-solid fa-shield-halved text-xs text-[#fde047]"></i>}
+                {isAkiVault && <i className="fa-solid fa-shield-halved text-xs text-[#40ddd3]"></i>}
                 <span>{link.name}</span>
               </Link>
             );
@@ -587,16 +587,16 @@ const Navbar = () => {
 
       {/* Mobile Navigation Drawer */}
       {isOpen && (
-        <div className="lg:hidden py-4 border-t border-red-100 animate-tab-slide bg-white max-h-[calc(100vh-5.5rem)] overflow-y-auto overscroll-contain shadow-2xl px-3">
+        <div className="lg:hidden py-4 border-t border-purple-100 animate-tab-slide bg-white max-h-[calc(100vh-5.5rem)] overflow-y-auto overscroll-contain shadow-2xl px-3">
           <div className="flex flex-col gap-1.5">
             {/* Quick CTA Buttons */}
             <div className="grid grid-cols-2 gap-2 mb-3">
-              <Button variant="outline" asChild className="w-full h-11 border-2 border-[#dc2626] text-[#b91c1c] font-bold rounded-xl text-xs active:scale-95">
+              <Button variant="outline" asChild className="w-full h-11 border-2 border-[#76248a] text-[#76248a] font-bold rounded-xl text-xs active:scale-95">
                 <Link to="/pricing" onClick={() => setIsOpen(false)}>
                   Pricing &amp; Rates
                 </Link>
               </Button>
-              <Button asChild className="w-full h-11 bg-[#dc2626] hover:bg-[#b91c1c] text-white font-black rounded-xl shadow-md text-xs active:scale-95 button-shimmer">
+              <Button asChild className="w-full h-11 bg-[#76248a] hover:bg-[#561868] text-white font-black rounded-xl shadow-md text-xs active:scale-95 button-shimmer">
                 <Link to="/contact" onClick={() => setIsOpen(false)}>
                   Free Assessment
                 </Link>
@@ -617,8 +617,8 @@ const Navbar = () => {
                       onClick={() => toggleMobileMenu(link.name)}
                       className={`px-4 py-3 rounded-xl text-base font-bold transition-all duration-200 flex items-center justify-between ${
                         isActive
-                          ? "bg-[#dc2626] text-white shadow-sm"
-                          : "text-gray-700 hover:text-[#b91c1c] hover:bg-red-50"
+                          ? "bg-[#76248a] text-white shadow-sm"
+                          : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50"
                       }`}
                     >
                       <span className="flex items-center gap-2">
@@ -637,7 +637,7 @@ const Navbar = () => {
                     </button>
 
                     {isMenuOpen && (
-                      <div className="pl-3 pr-1 pt-1.5 pb-2 flex flex-col gap-1 bg-red-50/50 rounded-xl mt-1 border border-red-200/60 max-h-72 overflow-y-auto overscroll-contain">
+                      <div className="pl-3 pr-1 pt-1.5 pb-2 flex flex-col gap-1 bg-purple-50/50 rounded-xl mt-1 border border-purple-200/60 max-h-72 overflow-y-auto overscroll-contain">
                         {link.subLinks.map((sub) => {
                           const isSubActive = isPathActive(sub.path);
                           return (
@@ -650,14 +650,14 @@ const Navbar = () => {
                               }}
                               className={`px-3 py-2.5 rounded-lg text-sm font-bold transition-all duration-150 flex items-center justify-between ${
                                 isSubActive
-                                  ? "bg-[#dc2626] text-white shadow-xs"
-                                  : "text-gray-700 hover:text-[#b91c1c] hover:bg-white"
+                                  ? "bg-[#76248a] text-white shadow-xs"
+                                  : "text-gray-700 hover:text-[#76248a] hover:bg-white"
                               }`}
                             >
                               <span className="flex items-center gap-2.5">
                                 <i
                                   className={`${sub.icon} text-xs ${
-                                    isSubActive ? "text-[#fef08a]" : "text-[#dc2626]"
+                                    isSubActive ? "text-[#fef08a]" : "text-[#76248a]"
                                   }`}
                                 ></i>
                                 <span>{sub.name}</span>
@@ -679,14 +679,14 @@ const Navbar = () => {
                   onClick={() => setIsOpen(false)}
                   className={`px-4 py-3 rounded-xl text-base font-bold transition-all duration-200 flex items-center justify-between ${
                     isActive
-                      ? "bg-[#dc2626] text-white shadow-sm"
+                      ? "bg-[#76248a] text-white shadow-sm"
                       : isAkiVault
-                      ? "bg-[#15803d] hover:bg-[#166534] text-white shadow-sm"
-                      : "text-gray-700 hover:text-[#b91c1c] hover:bg-red-50"
+                      ? "bg-[#561868] hover:bg-[#76248a] text-white shadow-sm"
+                      : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50"
                   }`}
                 >
                   <span className="flex items-center gap-2">
-                    {isAkiVault && <i className="fa-solid fa-shield-halved text-sm text-[#fde047]"></i>}
+                    {isAkiVault && <i className="fa-solid fa-shield-halved text-sm text-[#40ddd3]"></i>}
                     {link.name}
                   </span>
                   {isActive && <i className="fa-solid fa-check text-xs text-[#fef08a]"></i>}
@@ -695,19 +695,19 @@ const Navbar = () => {
             })}
 
             {/* Contact Info + Social */}
-            <div className="px-4 py-3 border-t border-red-100 mt-2 space-y-2.5 text-sm text-gray-600 bg-red-50/40 rounded-2xl">
-              <div className="flex items-center gap-2 font-bold text-[#b91c1c]">
-                <i className="fa-solid fa-phone text-[#dc2626]"></i>
+            <div className="px-4 py-3 border-t border-purple-100 mt-2 space-y-2.5 text-sm text-gray-600 bg-purple-50/40 rounded-2xl">
+              <div className="flex items-center gap-2 font-bold text-[#561868]">
+                <i className="fa-solid fa-phone text-[#76248a]"></i>
                 <a href="tel:+17812269910" className="hover:underline">
                   24/7 Helpline: +1 781-226-9910
                 </a>
               </div>
               <div className="flex items-center gap-2 text-xs text-gray-600">
-                <i className="fa-solid fa-envelope text-[#dc2626]"></i>
+                <i className="fa-solid fa-envelope text-[#76248a]"></i>
                 <span>info@akirapahomecareus.com</span>
               </div>
               <div className="flex items-center gap-2 text-xs text-gray-600">
-                <i className="fa-solid fa-location-dot text-[#dc2626]"></i>
+                <i className="fa-solid fa-location-dot text-[#76248a]"></i>
                 <span>281 Cambridge Street, Burlington, MA</span>
               </div>
               <div className="flex items-center gap-3 pt-2">
@@ -717,7 +717,7 @@ const Navbar = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
-                  className="w-9 h-9 rounded-xl bg-white shadow-xs border border-gray-200 hover:bg-[#dc2626] text-[#dc2626] hover:text-white flex items-center justify-center transition-all"
+                  className="w-9 h-9 rounded-xl bg-white shadow-xs border border-gray-200 hover:bg-[#76248a] text-[#76248a] hover:text-white flex items-center justify-center transition-all"
                 >
                   <i className="fa-brands fa-instagram text-sm"></i>
                 </a>
@@ -726,7 +726,7 @@ const Navbar = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="X (Twitter)"
-                  className="w-9 h-9 rounded-xl bg-white shadow-xs border border-gray-200 hover:bg-[#dc2626] text-[#dc2626] hover:text-white flex items-center justify-center transition-all"
+                  className="w-9 h-9 rounded-xl bg-white shadow-xs border border-gray-200 hover:bg-[#76248a] text-[#76248a] hover:text-white flex items-center justify-center transition-all"
                 >
                   <i className="fa-brands fa-x-twitter text-sm"></i>
                 </a>
@@ -735,7 +735,7 @@ const Navbar = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
-                  className="w-9 h-9 rounded-xl bg-white shadow-xs border border-gray-200 hover:bg-[#dc2626] text-[#dc2626] hover:text-white flex items-center justify-center transition-all"
+                  className="w-9 h-9 rounded-xl bg-white shadow-xs border border-gray-200 hover:bg-[#76248a] text-[#76248a] hover:text-white flex items-center justify-center transition-all"
                 >
                   <i className="fa-brands fa-facebook-f text-sm"></i>
                 </a>
@@ -769,7 +769,7 @@ const Navbar = () => {
               <Link
                 to="/questions-to-ask-a-home-care-agency"
                 onClick={() => setIsOpen(false)}
-                className="p-2.5 rounded-xl bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold text-xs text-center shadow-xs transition-all"
+                className="p-2.5 rounded-xl bg-[#76248a] hover:bg-[#561868] text-white font-bold text-xs text-center shadow-xs transition-all"
               >
                 <i className="fa-solid fa-list-check block mb-1 text-sm text-white"></i>
                 10 Questions to Ask
@@ -777,9 +777,9 @@ const Navbar = () => {
               <Link
                 to="/case-studies"
                 onClick={() => setIsOpen(false)}
-                className="p-2.5 rounded-xl bg-[#15803d] hover:bg-[#166534] text-white font-bold text-xs text-center shadow-xs transition-all"
+                className="p-2.5 rounded-xl bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-bold text-xs text-center shadow-xs transition-all"
               >
-                <i className="fa-solid fa-video block mb-1 text-sm text-white"></i>
+                <i className="fa-solid fa-video block mb-1 text-sm text-[#561868]"></i>
                 Case Studies &amp; Videos
               </Link>
             </div>

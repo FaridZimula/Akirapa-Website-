@@ -9,7 +9,6 @@ import FacebookVideoEmbed from "@/components/blog/FacebookVideoEmbed";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
 import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
-import { HollySprigIcon } from "@/components/christmas/SantaHatOrnament";
 
 const TOPICS = [
   { id: "all", label: "All Topics", icon: "fa-newspaper" },
@@ -184,8 +183,8 @@ const Blog = () => {
       {/* Desktop Floating Interactive & Draggable Topics Navigator Widget */}
       <div
         ref={navCardRef}
-        className={`hidden md:block fixed z-40 w-80 overflow-hidden rounded-2xl border-2 border-[#fde047] bg-white shadow-2xl transition-all duration-200 ${
-          isVibrating ? "animate-vibrate-hyper ring-2 ring-[#fde047] shadow-[0_0_30px_rgba(220,38,38,0.4)]" : ""
+        className={`hidden md:block fixed z-40 w-80 overflow-hidden rounded-2xl border-2 border-[#fde047] bg-white shadow-2xl animate-purple-glow transition-all duration-200 ${
+          isVibrating ? "animate-vibrate-hyper ring-2 ring-[#fde047] shadow-[0_0_30px_rgba(118,36,138,0.45)]" : ""
         }`}
         style={{ left: `${cardPosition.x}px`, top: `${cardPosition.y}px` }}
       >
@@ -199,23 +198,23 @@ const Blog = () => {
           onTouchEnd={handleTouchEnd}
           onClick={handleHeaderClick}
           style={{ cursor: isDragging ? "grabbing" : "pointer" }}
-          className="flex items-center justify-between bg-gradient-to-r from-[#dc2626] via-[#b91c1c] to-[#dc2626] px-4 py-3.5 text-white select-none button-shimmer shadow-md transition-all hover:brightness-105"
+          className="flex items-center justify-between bg-gradient-to-r from-[#8e24aa] via-[#76248a] to-[#561868] px-4 py-3.5 text-white select-none button-shimmer shadow-md transition-all hover:brightness-105"
           title="Click anywhere to shrink/expand topics, or drag to move"
         >
           <div className="flex items-center gap-3">
             <span className="relative flex h-3.5 w-3.5 shrink-0">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fde047] opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#fef08a] shadow-[0_0_8px_rgba(254,240,138,0.85)]"></span>
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#40ddd3] opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#40ddd3] shadow-[0_0_8px_rgba(64,221,211,0.85)]"></span>
             </span>
             <i className="fa-solid fa-layer-group text-[#fef08a] text-base"></i>
             <div>
               <span className="text-xs font-black uppercase tracking-wider block">Blog Topics Navigator</span>
-              <span className="text-[10px] text-red-100 block font-medium -mt-0.5">
+              <span className="text-[10px] text-purple-200 block font-medium -mt-0.5">
                 Click to {isTopicsOpen ? "shrink" : "explore 7 topics"} • Drag to move
               </span>
             </div>
           </div>
-          <div className="rounded-lg p-1.5 bg-red-950/30 hover:bg-red-950/50 border border-[#fde047]/40 transition-transform duration-300">
+          <div className="rounded-lg p-1.5 bg-purple-950/40 hover:bg-purple-900/60 border border-[#fde047]/40 transition-transform duration-300">
             <i className={`fa-solid fa-chevron-down text-xs transition-transform duration-300 ${isTopicsOpen ? "rotate-180 text-[#fef08a]" : "rotate-0 text-white"}`}></i>
           </div>
         </div>
@@ -235,16 +234,16 @@ const Blog = () => {
                   onClick={() => handleTopicSelect(topic.id)}
                   className={`flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left text-xs font-bold transition-all ${
                     isSelected
-                      ? "bg-gradient-to-r from-[#dc2626] to-[#b91c1c] text-white shadow-md shadow-red-950/15 scale-[1.02]"
-                      : "text-gray-700 hover:bg-red-50 hover:text-[#b91c1c]"
+                      ? "bg-gradient-to-r from-[#76248a] to-[#561868] text-white shadow-md shadow-purple-950/15 scale-[1.02]"
+                      : "text-gray-700 hover:bg-purple-50 hover:text-[#76248a]"
                   }`}
                 >
                   <div className="flex items-center gap-2.5">
-                    <i className={`fa-solid ${topic.icon} w-4 text-center ${isSelected ? "text-[#fef08a]" : "text-[#dc2626]"}`}></i>
+                    <i className={`fa-solid ${topic.icon} w-4 text-center ${isSelected ? "text-[#40ddd3]" : "text-[#76248a]"}`}></i>
                     <span>{topic.label}</span>
                   </div>
                   <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${
-                    isSelected ? "bg-[#fef08a] text-gray-950 font-black shadow-sm" : "bg-red-50 text-[#b91c1c] border border-red-100"
+                    isSelected ? "bg-[#fef08a] text-gray-950 font-black shadow-sm" : "bg-purple-50 text-[#76248a] border border-purple-100"
                   }`}>
                     {count}
                   </span>
@@ -259,9 +258,9 @@ const Blog = () => {
       <div className="md:hidden fixed bottom-20 right-4 z-40 flex flex-col items-end">
         {isTopicsOpen && (
           <div className="mb-2 w-72 max-w-[calc(100vw-2rem)] rounded-2xl border-2 border-[#fde047] bg-white shadow-2xl p-2.5 space-y-1 animate-tab-slide">
-            <div className="flex items-center justify-between px-2 py-1.5 border-b border-red-100 text-xs font-extrabold text-[#b91c1c]">
+            <div className="flex items-center justify-between px-2 py-1.5 border-b border-purple-100 text-xs font-extrabold text-[#76248a]">
               <span className="flex items-center gap-1.5">
-                <i className="fa-solid fa-layer-group text-[#15803d]"></i>
+                <i className="fa-solid fa-layer-group text-[#40ddd3]"></i>
                 Filter by Topic
               </span>
               <button
@@ -287,15 +286,15 @@ const Blog = () => {
                     onClick={() => { handleTopicSelect(topic.id); setIsTopicsOpen(false); }}
                     className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-xs font-bold transition-all ${
                       isSelected
-                        ? "bg-[#dc2626] text-white"
-                        : "text-gray-700 hover:bg-red-50"
+                        ? "bg-[#76248a] text-white"
+                        : "text-gray-700 hover:bg-purple-50"
                     }`}
                   >
                     <div className="flex items-center gap-2">
-                      <i className={`fa-solid ${topic.icon} w-4 text-center ${isSelected ? "text-[#fef08a]" : "text-[#dc2626]"}`}></i>
+                      <i className={`fa-solid ${topic.icon} w-4 text-center ${isSelected ? "text-[#40ddd3]" : "text-[#76248a]"}`}></i>
                       <span>{topic.label}</span>
                     </div>
-                    <span className="text-[10px] font-extrabold bg-red-50 text-[#b91c1c] px-1.5 py-0.5 rounded-full border border-red-100">
+                    <span className="text-[10px] font-extrabold bg-purple-50 text-[#76248a] px-1.5 py-0.5 rounded-full border border-purple-100">
                       {count}
                     </span>
                   </button>
@@ -308,30 +307,30 @@ const Blog = () => {
         <button
           type="button"
           onClick={() => setIsTopicsOpen(!isTopicsOpen)}
-          className="flex items-center gap-2 bg-[#dc2626] hover:bg-[#b91c1c] text-white px-3.5 py-2.5 rounded-full shadow-2xl border-2 border-[#fde047] font-black text-xs transition-transform active:scale-95"
+          className="flex items-center gap-2 bg-[#76248a] hover:bg-[#561868] text-white px-3.5 py-2.5 rounded-full shadow-2xl border-2 border-[#fde047] font-black text-xs transition-transform active:scale-95"
           aria-label="Toggle blog topics filter"
         >
           <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fef08a] opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-[#fef08a]"></span>
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#40ddd3] opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-[#40ddd3]"></span>
           </span>
-          <i className="fa-solid fa-layer-group text-[#fef08a] text-sm"></i>
+          <i className="fa-solid fa-layer-group text-[#40ddd3] text-sm"></i>
           <span>Topics</span>
         </button>
       </div>
 
-      {/* Hero Header with Bright Christmas Backdrop */}
+      {/* Hero Header with Bright Christmas Company Purple Backdrop */}
       <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
         <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-20" />
         <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none z-0" />
-        {/* Background Image at 29% Opacity */}
+        {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <img
             src="/CARE GIVER  (4).jpg"
             alt="Akirapa Senior Care Blog"
             className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#dc2626]/70 via-[#b91c1c]/65 to-[#dc2626]/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#76248a]/70 via-[#561868]/65 to-[#76248a]/80" />
         </div>
 
         {/* Santa Sleigh flying subtly in upper sky */}
@@ -341,7 +340,7 @@ const Blog = () => {
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10">
           <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md text-[#fef08a] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border border-[#fde047]/40">
-            <HollySprigIcon className="w-4 h-4 shrink-0" />
+            <i className="fa-solid fa-snowflake text-[#40ddd3]"></i>
             <i className="fa-solid fa-book-open"></i> Senior Care Insights & Guides
           </div>
           <h1 className="text-4xl sm:text-5xl font-black text-white drop-shadow-sm">
@@ -359,7 +358,7 @@ const Blog = () => {
                 onClick={() => handleTopicSelect(topic.id)}
                 className={`text-xs font-bold px-3.5 py-1.5 rounded-full transition-all shrink-0 cursor-pointer ${
                   selectedTopic === topic.id
-                    ? "bg-[#fef08a] text-gray-950 shadow-md scale-105"
+                    ? "bg-[#40ddd3] text-[#561868] shadow-md scale-105"
                     : "bg-white/15 text-white hover:bg-white/25 border border-white/20"
                 }`}
               >
@@ -375,17 +374,17 @@ const Blog = () => {
       <section className="section-padding xmas-winter-sky">
         <div className="container-narrow mx-auto space-y-10">
           {/* Active Filter Status & Count */}
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pb-2 border-b border-red-100">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pb-2 border-b border-purple-100">
             <div className="text-sm font-semibold text-gray-600">
-              Showing <span className="text-[#b91c1c] font-bold">{filteredPosts.length === 0 ? 0 : startIndex + 1}</span> to{" "}
-              <span className="text-[#b91c1c] font-bold">
+              Showing <span className="text-[#76248a] font-bold">{filteredPosts.length === 0 ? 0 : startIndex + 1}</span> to{" "}
+              <span className="text-[#76248a] font-bold">
                 {Math.min(startIndex + POSTS_PER_PAGE, filteredPosts.length)}
               </span>{" "}
               of <span className="text-gray-900 font-bold">{filteredPosts.length}</span> articles
               {selectedTopic !== "all" && (
-                <span className="ml-2 inline-flex items-center gap-1.5 bg-red-50 text-[#b91c1c] border border-red-200 text-xs px-2.5 py-0.5 rounded-full font-bold">
+                <span className="ml-2 inline-flex items-center gap-1.5 bg-purple-50 text-[#76248a] border border-purple-200 text-xs px-2.5 py-0.5 rounded-full font-bold">
                   {selectedTopic}
-                  <button onClick={() => setSelectedTopic("all")} className="hover:text-red-700">×</button>
+                  <button onClick={() => setSelectedTopic("all")} className="hover:text-rose-600">×</button>
                 </span>
               )}
             </div>
@@ -393,7 +392,7 @@ const Blog = () => {
             {selectedTopic !== "all" && (
               <button
                 onClick={() => setSelectedTopic("all")}
-                className="text-xs font-bold text-[#b91c1c] hover:underline"
+                className="text-xs font-bold text-[#76248a] hover:underline"
               >
                 Clear Filter
               </button>
@@ -417,33 +416,33 @@ const Blog = () => {
                         alt={post.title}
                         className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                       />
-                      <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-3 py-1 rounded-full shadow-sm z-10 border border-red-100">
+                      <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-3 py-1 rounded-full shadow-sm z-10 border border-purple-100">
                         {post.category}
                       </span>
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#dc2626]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                     </Link>
                     <div className="p-6 space-y-3">
                       <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-gray-500 font-medium">
                         <div className="flex items-center gap-3">
                           <span className="flex items-center gap-1">
-                            <i className="fa-solid fa-calendar-days text-[#dc2626]"></i>
+                            <i className="fa-solid fa-calendar-days text-[#76248a]"></i>
                             {post.date}
                           </span>
                           <span className="flex items-center gap-1">
-                            <i className="fa-solid fa-clock text-[#dc2626]"></i>
+                            <i className="fa-solid fa-clock text-[#76248a]"></i>
                             {post.readTime}
                           </span>
                         </div>
 
                         {/* Real-Time LocalStorage Views Counter Badge */}
-                        <span className="inline-flex items-center gap-1 bg-emerald-50 text-[#15803d] border border-emerald-200 font-bold text-[11px] px-2 py-0.5 rounded-md">
+                        <span className="inline-flex items-center gap-1 bg-[#40ddd3]/15 text-[#218981] border border-[#40ddd3]/30 font-bold text-[11px] px-2 py-0.5 rounded-md">
                           <i className="fa-regular fa-eye"></i>
                           <span>{views.toLocaleString()} views</span>
                         </span>
                       </div>
 
                       <h2 className="text-xl font-bold text-gray-900 leading-snug">
-                        <Link to={`/blog/${post.slug}`} className="group-hover:text-[#b91c1c] transition-colors">
+                        <Link to={`/blog/${post.slug}`} className="group-hover:text-[#76248a] transition-colors">
                           {post.title}
                         </Link>
                       </h2>
@@ -453,14 +452,14 @@ const Blog = () => {
                     </div>
                   </div>
 
-                  <div className="px-6 py-5 mt-2 border-t border-red-100 flex items-center justify-between bg-red-50/30">
+                  <div className="px-6 py-5 mt-2 border-t border-purple-100 flex items-center justify-between bg-purple-50/30">
                     <span className="text-xs font-semibold text-gray-600 flex items-center gap-1.5">
-                      <i className="fa-solid fa-user-pen text-[#dc2626]"></i>
+                      <i className="fa-solid fa-user-pen text-[#76248a]"></i>
                       {post.author}
                     </span>
                     <Link
                       to={`/blog/${post.slug}`}
-                      className="inline-flex items-center gap-2 bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold text-xs px-4 py-2 rounded-xl shadow-xs transition-all hover:scale-105 button-shimmer"
+                      className="inline-flex items-center gap-2 bg-[#76248a] hover:bg-[#561868] text-white font-bold text-xs px-4 py-2 rounded-xl shadow-xs transition-all hover:scale-105 button-shimmer"
                     >
                       <span>Read Article</span>
                       <i className="fa-solid fa-arrow-right text-xs text-white"></i>
@@ -479,7 +478,7 @@ const Blog = () => {
                 size="sm"
                 onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
                 disabled={currentPage === 1}
-                className="border-[#dc2626] text-[#b91c1c] hover:bg-red-50 font-bold rounded-xl disabled:opacity-40"
+                className="border-[#76248a] text-[#76248a] hover:bg-purple-50 font-bold rounded-xl disabled:opacity-40"
               >
                 <i className="fa-solid fa-chevron-left mr-1.5 text-xs"></i>
                 Previous
@@ -495,8 +494,8 @@ const Blog = () => {
                       onClick={() => setCurrentPage(pageNum)}
                       className={`w-10 h-10 rounded-xl font-black text-xs transition-all ${
                         isActive
-                          ? "bg-[#dc2626] text-white shadow-md scale-105"
-                          : "bg-white text-gray-700 hover:bg-red-50 border border-red-100"
+                          ? "bg-[#76248a] text-white shadow-md scale-105"
+                          : "bg-white text-gray-700 hover:bg-purple-50 border border-purple-100"
                       }`}
                     >
                       {pageNum}
@@ -510,7 +509,7 @@ const Blog = () => {
                 size="sm"
                 onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
                 disabled={currentPage === totalPages}
-                className="border-[#dc2626] text-[#b91c1c] hover:bg-red-50 font-bold rounded-xl disabled:opacity-40"
+                className="border-[#76248a] text-[#76248a] hover:bg-purple-50 font-bold rounded-xl disabled:opacity-40"
               >
                 Next
                 <i className="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
@@ -522,11 +521,11 @@ const Blog = () => {
 
       {/* Featured Facebook Video Stories & Caregiver Spotlights - Placed at the bottom */}
       {videoPosts.length > 0 && (
-        <section className="py-14 md:py-20 bg-gradient-to-b from-red-50/70 via-white to-[#f0f9ff] border-t border-red-100">
+        <section className="py-14 md:py-20 bg-gradient-to-b from-purple-50/70 via-white to-[#f0f9ff] border-t border-purple-100">
           <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
               <div className="space-y-2 text-left">
-                <div className="inline-flex items-center gap-2 bg-red-50 text-[#b91c1c] border border-red-200 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider">
+                <div className="inline-flex items-center gap-2 bg-purple-50 text-[#76248a] border border-purple-200 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider">
                   <i className="fa-brands fa-facebook text-[#1877f2] text-sm"></i>
                   <span>Featured Video Stories</span>
                 </div>
@@ -572,7 +571,7 @@ const Blog = () => {
                     {/* Metadata & Title */}
                     <div className="space-y-2 text-left pt-1">
                       <div className="flex items-center justify-between text-xs font-medium text-gray-500">
-                        <span className="bg-red-50 text-[#b91c1c] border border-red-100 font-extrabold text-[10px] uppercase px-2.5 py-0.5 rounded-full">
+                        <span className="bg-purple-50 text-[#76248a] border border-purple-100 font-extrabold text-[10px] uppercase px-2.5 py-0.5 rounded-full">
                           {post.category}
                         </span>
                         <span className="flex items-center gap-1 text-[11px]">
@@ -581,7 +580,7 @@ const Blog = () => {
                         </span>
                       </div>
 
-                      <h3 className="font-bold text-gray-900 text-base leading-snug group-hover:text-[#b91c1c] transition-colors">
+                      <h3 className="font-bold text-gray-900 text-base leading-snug group-hover:text-[#76248a] transition-colors">
                         <Link to={`/blog/${post.slug}`}>
                           {post.title}
                         </Link>
@@ -594,14 +593,14 @@ const Blog = () => {
                   </div>
 
                   {/* Card Action Footer */}
-                  <div className="p-4 sm:p-5 pt-0 mt-auto flex items-center justify-between gap-3 border-t border-red-100 bg-red-50/30">
+                  <div className="p-4 sm:p-5 pt-0 mt-auto flex items-center justify-between gap-3 border-t border-purple-100 bg-purple-50/30">
                     <span className="text-[11px] font-semibold text-gray-500 flex items-center gap-1.5 truncate">
-                      <i className="fa-solid fa-user-pen text-[#dc2626]"></i>
+                      <i className="fa-solid fa-user-pen text-[#76248a]"></i>
                       {post.author}
                     </span>
                     <Link
                       to={`/blog/${post.slug}`}
-                      className="inline-flex items-center gap-1.5 bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold text-xs px-3.5 py-2 rounded-xl shadow-xs transition-all hover:scale-105 shrink-0"
+                      className="inline-flex items-center gap-1.5 bg-[#76248a] hover:bg-[#561868] text-white font-bold text-xs px-3.5 py-2 rounded-xl shadow-xs transition-all hover:scale-105 shrink-0"
                     >
                       <span>Read Article</span>
                       <i className="fa-solid fa-arrow-right text-[10px]"></i>

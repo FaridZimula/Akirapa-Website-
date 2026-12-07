@@ -11,7 +11,6 @@ import { useData } from "@/context/DataContext";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
 import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
-import { HollySprigIcon } from "@/components/christmas/SantaHatOrnament";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -149,7 +148,7 @@ const Contact = () => {
         faqs={faqs}
       />
 
-      {/* Hero Header - Bright Christmas */}
+      {/* Hero Header - Bright Christmas Company Purple */}
       <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
         <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-20" />
         <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none z-0" />
@@ -163,12 +162,12 @@ const Contact = () => {
             alt="Akirapa Contact Caregivers"
             className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#dc2626]/70 via-[#b91c1c]/65 to-[#dc2626]/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#76248a]/70 via-[#561868]/65 to-[#76248a]/80" />
         </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10">
           <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md text-[#fef08a] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border border-[#fde047]/40">
-            <HollySprigIcon className="w-4 h-4 shrink-0" />
+            <i className="fa-solid fa-snowflake text-[#40ddd3]"></i>
             <span>24/7 Family Care Helpline</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-black text-white drop-shadow-sm">
@@ -194,7 +193,7 @@ const Contact = () => {
               <div className="grid sm:grid-cols-2 gap-4">
                 {/* Address Card */}
                 <div className="xmas-snow-card p-6 rounded-2xl space-y-2">
-                  <div className="w-10 h-10 rounded-xl bg-[#dc2626] text-white flex items-center justify-center mb-2 shadow-xs">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center mb-2 shadow-xs">
                     <i className="fa-solid fa-location-dot text-lg text-white"></i>
                   </div>
                   <h4 className="font-bold text-gray-900 text-base">Office Address</h4>
@@ -206,11 +205,11 @@ const Contact = () => {
 
                 {/* Phone Card */}
                 <div className="xmas-snow-card p-6 rounded-2xl space-y-2">
-                  <div className="w-10 h-10 rounded-xl bg-[#15803d] text-white flex items-center justify-center mb-2 shadow-xs">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center mb-2 shadow-xs">
                     <i className="fa-solid fa-phone text-lg text-white"></i>
                   </div>
                   <h4 className="font-bold text-gray-900 text-base">24/7 Helpline</h4>
-                  <a href="tel:+17812269910" className="text-[#15803d] font-black text-lg block hover:underline">
+                  <a href="tel:+17812269910" className="text-[#76248a] font-black text-lg block hover:underline">
                     +1 781-226-9910
                   </a>
 
@@ -218,7 +217,7 @@ const Contact = () => {
 
                 {/* Email Card */}
                 <div className="xmas-snow-card p-6 rounded-2xl space-y-2">
-                  <div className="w-10 h-10 rounded-xl bg-[#dc2626] text-white flex items-center justify-center mb-2 shadow-xs">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center mb-2 shadow-xs">
                     <i className="fa-solid fa-envelope text-lg text-white"></i>
                   </div>
                   <h4 className="font-bold text-gray-900 text-base">Email Enquiries</h4>
@@ -227,19 +226,19 @@ const Contact = () => {
 
                 {/* Hours Card */}
                 <div className="xmas-snow-card p-6 rounded-2xl space-y-2">
-                  <div className="w-10 h-10 rounded-xl bg-[#15803d] text-white flex items-center justify-center mb-2 shadow-xs">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center mb-2 shadow-xs">
                     <i className="fa-solid fa-clock text-lg text-white"></i>
                   </div>
                   <h4 className="font-bold text-gray-900 text-base">Hours of Operation</h4>
                   <p className="text-gray-600 text-xs">Office: Mon–Fri (8am - 6pm)</p>
-                  <p className="text-[#b91c1c] font-bold text-xs">Care Services: 24/7 Available</p>
+                  <p className="text-[#76248a] font-bold text-xs">Care Services: 24/7 Available</p>
                 </div>
 
                 {/* Social Channels Card */}
-                <div className="sm:col-span-2 bg-gradient-to-r from-red-50 via-white to-amber-50/40 p-4 sm:p-6 rounded-2xl border border-red-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div className="sm:col-span-2 bg-gradient-to-r from-purple-50 via-white to-amber-50/40 p-4 sm:p-6 rounded-2xl border border-purple-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
                   <div className="flex items-center gap-3">
-                    <div className="w-12 h-12 rounded-xl bg-[#dc2626] text-white flex items-center justify-center shadow-sm shrink-0">
-                      <i className="fa-solid fa-share-nodes text-xl text-[#fef08a]"></i>
+                    <div className="w-12 h-12 rounded-xl bg-[#76248a] text-white flex items-center justify-center shadow-sm shrink-0">
+                      <i className="fa-solid fa-share-nodes text-xl text-[#40ddd3]"></i>
                     </div>
                     <div>
                       <h4 className="font-black text-gray-900 text-base">Connect On Social Media</h4>
@@ -253,7 +252,7 @@ const Contact = () => {
                       rel="noopener noreferrer"
                       aria-label="Instagram"
                       title="Follow Akirapa on Instagram"
-                      className="w-10 h-10 rounded-xl bg-white hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] text-[#b91c1c] hover:text-white flex items-center justify-center transition-all shadow-sm border border-red-100 hover:scale-110"
+                      className="w-10 h-10 rounded-xl bg-white hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] text-[#76248a] hover:text-white flex items-center justify-center transition-all shadow-sm border border-purple-100 hover:scale-110"
                     >
                       <i className="fa-brands fa-instagram text-lg"></i>
                     </a>
@@ -263,7 +262,7 @@ const Contact = () => {
                       rel="noopener noreferrer"
                       aria-label="X (Twitter)"
                       title="Follow Akirapa on X"
-                      className="w-10 h-10 rounded-xl bg-white hover:bg-black text-[#b91c1c] hover:text-white flex items-center justify-center transition-all shadow-sm border border-red-100 hover:scale-110"
+                      className="w-10 h-10 rounded-xl bg-white hover:bg-black text-[#76248a] hover:text-white flex items-center justify-center transition-all shadow-sm border border-purple-100 hover:scale-110"
                     >
                       <i className="fa-brands fa-x-twitter text-lg"></i>
                     </a>
@@ -273,7 +272,7 @@ const Contact = () => {
                       rel="noopener noreferrer"
                       aria-label="Facebook"
                       title="Follow Akirapa on Facebook"
-                      className="w-10 h-10 rounded-xl bg-white hover:bg-[#1877F2] text-[#b91c1c] hover:text-white flex items-center justify-center transition-all shadow-sm border border-red-100 hover:scale-110"
+                      className="w-10 h-10 rounded-xl bg-white hover:bg-[#1877F2] text-[#76248a] hover:text-white flex items-center justify-center transition-all shadow-sm border border-purple-100 hover:scale-110"
                     >
                       <i className="fa-brands fa-facebook-f text-lg"></i>
                     </a>
@@ -282,7 +281,7 @@ const Contact = () => {
               </div>
 
               {/* Trust Box */}
-              <div className="xmas-green-panel text-white p-6 rounded-2xl space-y-3 shadow-lg flex items-center gap-4">
+              <div className="xmas-red-panel text-white p-6 rounded-2xl space-y-3 shadow-lg flex items-center gap-4">
                 <i className="fa-solid fa-shield-halved text-3xl text-[#fef08a] shrink-0"></i>
                 <div>
                   <h4 className="font-bold text-white text-base">Contract-Free & Flexible</h4>
@@ -391,7 +390,7 @@ const Contact = () => {
                       type="submit"
                       disabled={loading}
                       size="lg"
-                      className="w-full bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold text-base h-12 rounded-xl shadow-md"
+                      className="w-full bg-[#76248a] hover:bg-[#561868] text-white font-bold text-base h-12 rounded-xl shadow-md"
                     >
                       {loading ? (
                         <span className="flex items-center gap-2">
@@ -404,11 +403,11 @@ const Contact = () => {
                     </Button>
 
                     <p className="text-[11px] text-gray-500 text-center pt-2 leading-relaxed">
-                      <i className="fa-solid fa-shield-halved text-[#dc2626] mr-1"></i>
+                      <i className="fa-solid fa-shield-halved text-[#76248a] mr-1"></i>
                       Your health information is strictly confidential. By submitting, you agree to our{" "}
-                      <Link to="/terms" className="text-[#b91c1c] font-bold underline hover:text-[#991b1b]">Terms of Service</Link>{" "}
+                      <Link to="/terms" className="text-[#76248a] font-bold underline hover:text-[#561868]">Terms of Service</Link>{" "}
                       and acknowledge our{" "}
-                      <Link to="/privacy" className="text-[#b91c1c] font-bold underline hover:text-[#991b1b]">Privacy Policy & HIPAA Notice</Link>.
+                      <Link to="/privacy" className="text-[#76248a] font-bold underline hover:text-[#561868]">Privacy Policy & HIPAA Notice</Link>.
                     </p>
                   </form>
                 ) : (
@@ -427,13 +426,13 @@ const Contact = () => {
       </section>
 
       {/* Frequently Asked Questions Section (Placed Below Contact Form) */}
-      <section className="py-16 md:py-24 bg-white border-t border-red-100">
+      <section className="py-16 md:py-24 bg-white border-t border-purple-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
             
             {/* Left Side: Expandable FAQ Questions List */}
             <div className="lg:col-span-7 space-y-6 text-left">
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#b91c1c] tracking-tight">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#76248a] tracking-tight">
                 Frequently asked questions
               </h2>
 
@@ -443,17 +442,17 @@ const Contact = () => {
                   return (
                     <div
                       key={index}
-                      className="border-b border-red-100 pb-4 transition-all"
+                      className="border-b border-purple-100 pb-4 transition-all"
                     >
                       <button
                         type="button"
                         onClick={() => setOpenFaqIndex(isOpen ? null : index)}
                         className="w-full text-left flex items-start gap-3 py-2 group cursor-pointer focus:outline-none"
                       >
-                        <span className="text-[#15803d] text-xl font-bold shrink-0 transition-transform duration-200 mt-0.5">
+                        <span className="text-[#40ddd3] text-xl font-bold shrink-0 transition-transform duration-200 mt-0.5">
                           {isOpen ? "−" : "+"}
                         </span>
-                        <span className="text-base sm:text-lg font-bold text-[#b91c1c] group-hover:text-[#991b1b] transition-colors leading-snug">
+                        <span className="text-base sm:text-lg font-bold text-[#76248a] group-hover:text-[#561868] transition-colors leading-snug">
                           {faq.question}
                         </span>
                       </button>
@@ -473,12 +472,12 @@ const Contact = () => {
             <div className="lg:col-span-5 xmas-snow-card rounded-3xl p-6 sm:p-8 space-y-6 text-left">
               <div className="space-y-6">
                 <Link to="/blog" className="flex items-start gap-4 group">
-                  <div className="bg-[#dc2626] text-white p-3 rounded-xl flex flex-col items-center justify-center font-bold shrink-0 w-14 text-center shadow-xs">
+                  <div className="bg-[#76248a] text-white p-3 rounded-xl flex flex-col items-center justify-center font-bold shrink-0 w-14 text-center shadow-xs">
                     <span className="text-xl font-black leading-none">21</span>
                     <span className="text-[10px] font-bold uppercase leading-none mt-1 text-[#fef08a]">Mar</span>
                   </div>
                   <div>
-                    <h4 className="font-bold text-gray-900 text-sm sm:text-base group-hover:text-[#b91c1c] transition-colors leading-snug">
+                    <h4 className="font-bold text-gray-900 text-sm sm:text-base group-hover:text-[#76248a] transition-colors leading-snug">
                       5 ways to regain your energy after caregiver burnout
                     </h4>
                     <p className="text-gray-500 text-xs mt-1 line-clamp-2">
@@ -487,14 +486,14 @@ const Contact = () => {
                   </div>
                 </Link>
 
-                <div className="border-t border-red-100 pt-5">
+                <div className="border-t border-purple-100 pt-5">
                   <Link to="/blog" className="flex items-start gap-4 group">
-                    <div className="bg-[#15803d] text-white p-3 rounded-xl flex flex-col items-center justify-center font-bold shrink-0 w-14 text-center shadow-xs">
+                    <div className="bg-[#40ddd3] text-[#561868] p-3 rounded-xl flex flex-col items-center justify-center font-bold shrink-0 w-14 text-center shadow-xs">
                       <span className="text-xl font-black leading-none">17</span>
-                      <span className="text-[10px] font-bold uppercase leading-none mt-1 text-[#fef08a]">Mar</span>
+                      <span className="text-[10px] font-bold uppercase leading-none mt-1">Mar</span>
                     </div>
                     <div>
-                      <h4 className="font-bold text-gray-900 text-sm sm:text-base group-hover:text-[#15803d] transition-colors leading-snug">
+                      <h4 className="font-bold text-gray-900 text-sm sm:text-base group-hover:text-[#76248a] transition-colors leading-snug">
                         How family caregivers can benefit from respite care
                       </h4>
                       <p className="text-gray-500 text-xs mt-1 line-clamp-2">
@@ -504,24 +503,24 @@ const Contact = () => {
                   </Link>
                 </div>
 
-                <div className="border-t border-red-100 pt-5">
+                <div className="border-t border-purple-100 pt-5">
                   <Link to="/blog" className="flex items-start gap-4 group">
-                    <div className="bg-[#dc2626] text-white p-3 rounded-xl flex flex-col items-center justify-center font-bold shrink-0 w-14 text-center shadow-xs">
+                    <div className="bg-[#76248a] text-white p-3 rounded-xl flex flex-col items-center justify-center font-bold shrink-0 w-14 text-center shadow-xs">
                       <span className="text-xl font-black leading-none">14</span>
                       <span className="text-[10px] font-bold uppercase leading-none mt-1 text-[#fef08a]">Mar</span>
                     </div>
                     <div>
-                      <h4 className="font-bold text-gray-900 text-sm sm:text-base group-hover:text-[#b91c1c] transition-colors leading-snug">
+                      <h4 className="font-bold text-gray-900 text-sm sm:text-base group-hover:text-[#76248a] transition-colors leading-snug">
                         Four fall prevention strategies for seniors
                       </h4>
                       <p className="text-gray-500 text-xs mt-1 line-clamp-2">
                         Implement essential environmental and physical modifications to keep your home safe...
-                      </p>
-                    </div>
-                  </Link>
-                </div>
+                    </p>
+                  </div>
+                </Link>
               </div>
             </div>
+          </div>
 
           </div>
         </div>

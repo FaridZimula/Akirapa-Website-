@@ -28,7 +28,7 @@ export const socialMediaLinks = [
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-b from-[#dc2626] via-[#b91c1c] to-[#991b1b] text-white pt-16 pb-8 relative overflow-hidden">
+    <footer className="bg-gradient-to-b from-[#76248a] via-[#561868] to-[#561868] text-white pt-16 pb-8 relative overflow-hidden">
       <div className="absolute top-0 inset-x-0 h-1.5 xmas-candy-border z-10" />
       <ChristmasGarlandStrip className="absolute top-1.5 inset-x-0 z-10" />
       <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none" />
