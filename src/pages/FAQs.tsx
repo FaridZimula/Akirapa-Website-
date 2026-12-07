@@ -4,8 +4,6 @@ import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 interface FAQItemData {
   id: string;
@@ -190,13 +188,10 @@ export default function FAQs() {
       />
 
       {/* Hero Section */}
-      <section className="relative pt-36 pb-20 christmas-hero-gradient text-white overflow-hidden border-b border-[#d4af37]/35">
-        <div className="absolute inset-0 christmas-snow-pattern opacity-30 pointer-events-none"></div>
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
+      <section className="relative pt-36 pb-20 bg-gradient-to-br from-[#561868] via-[#76248a] to-[#3a0d46] text-white overflow-hidden">
+        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#40ddd3_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none"></div>
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <Badge className="bg-[#40ddd3] text-gray-950 hover:bg-[#34b8af] font-black uppercase tracking-wider text-xs px-3.5 py-1 mb-4 shadow-sm ring-1 ring-[#f3d98b]/60 inline-flex items-center gap-1.5">
+          <Badge className="bg-[#40ddd3] text-gray-950 hover:bg-[#34b8af] font-black uppercase tracking-wider text-xs px-3.5 py-1 mb-4 shadow-sm inline-flex items-center gap-1.5">
             <i className="fa-solid fa-circle-question"></i> Help &amp; Guidance Center
           </Badge>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight max-w-4xl mx-auto leading-tight mb-4">
@@ -354,9 +349,7 @@ export default function FAQs() {
           )}
 
           {/* Office Contact & Call-to-Action Card */}
-          <div className="mt-16 christmas-luxury-panel rounded-3xl p-8 sm:p-10 text-white relative overflow-hidden">
-            <FairyLightsStrand className="absolute top-0 inset-x-0 opacity-85" />
-            <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
+          <div className="mt-16 bg-gradient-to-br from-[#561868] to-[#76248a] rounded-3xl p-8 sm:p-10 text-white shadow-xl relative overflow-hidden">
             <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
               <div className="space-y-3 max-w-xl">
                 <span className="text-xs uppercase tracking-wider font-extrabold text-[#40ddd3]">

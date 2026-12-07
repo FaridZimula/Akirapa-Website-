@@ -3,8 +3,6 @@ import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 export default function LocationsHub() {
   const hubItemListSchema = {
@@ -36,15 +34,9 @@ export default function LocationsHub() {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 christmas-hero-gradient text-white overflow-hidden text-center border-b border-[#d4af37]/35">
-        <div className="absolute inset-0 christmas-snow-pattern opacity-25 pointer-events-none" />
-        <div className="absolute -top-10 -right-10 w-80 h-80 rounded-full bg-[#f3d98b]/20 blur-3xl pointer-events-none animate-aurora" />
-        <div className="absolute -bottom-10 -left-10 w-80 h-80 rounded-full bg-[#40ddd3]/15 blur-3xl pointer-events-none animate-aurora [animation-delay:3s]" />
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden text-center">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-6 relative z-10">
-          <span className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm ring-1 ring-[#f3d98b]/60">
+          <span className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
             <i className="fa-solid fa-map-location-dot"></i>
             <span>Middlesex County & Greater Massachusetts</span>
           </span>
@@ -60,7 +52,7 @@ export default function LocationsHub() {
           <div className="pt-2">
             <a
               href="tel:+17812269910"
-              className="inline-flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black px-8 py-3.5 rounded-2xl shadow-lg ring-2 ring-[#f3d98b]/60 transition-transform hover:scale-105 active:scale-95 text-sm sm:text-base button-shimmer"
+              className="inline-flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black px-8 py-3.5 rounded-2xl shadow-lg transition-transform hover:scale-105 active:scale-95 text-sm sm:text-base"
             >
               <i className="fa-solid fa-phone"></i>
               <span>24/7 Care Helpline: +1 781-226-9910</span>
@@ -70,7 +62,7 @@ export default function LocationsHub() {
       </section>
 
       {/* Locations Grid */}
-      <section className="py-16 md:py-24 bg-[#fdfbf7] border-b border-[#d4af37]/20">
+      <section className="py-16 md:py-24 bg-white border-b border-gray-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-4">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-gray-900">
@@ -89,13 +81,13 @@ export default function LocationsHub() {
                   key={loc.slug}
                   className={`rounded-2xl p-6 border transition-all duration-300 flex flex-col justify-between ${
                     isHQ
-                      ? "bg-gradient-to-br from-purple-50 via-[#fdfbf7] to-amber-50/50 border-[#d4af37] shadow-md ring-2 ring-[#d4af37]/30"
-                      : "christmas-card-frost hover:border-[#76248a]/50"
+                      ? "bg-purple-50/60 border-[#76248a] shadow-md ring-2 ring-[#76248a]/20"
+                      : "bg-white border-gray-200 hover:border-[#76248a]/50 hover:shadow-md"
                   }`}
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <span className="text-xs font-black uppercase tracking-wider text-[#76248a] bg-white px-3 py-1 rounded-full border border-[#d4af37]/40">
+                      <span className="text-xs font-black uppercase tracking-wider text-[#76248a] bg-white px-3 py-1 rounded-full border border-[#76248a]/20">
                         {isHQ ? "★ Headquarters" : loc.county}
                       </span>
                       <span className="text-xs font-semibold text-gray-500">
@@ -117,10 +109,10 @@ export default function LocationsHub() {
                     </p>
                   </div>
 
-                  <div className="pt-6 mt-4 border-t border-[#d4af37]/20 flex items-center justify-between">
+                  <div className="pt-6 mt-4 border-t border-gray-100 flex items-center justify-between">
                     <Link
                       to={`/locations/${loc.slug}`}
-                      className="text-sm font-bold text-[#76248a] hover:text-[#14533c] inline-flex items-center gap-1.5"
+                      className="text-sm font-bold text-[#76248a] hover:text-[#561868] inline-flex items-center gap-1.5"
                     >
                       <span>View {loc.cityName} Care Page</span>
                       <i className="fa-solid fa-arrow-right text-xs"></i>
@@ -135,7 +127,7 @@ export default function LocationsHub() {
           </div>
 
           {/* Quick FAQ / Guidance */}
-          <div className="christmas-card-frost rounded-3xl p-8 max-w-4xl mx-auto border space-y-4">
+          <div className="bg-gray-50 rounded-3xl p-8 max-w-4xl mx-auto border border-gray-200 space-y-4">
             <h3 className="text-xl font-bold text-gray-900">
               Don't See Your Exact Massachusetts Town Listed?
             </h3>
@@ -143,7 +135,7 @@ export default function LocationsHub() {
               We frequently accommodate clients throughout Middlesex, Suffolk, Essex, and Norfolk Counties. Contact our Burlington care coordination office at <strong>+1 781-226-9910</strong> to confirm caregiver availability in your neighborhood.
             </p>
             <div className="pt-2">
-              <Button asChild className="bg-gradient-to-r from-[#76248a] to-[#561868] hover:from-[#561868] hover:to-[#14533c] text-white font-bold rounded-xl text-sm">
+              <Button asChild className="bg-[#76248a] hover:bg-[#561868] text-white font-bold rounded-xl text-sm">
                 <Link to="/contact">Request Care Assessment</Link>
               </Button>
             </div>

@@ -6,8 +6,6 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CareQuoteCalculator } from "@/components/CareQuoteCalculator";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 export default function Pricing() {
   const pricingSchema = {
@@ -123,15 +121,13 @@ export default function Pricing() {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 christmas-hero-gradient text-white overflow-hidden border-b border-[#d4af37]/35">
-        <div className="absolute inset-0 z-0 christmas-snow-pattern opacity-30 pointer-events-none" />
-        <div className="absolute -top-10 -right-10 w-80 h-80 rounded-full bg-[#f3d98b]/20 blur-3xl pointer-events-none animate-aurora" />
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-[#76248a] via-[#561868] to-[#3a0d48] text-white overflow-hidden">
+        <div className="absolute inset-0 z-0 opacity-15">
+          <div className="absolute inset-0 bg-[radial-gradient(#40ddd3_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm ring-1 ring-[#f3d98b]/60">
+          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
             <i className="fa-solid fa-tag text-sm"></i>
             No Hidden Fees · No Long-Term Contracts
           </div>
@@ -195,7 +191,7 @@ export default function Pricing() {
       </section>
 
       {/* Personalized Care Plan Cards */}
-      <section className="py-16 sm:py-20 bg-[#fdfbf7]">
+      <section className="py-16 sm:py-20 bg-gray-50">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -210,7 +206,7 @@ export default function Pricing() {
             {pricingTiers.map((tier, idx) => (
               <div
                 key={idx}
-                className="christmas-card-frost rounded-3xl p-6 sm:p-7 border flex flex-col justify-between relative group"
+                className="bg-white rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-md hover:shadow-xl transition-all flex flex-col justify-between relative group"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
@@ -383,11 +379,8 @@ export default function Pricing() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="py-16 christmas-hero-gradient text-white relative overflow-hidden border-t border-[#d4af37]/35">
-        <FairyLightsStrand className="absolute top-0 inset-x-0 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="opacity-25" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="opacity-25" />
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl space-y-6 relative z-10">
+      <section className="py-16 bg-gradient-to-r from-[#76248a] to-[#561868] text-white">
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl space-y-6">
           <h2 className="text-2xl sm:text-3xl font-black">
             Get an Exact Care Quote Tailored to Mom's Needs
           </h2>

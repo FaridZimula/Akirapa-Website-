@@ -3,8 +3,6 @@ import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { leaders } from "@/data/leadership";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 const Leadership = () => {
 
@@ -22,7 +20,7 @@ const Leadership = () => {
       />
 
       {/* Hero Header with 29% Opacity Background Image & Living Canvas */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 christmas-hero-gradient text-white overflow-hidden border-b border-[#d4af37]/35">
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden">
         {/* Background Image with Ken Burns Motion */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
@@ -30,13 +28,9 @@ const Leadership = () => {
             alt="About Akirapa Home Care"
             className="w-full h-full object-cover opacity-[0.29] mix-blend-luminosity scale-105 animate-ken-burns"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#431052]/92 via-[#76248a]/78 to-[#14533c]/90" />
-          <div className="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-[#f3d98b]/20 blur-3xl pointer-events-none animate-aurora" />
-          <div className="absolute -bottom-10 -left-10 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora [animation-delay:3s]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#76248a]/90 via-[#76248a]/75 to-[#561868]/90" />
+          <div className="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora" />
         </div>
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10">
           <h1 className="text-3xl sm:text-5xl font-black text-white animate-word-fade">
@@ -65,8 +59,8 @@ const Leadership = () => {
 
               {/* Milestones List */}
               <div className="space-y-4 pt-2">
-                <div className="flex items-start gap-4 p-4 rounded-2xl christmas-card-frost border">
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#76248a] to-[#561868] text-[#f3d98b] flex items-center justify-center font-bold text-sm shrink-0 shadow-xs ring-1 ring-[#f3d98b]/50">
+                <div className="flex items-start gap-4 p-4 rounded-2xl bg-gray-50 border border-gray-100">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-xs">
                     2013
                   </div>
                   <div>
@@ -75,8 +69,8 @@ const Leadership = () => {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 p-4 rounded-2xl christmas-card-frost border">
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#14533c] to-[#0f3d2e] text-[#f3d98b] flex items-center justify-center font-bold text-sm shrink-0 shadow-xs ring-1 ring-[#f3d98b]/50">
+                <div className="flex items-start gap-4 p-4 rounded-2xl bg-gray-50 border border-gray-100">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-xs">
                     2015
                   </div>
                   <div>
@@ -85,8 +79,8 @@ const Leadership = () => {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 p-4 rounded-2xl christmas-card-frost border">
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#76248a] to-[#14533c] text-[#f3d98b] flex items-center justify-center font-bold text-sm shrink-0 shadow-xs ring-1 ring-[#f3d98b]/50">
+                <div className="flex items-start gap-4 p-4 rounded-2xl bg-gray-50 border border-gray-100">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-xs">
                     2017
                   </div>
                   <div>
@@ -98,30 +92,27 @@ const Leadership = () => {
             </div>
 
             <div className="lg:col-span-6 space-y-6">
-              <div className="christmas-luxury-panel text-white p-5 sm:p-8 md:p-10 rounded-3xl space-y-6 relative overflow-hidden">
-                <FairyLightsStrand className="absolute top-0 inset-x-0 opacity-80" />
-                <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
-                <FestiveCornerFlourish position="bottom-left" variant="frost" className="opacity-20" />
-                <div className="w-14 h-14 rounded-2xl bg-[#40ddd3] text-gray-950 flex items-center justify-center shadow-md ring-2 ring-[#f3d98b]/70 relative z-10">
-                  <i className="fa-solid fa-award text-2xl text-gray-950"></i>
+              <div className="bg-[#76248a] text-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl space-y-6 border border-white/20">
+                <div className="w-14 h-14 rounded-2xl bg-[#40ddd3] text-white flex items-center justify-center shadow-md">
+                  <i className="fa-solid fa-award text-2xl text-white"></i>
                 </div>
-                <h3 className="text-2xl font-black text-white relative z-10">Our Mission & Promises</h3>
-                <ul className="space-y-4 text-sm text-white/90 relative z-10">
+                <h3 className="text-2xl font-black text-white">Our Mission & Promises</h3>
+                <ul className="space-y-4 text-sm text-white/90">
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#f3d98b] text-lg shrink-0 mt-0.5"></i>
+                    <i className="fa-solid fa-circle-check text-[#40ddd3] text-lg shrink-0 mt-0.5"></i>
                     <span><strong>Dignity & Respect:</strong> Treating every client like a cherished family member.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#f3d98b] text-lg shrink-0 mt-0.5"></i>
+                    <i className="fa-solid fa-circle-check text-[#40ddd3] text-lg shrink-0 mt-0.5"></i>
                     <span><strong>Flexibility Without Contracts:</strong> No long-term lock-in contracts; change care schedules anytime.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <i className="fa-solid fa-circle-check text-[#f3d98b] text-lg shrink-0 mt-0.5"></i>
+                    <i className="fa-solid fa-circle-check text-[#40ddd3] text-lg shrink-0 mt-0.5"></i>
                     <span><strong>Family Communication:</strong> Keeping relatives updated in real time via our care coordination portal.</span>
                   </li>
                 </ul>
 
-                <div className="pt-4 border-t border-white/20 text-xs text-[#f3d98b] font-semibold relative z-10">
+                <div className="pt-4 border-t border-white/20 text-xs text-[#40ddd3] font-semibold">
                   Headquarters: 281 Cambridge Street, Burlington, MA 01803
                 </div>
               </div>
@@ -133,9 +124,8 @@ const Leadership = () => {
 
 
       {/* Free Senior Care Decision Guides & Downloadable Resources */}
-      <section className="section-padding bg-[#fdfbf7] border-t border-[#d4af37]/25 relative overflow-hidden">
-        <div className="absolute inset-0 christmas-snow-pattern opacity-35 pointer-events-none" />
-        <div className="container-narrow mx-auto text-center space-y-8 relative z-10">
+      <section className="section-padding bg-gray-50 border-t border-gray-200">
+        <div className="container-narrow mx-auto text-center space-y-8">
           <div className="max-w-2xl mx-auto space-y-3">
             <h2 className="text-3xl font-black text-gray-900">
               Senior Care Decision Guides & Handbooks
@@ -146,29 +136,29 @@ const Leadership = () => {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 text-left">
-            <div className="christmas-card-frost p-6 rounded-2xl border space-y-3">
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">
               <i className="fa-solid fa-file-lines text-3xl text-[#76248a]"></i>
               <h4 className="font-bold text-gray-900">Senior In-Home Care Decision Guide</h4>
               <p className="text-xs text-gray-600">A step-by-step checklist comparing home care vs assisted living facilities.</p>
-              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a] hover:bg-[#76248a] hover:text-white">
+              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a]">
                 <Link to="/contact">Request PDF Copy</Link>
               </Button>
             </div>
 
-            <div className="christmas-card-frost p-6 rounded-2xl border space-y-3">
-              <i className="fa-solid fa-file-lines text-3xl text-[#14533c]"></i>
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">
+              <i className="fa-solid fa-file-lines text-3xl text-[#76248a]"></i>
               <h4 className="font-bold text-gray-900">Caregiver Burnout & Respite Handbook</h4>
               <p className="text-xs text-gray-600">Strategies for family members managing elder care responsibilities.</p>
-              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a] hover:bg-[#76248a] hover:text-white">
+              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a]">
                 <Link to="/contact">Request PDF Copy</Link>
               </Button>
             </div>
 
-            <div className="christmas-card-frost p-6 rounded-2xl border space-y-3">
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">
               <i className="fa-solid fa-file-lines text-3xl text-[#76248a]"></i>
               <h4 className="font-bold text-gray-900">Massachusetts Consumer Rights Guide</h4>
               <p className="text-xs text-gray-600">Understanding home health care regulations, privacy, and client safeguards.</p>
-              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a] hover:bg-[#76248a] hover:text-white">
+              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a]">
                 <Link to="/contact">Request PDF Copy</Link>
               </Button>
             </div>

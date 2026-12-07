@@ -6,8 +6,6 @@ import { Button } from "@/components/ui/button";
 import { detailedServices, DetailedService } from "@/data/detailedServicesData";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 interface ServiceDetailProps {
   customSlug?: string;
@@ -103,19 +101,16 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 christmas-hero-gradient text-white overflow-hidden border-b border-[#d4af37]/35">
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden">
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/CARE GIVER  (4).jpg"
             alt={`${service.title} - Akirapa Home Care`}
             className="w-full h-full object-cover opacity-[0.27] mix-blend-luminosity scale-105 animate-ken-burns"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#431052]/95 via-[#76248a]/80 to-[#14533c]/95" />
-          <div className="absolute -top-10 -right-10 w-80 h-80 rounded-full bg-[#f3d98b]/20 blur-3xl pointer-events-none animate-aurora" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#76248a]/95 via-[#76248a]/80 to-[#561868]/95" />
+          <div className="absolute -top-10 -right-10 w-80 h-80 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora" />
         </div>
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
           <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
@@ -165,10 +160,10 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           {/* 2-Column Benefits & Included Grid */}
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 max-w-5xl mx-auto items-stretch">
             {/* Who Can Benefit */}
-            <div className="christmas-card-frost rounded-2xl sm:rounded-3xl p-5 sm:p-8 border space-y-6 flex flex-col justify-between">
+            <div className="bg-gray-50 rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-gray-100 shadow-sm space-y-6 flex flex-col justify-between">
               <div className="space-y-4">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#76248a] to-[#561868] text-white flex items-center justify-center shadow-xs ring-1 ring-[#f3d98b]/50">
-                  <i className="fa-solid fa-users text-xl text-[#f3d98b]"></i>
+                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center shadow-xs">
+                  <i className="fa-solid fa-users text-xl"></i>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900">Who Benefits Most</h3>
                 <p className="text-gray-600 text-sm">
@@ -186,10 +181,10 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
             </div>
 
             {/* What is Included */}
-            <div className="christmas-card-frost rounded-2xl sm:rounded-3xl p-5 sm:p-8 border space-y-6 flex flex-col justify-between">
+            <div className="bg-gray-50 rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-gray-100 shadow-sm space-y-6 flex flex-col justify-between">
               <div className="space-y-4">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#14533c] to-[#0f3d2e] text-white flex items-center justify-center shadow-xs ring-1 ring-[#f3d98b]/50">
-                  <i className="fa-solid fa-list-check text-xl text-[#f3d98b]"></i>
+                <div className="w-12 h-12 rounded-2xl bg-[#40ddd3] text-gray-950 flex items-center justify-center shadow-xs">
+                  <i className="fa-solid fa-list-check text-xl"></i>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900">What Is Included</h3>
                 <p className="text-gray-600 text-sm">
@@ -209,10 +204,10 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
 
           {/* Family Planning Considerations */}
           {service.familyConsiderations && service.familyConsiderations.length > 0 && (
-            <div className="max-w-4xl mx-auto bg-gradient-to-br from-purple-50/80 via-[#fdfbf7] to-amber-50/40 rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 border border-[#d4af37]/40 shadow-sm space-y-4">
+            <div className="max-w-4xl mx-auto bg-purple-50/70 rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 border border-[#76248a]/20 shadow-sm space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#76248a] to-[#14533c] text-white flex items-center justify-center shadow-xs ring-1 ring-[#f3d98b]/50">
-                  <i className="fa-solid fa-lightbulb text-lg text-[#f3d98b]"></i>
+                <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center shadow-xs">
+                  <i className="fa-solid fa-lightbulb text-lg text-[#40ddd3]"></i>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900">Important Family Considerations</h3>
               </div>
@@ -228,10 +223,10 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
           )}
 
           {/* Massachusetts Service Areas Callout */}
-          <div className="max-w-4xl mx-auto christmas-card-frost rounded-3xl p-5 sm:p-8 border text-center md:text-left space-y-4">
+          <div className="max-w-4xl mx-auto bg-white rounded-3xl p-5 sm:p-8 border border-gray-200 shadow-sm text-center md:text-left space-y-4">
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="space-y-2">
-                <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider bg-[#76248a]/10 border border-[#d4af37]/30 px-3 py-1 rounded-full">
+                <span className="text-xs uppercase font-extrabold text-[#76248a] tracking-wider bg-[#76248a]/10 px-3 py-1 rounded-full">
                   Regional Coverage
                 </span>
                 <h3 className="text-xl font-bold text-gray-900">
@@ -241,15 +236,14 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
                   Akirapa Home Care provides {service.title.toLowerCase()} across Middlesex County including Burlington, Woburn, Lexington, Bedford, Billerica, Winchester, Arlington, Concord, and throughout Greater Boston and Massachusetts.
                 </p>
               </div>
-              <Button asChild size="lg" className="w-full md:w-auto bg-gradient-to-r from-[#76248a] to-[#561868] hover:from-[#561868] hover:to-[#14533c] text-white font-extrabold rounded-2xl shrink-0">
+              <Button asChild size="lg" className="w-full md:w-auto bg-[#76248a] hover:bg-[#561868] text-white font-extrabold rounded-2xl shrink-0">
                 <Link to="/ma-home-care-directory">Compare MA Agencies</Link>
               </Button>
             </div>
           </div>
 
           {/* Proof Where Families Look Callout Banner */}
-          <div className="max-w-4xl mx-auto christmas-luxury-panel text-white rounded-3xl p-6 sm:p-8 relative overflow-hidden">
-            <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
+          <div className="max-w-4xl mx-auto bg-gradient-to-r from-purple-900 to-[#561868] text-white rounded-3xl p-6 sm:p-8 shadow-lg">
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="space-y-2 text-center md:text-left">
                 <span className="text-xs font-bold text-[#40ddd3] uppercase tracking-wider block">
@@ -395,10 +389,7 @@ export default function ServiceDetail({ customSlug }: ServiceDetailProps = {}) {
       </section>
 
       {/* Immediate Helpline CTA */}
-      <section className="relative min-h-[300px] py-12 md:py-16 christmas-hero-gradient text-white overflow-hidden flex items-center justify-center border-t border-[#d4af37]/35">
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-25" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-25" />
+      <section className="relative min-h-[300px] py-12 md:py-16 bg-[#76248a] text-white overflow-hidden flex items-center justify-center">
         <div className="container-narrow mx-auto px-4 text-center space-y-4 relative z-10 w-full">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight">
             Ready to Arrange {service.title} in Massachusetts?

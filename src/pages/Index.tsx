@@ -12,8 +12,6 @@ import { testimonials } from "@/data/testimonials";
 import { leaders } from "@/data/leadership";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 const heroSlides = [
   {
@@ -228,7 +226,7 @@ const Index = () => {
       <section
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
-        className="relative pt-8 pb-20 sm:pt-24 sm:pb-24 md:pt-32 md:pb-28 lg:pt-36 lg:pb-32 bg-[#fdfbf7] text-gray-900 overflow-hidden border-b border-[#d4af37]/25 min-h-[460px] sm:min-h-[580px] md:min-h-[660px] flex items-start sm:items-center"
+        className="relative pt-8 pb-20 sm:pt-24 sm:pb-24 md:pt-32 md:pb-28 lg:pt-36 lg:pb-32 bg-white text-gray-900 overflow-hidden border-b border-gray-100 min-h-[460px] sm:min-h-[580px] md:min-h-[660px] flex items-start sm:items-center"
       >
         {/* Animated Background Landscape Images with Smooth Zoom Effect & Living Canvas */}
         <div className="absolute inset-0 z-0 overflow-hidden">
@@ -245,27 +243,22 @@ const Index = () => {
             />
           ))}
 
-          {/* Dynamic Living Aurora Ambient Glows (Winter Plum, Champagne Gold & Frost Cyan) */}
-          <div className="absolute top-1/4 -right-10 w-96 h-96 rounded-full bg-[#d4af37]/20 blur-3xl pointer-events-none animate-aurora" />
+          {/* Dynamic Living Aurora Ambient Glows */}
+          <div className="absolute top-1/4 -right-10 w-96 h-96 rounded-full bg-[#76248a]/20 blur-3xl pointer-events-none animate-aurora" />
           <div className="absolute bottom-10 right-1/4 w-80 h-80 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora [animation-delay:4s]" />
-          <div className="absolute top-12 left-1/3 w-72 h-72 rounded-full bg-[#76248a]/10 blur-3xl pointer-events-none animate-aurora [animation-delay:2s]" />
 
-          {/* Seamless directional gradient: crisp winter ivory backing on the left where typography sits, gently feathering into the natural image on the right */}
-          <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-r from-[#fdfbf7] via-[#fdfbf7]/95 via-35% md:via-[#fdfbf7]/90 md:via-48% lg:via-[#fdfbf7]/85 lg:via-52% to-transparent" />
+          {/* Seamless directional gradient: crisp white backing on the left where typography sits, gently feathering into the natural image on the right */}
+          <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-r from-white via-white/95 via-35% md:via-white/90 md:via-48% lg:via-white/85 lg:via-52% to-transparent" />
           {/* Subtle mobile overlay for crystal-clear readability on small portrait screens */}
-          <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-b from-[#fdfbf7]/95 via-[#fdfbf7]/85 to-[#fdfbf7]/40 md:hidden" />
+          <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-b from-white/95 via-white/85 to-white/40 md:hidden" />
           {/* Smooth bottom feathering to naturally transition into the helpline banner below */}
-          <div className="absolute bottom-0 inset-x-0 h-24 z-10 pointer-events-none bg-gradient-to-t from-[#fdfbf7] via-[#fdfbf7]/65 to-transparent" />
+          <div className="absolute bottom-0 inset-x-0 h-24 z-10 pointer-events-none bg-gradient-to-t from-white via-white/60 to-transparent" />
         </div>
 
-        {/* Subtle Holiday Botanical Corner Flourish */}
-        <FestiveCornerFlourish position="top-right" variant="gold" className="z-20 opacity-45" />
-        <FestiveCornerFlourish position="bottom-left" variant="evergreen" className="z-20 opacity-20" />
-
         {/* Floating Glassmorphic Verification Badge on Hero Caregiver */}
-        <div className="hidden lg:flex absolute right-12 bottom-28 z-20 items-center gap-3 floating-photo-badge border border-[#d4af37]/50 shadow-[0_12px_30px_rgba(212,175,55,0.22)] py-2.5 px-4 rounded-2xl animate-float-bob">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#76248a] to-[#14533c] text-white flex items-center justify-center font-black text-sm shadow-md ring-1 ring-[#f3d98b]/60">
-            <i className="fa-solid fa-user-shield text-[#f3d98b] text-base"></i>
+        <div className="hidden lg:flex absolute right-12 bottom-28 z-20 items-center gap-3 floating-photo-badge py-2.5 px-4 rounded-2xl animate-float-bob">
+          <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-black text-sm shadow-md">
+            <i className="fa-solid fa-user-shield text-[#40ddd3] text-base"></i>
           </div>
           <div className="text-left">
             <div className="flex items-center gap-1.5">
@@ -288,7 +281,7 @@ const Index = () => {
               aria-label={`Go to slide ${index + 1}`}
               className={`h-2.5 rounded-full transition-all duration-500 ${
                 index === currentSlide
-                  ? "w-8 bg-gradient-to-r from-[#76248a] to-[#d4af37] shadow-sm"
+                  ? "w-8 bg-[#76248a]"
                   : "w-2.5 bg-gray-400/80 hover:bg-[#76248a]/70"
               }`}
             />
@@ -351,13 +344,12 @@ const Index = () => {
       </section>
 
       {/* High Impact Helpline Callout Banner */}
-      <section className="bg-[#fdfbf7] pt-6 pb-4">
+      <section className="bg-gray-50/80 pt-6 pb-4">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="christmas-card-frost rounded-3xl p-5 sm:p-8 shadow-xl border border-[#d4af37]/35 flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-6 -mt-8 sm:-mt-14 lg:-mt-16 relative z-20 card-hover-pro card-shine group overflow-hidden">
-            <div className="absolute top-0 inset-x-0 christmas-gold-divider" />
+          <div className="bg-white rounded-3xl p-5 sm:p-8 shadow-xl border border-gray-100 flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-6 -mt-8 sm:-mt-14 lg:-mt-16 relative z-20 card-hover-pro card-shine group">
             <div className="flex items-center gap-3 sm:gap-4 text-center sm:text-left flex-col sm:flex-row">
-              <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-[#76248a] to-[#14533c] text-white flex items-center justify-center shrink-0 shadow-md ring-2 ring-[#f3d98b]/60 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
-                <i className="fa-solid fa-phone-volume text-xl sm:text-2xl text-[#f3d98b]"></i>
+              <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-[#76248a] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                <i className="fa-solid fa-phone-volume text-xl sm:text-2xl text-white"></i>
               </div>
               <div className="space-y-1.5 sm:space-y-1">
                 <h3 className="text-lg sm:text-2xl font-black text-gray-900 group-hover:text-[#76248a] transition-colors">Need Care Right Away?</h3>
@@ -370,9 +362,9 @@ const Index = () => {
             <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 w-full sm:w-auto shrink-0">
               <a
                 href="tel:+17812269910"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-[#76248a] to-[#561868] hover:from-[#561868] hover:to-[#14533c] text-white font-extrabold px-5 sm:px-6 py-3 sm:py-3.5 rounded-2xl shadow-lg border border-[#f3d98b]/40 transition-all duration-300 text-base hover:scale-105 active:scale-95 button-shimmer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#76248a] hover:bg-[#561868] text-white font-extrabold px-5 sm:px-6 py-3 sm:py-3.5 rounded-2xl shadow-lg transition-all duration-300 text-base hover:scale-105 active:scale-95 button-shimmer"
               >
-                <i className="fa-solid fa-phone text-base sm:text-lg text-[#f3d98b] animate-pulse"></i>
+                <i className="fa-solid fa-phone text-base sm:text-lg text-[#40ddd3] animate-pulse"></i>
                 <span className="text-base sm:text-lg font-black text-[#40ddd3]">+1 781-226-9910</span>
               </a>
 
@@ -385,7 +377,7 @@ const Index = () => {
       </section>
 
       {/* Put Proof Where Families Look Section */}
-      <section className="py-16 bg-white border-b border-[#d4af37]/20">
+      <section className="py-16 bg-white border-b border-gray-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
             <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black text-gray-900 tracking-tight">
@@ -398,28 +390,27 @@ const Index = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {/* Card 1: See a Real Shift Report */}
-            <div className="christmas-luxury-panel text-white rounded-3xl p-6 sm:p-7 flex flex-col justify-between group hover:scale-[1.02] transition-all relative overflow-hidden">
-              <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-30" />
-              <div className="space-y-3 relative z-10">
-                <div className="w-12 h-12 rounded-2xl bg-[#40ddd3] text-gray-950 flex items-center justify-center font-bold text-lg shadow-sm ring-2 ring-[#f3d98b]/60">
+            <div className="bg-gradient-to-br from-purple-900 to-[#561868] text-white rounded-3xl p-6 sm:p-7 shadow-lg flex flex-col justify-between group hover:scale-[1.02] transition-all">
+              <div className="space-y-3">
+                <div className="w-12 h-12 rounded-2xl bg-[#40ddd3] text-gray-950 flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-file-waveform"></i>
                 </div>
                 <h3 className="text-xl font-black text-white">See a Real Shift Report</h3>
-                <p className="text-white/85 text-xs sm:text-sm leading-relaxed">
+                <p className="text-white/80 text-xs sm:text-sm leading-relaxed">
                   Interactive dummy AkiVault report featuring GPS-verified clock-in, 8-point welfare check, and CNA shift notes. Never real client data.
                 </p>
               </div>
-              <div className="pt-6 relative z-10">
-                <Button asChild size="sm" className="w-full bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black text-xs h-10 rounded-xl shadow-md">
+              <div className="pt-6">
+                <Button asChild size="sm" className="w-full bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black text-xs h-10 rounded-xl">
                   <Link to="/sample-shift-report">Explore Sample Report</Link>
                 </Button>
               </div>
             </div>
 
             {/* Card 2: Flexible, Contract-Free Care */}
-            <div className="christmas-card-frost rounded-3xl p-6 sm:p-7 border flex flex-col justify-between group transition-all">
+            <div className="bg-gray-50 rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-sm flex flex-col justify-between group hover:border-[#76248a]/30 hover:shadow-md transition-all">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#76248a] to-[#561868] text-white flex items-center justify-center font-bold text-lg shadow-sm ring-1 ring-[#f3d98b]/50">
+                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-calendar-check"></i>
                 </div>
                 <h3 className="text-xl font-black text-gray-900">Flexible, Contract-Free Care</h3>
@@ -435,9 +426,9 @@ const Index = () => {
             </div>
 
             {/* Card 3: Our Standards */}
-            <div className="christmas-card-frost rounded-3xl p-6 sm:p-7 border flex flex-col justify-between group transition-all">
+            <div className="bg-gray-50 rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-sm flex flex-col justify-between group hover:border-[#76248a]/30 hover:shadow-md transition-all">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#14533c] to-[#0f3d2e] text-white flex items-center justify-center font-bold text-lg shadow-sm ring-1 ring-[#f3d98b]/50">
+                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-shield-halved"></i>
                 </div>
                 <h3 className="text-xl font-black text-gray-900">Documented Standards</h3>
@@ -453,9 +444,9 @@ const Index = () => {
             </div>
 
             {/* Card 4: Questions to Ask */}
-            <div className="christmas-card-frost rounded-3xl p-6 sm:p-7 border flex flex-col justify-between group transition-all">
+            <div className="bg-gray-50 rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-sm flex flex-col justify-between group hover:border-[#76248a]/30 hover:shadow-md transition-all">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#76248a] to-[#991b32] text-white flex items-center justify-center font-bold text-lg shadow-sm ring-1 ring-[#f3d98b]/50">
+                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-list-check"></i>
                 </div>
                 <h3 className="text-xl font-black text-gray-900">10 Questions to Ask</h3>
@@ -474,9 +465,8 @@ const Index = () => {
       </section>
 
       {/* 6 Technology Pillars of AkiVault Section */}
-      <section className="py-16 md:py-24 bg-gradient-to-b from-[#fdfbf7] via-[#f8f5fb] to-white border-b border-[#d4af37]/20 relative overflow-hidden">
-        <div className="absolute inset-0 christmas-snow-pattern opacity-40 pointer-events-none" />
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-gray-50 to-white border-b border-gray-100">
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
               AkiVault Features
@@ -485,7 +475,7 @@ const Index = () => {
               Six technological pillars ensuring security, transparency, and clinical excellence in every shift.
             </p>
             <div className="pt-4">
-              <Button asChild size="lg" className="bg-gradient-to-r from-[#76248a] to-[#14533c] hover:from-[#561868] hover:to-[#0f3d2e] text-white font-bold text-base h-12 px-6 rounded-2xl shadow-md border border-[#f3d98b]/40 button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
+              <Button asChild size="lg" className="bg-[#76248a] hover:bg-[#561868] text-white font-bold text-base h-12 px-6 rounded-2xl shadow-md button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
                 <Link to="/akivault">
                   Explore AkiVault Features →
                 </Link>
@@ -499,9 +489,9 @@ const Index = () => {
                 key={index}
                 data-aos="fade-up"
                 data-aos-delay={index * 100}
-                className="christmas-card-frost rounded-3xl p-8 border card-hover-pro card-shine group relative overflow-hidden"
+                className="bg-white rounded-3xl p-8 border border-gray-100 shadow-lg card-hover-pro card-shine group relative overflow-hidden"
               >
-                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#76248a] to-[#561868] text-white flex items-center justify-center mb-6 shadow-md ring-1 ring-[#f3d98b]/50 group-hover:from-[#14533c] group-hover:to-[#40ddd3] group-hover:text-white transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
+                <div className="w-14 h-14 rounded-2xl bg-[#76248a] text-white flex items-center justify-center mb-6 shadow-md group-hover:bg-[#40ddd3] group-hover:text-gray-950 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
                   <i className={`fa-solid ${pillar.icon} text-2xl`}></i>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mt-3 mb-2 group-hover:text-[#76248a] transition-colors">{pillar.title}</h3>
@@ -513,7 +503,7 @@ const Index = () => {
       </section>
 
       {/* Services Showcase Section with Images from Public Folder */}
-      <section className="py-16 md:py-20 bg-white border-b border-[#d4af37]/20">
+      <section className="py-16 md:py-20 bg-white border-b border-gray-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           {/* Main Headline */}
           <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#76248a] tracking-tight leading-tight text-left">
@@ -523,7 +513,7 @@ const Index = () => {
           {/* Sub-row with Teal Line and Button */}
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
-              <div className="w-16 h-1 bg-gradient-to-r from-[#d4af37] to-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
+              <div className="w-16 h-1 bg-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
               <p className="text-sm sm:text-lg text-gray-700 font-medium leading-relaxed text-left">
                 Akirapa Home Care Inc provides the following home health care programs with flexible schedules tailored to your family's needs.
               </p>
@@ -682,7 +672,7 @@ const Index = () => {
       </section>
 
       {/* 24/7 Helpline Purple CTA Banner with 27% Opacity Background Image & Ken Burns Motion */}
-      <section className="relative min-h-[320px] py-12 md:py-16 christmas-hero-gradient text-white overflow-hidden flex items-center justify-center border-y border-[#d4af37]/35">
+      <section className="relative min-h-[320px] py-12 md:py-16 bg-[#76248a] text-white overflow-hidden flex items-center justify-center">
         {/* Background Image with Cinematic Ken Burns Motion */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
@@ -690,14 +680,10 @@ const Index = () => {
             alt="Akirapa Caregivers"
             className="w-full h-full object-cover opacity-[0.27] mix-blend-luminosity scale-105 animate-ken-burns"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#431052]/92 via-[#76248a]/78 to-[#14533c]/90" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#76248a]/90 via-[#76248a]/75 to-[#561868]/90" />
           {/* Subtle Aurora orb */}
-          <div className="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-[#f3d98b]/20 blur-3xl pointer-events-none animate-aurora" />
-          <div className="absolute -bottom-10 -left-10 w-72 h-72 rounded-full bg-[#40ddd3]/15 blur-3xl pointer-events-none animate-aurora [animation-delay:3s]" />
+          <div className="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora" />
         </div>
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-90" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10 w-full">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight animate-word-fade">
@@ -709,12 +695,12 @@ const Index = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
             <a
               href="tel:+17812269910"
-              className="inline-flex items-center gap-3 bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black text-xl px-8 py-4 rounded-2xl shadow-xl ring-2 ring-[#f3d98b]/60 transition-all hover:scale-105 active:scale-95 button-shimmer animate-btn-pulse"
+              className="inline-flex items-center gap-3 bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105 active:scale-95 button-shimmer animate-btn-pulse"
             >
               <i className="fa-solid fa-phone text-xl text-gray-950"></i>
               <span>Call Us Now</span>
             </a>
-            <Button asChild variant="outline" size="lg" className="border-2 border-[#f3d98b]/80 bg-transparent text-white hover:bg-white/10 font-bold text-lg h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105 active:scale-95">
+            <Button asChild variant="outline" size="lg" className="border-2 border-white bg-transparent text-white hover:bg-white/10 font-bold text-lg h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105 active:scale-95">
               <Link to="/contact">Book Free Consultation</Link>
             </Button>
           </div>
@@ -722,7 +708,7 @@ const Index = () => {
       </section>
 
       {/* Why Choose Akirapa Home Care Section with Seamless Infinite Loop Auto-Scroll */}
-      <section className="py-16 md:py-24 bg-[#fdfbf7] border-b border-[#d4af37]/20 overflow-hidden">
+      <section className="py-16 md:py-24 bg-white border-b border-gray-100 overflow-hidden">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           {/* Section Headline */}
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#76248a] tracking-tight leading-tight text-left">
@@ -732,7 +718,7 @@ const Index = () => {
           {/* Sub-row with Teal Accent Line and Button */}
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
-              <div className="w-16 h-1 bg-gradient-to-r from-[#d4af37] to-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
+              <div className="w-16 h-1 bg-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
               <p className="text-base sm:text-lg text-gray-700 font-medium leading-relaxed text-left">
                 We are committed to being your shoulder to lean on and providing honest advice for your loved one's situation during this delicate time.
               </p>
@@ -749,10 +735,10 @@ const Index = () => {
               {[...whyChooseCards, ...whyChooseCards].map((card, idx) => (
                 <div
                   key={idx}
-                  className={`${card.bg} text-white p-8 rounded-2xl space-y-4 shadow-lg border border-[#f3d98b]/40 card-hover-pro flex flex-col justify-between min-h-[250px] w-[280px] sm:w-[320px] shrink-0 group relative overflow-hidden`}
+                  className={`${card.bg} text-white p-8 rounded-2xl space-y-4 shadow-md card-hover-pro flex flex-col justify-between min-h-[250px] w-[280px] sm:w-[320px] shrink-0 group`}
                 >
-                  <div className="space-y-4 relative z-10">
-                    <i className={`fa-solid ${card.icon} text-4xl text-[#f3d98b] icon-bounce-hover`}></i>
+                  <div className="space-y-4">
+                    <i className={`fa-solid ${card.icon} text-4xl text-white icon-bounce-hover`}></i>
                     <h3 className="text-xl font-bold text-white leading-tight capitalize">{card.title}</h3>
                     <p className="text-white/90 text-sm leading-relaxed">
                       {card.description}
@@ -766,7 +752,7 @@ const Index = () => {
       </section>
 
       {/* Featured 99% Satisfaction & Client Review Highlight Section */}
-      <section className="py-16 md:py-24 bg-white border-b border-[#d4af37]/20">
+      <section className="py-16 md:py-24 bg-white border-b border-gray-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           {/* Main Headline */}
           <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#76248a] tracking-tight leading-tight text-left">
@@ -776,7 +762,7 @@ const Index = () => {
           {/* Sub-row with Teal Line and Button */}
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
-              <div className="w-16 h-1 bg-gradient-to-r from-[#d4af37] to-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
+              <div className="w-16 h-1 bg-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
               <p className="text-sm sm:text-lg text-gray-700 font-medium leading-relaxed text-left">
                 Read below what our clients have to say and learn more about what makes us the premier provider of in-home senior care.
               </p>
@@ -788,21 +774,20 @@ const Index = () => {
           </div>
 
           {/* Split Feature Box */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 rounded-3xl overflow-hidden shadow-2xl border border-[#d4af37]/40 min-h-[340px] sm:min-h-[380px] card-hover-pro group">
+          <div className="grid grid-cols-1 lg:grid-cols-12 rounded-3xl overflow-hidden shadow-2xl border border-gray-100 min-h-[340px] sm:min-h-[380px] card-hover-pro group">
             {/* Left Card */}
-            <div className="order-2 lg:order-1 lg:col-span-6 christmas-evergreen-panel border-0 text-white p-6 sm:p-10 md:p-12 flex flex-col justify-between space-y-6 relative overflow-hidden">
-              <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
-              <div className="space-y-2 relative z-10">
+            <div className="order-2 lg:order-1 lg:col-span-6 bg-[#218981] text-white p-6 sm:p-10 md:p-12 flex flex-col justify-between space-y-6">
+              <div className="space-y-2">
                 <h3 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
                   Shara M.
                 </h3>
-                <p className="text-[#f3d98b] text-sm sm:text-lg font-normal">
+                <p className="text-white/80 text-sm sm:text-lg font-normal">
                   caregiving daughter
                 </p>
               </div>
 
-              <div className="space-y-4 relative z-10">
-                <i className="fa-solid fa-quote-left text-2xl sm:text-4xl text-[#f3d98b] transition-transform duration-300 group-hover:scale-110 group-hover:-translate-y-1"></i>
+              <div className="space-y-4">
+                <i className="fa-solid fa-quote-left text-2xl sm:text-4xl text-[#40ddd3] transition-transform duration-300 group-hover:scale-110 group-hover:-translate-y-1"></i>
                 <p className="text-white text-sm sm:text-lg font-medium leading-relaxed italic">
                   "Your help and assistance in caring for my mother has been nothing short of extraordinary. The peace of mind your team provides is priceless."
                 </p>
@@ -832,7 +817,7 @@ const Index = () => {
       </section>
 
       {/* Massachusetts Communities We Serve (Local SEO & Authority Hub) */}
-      <section className="py-16 md:py-20 bg-[#fdfbf7] border-b border-[#d4af37]/20">
+      <section className="py-16 md:py-20 bg-white border-b border-gray-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="text-3xl sm:text-4xl font-black text-gray-900">
@@ -852,8 +837,8 @@ const Index = () => {
                   to={`/locations/${loc.slug}`}
                   className={`p-4 rounded-2xl border transition-all duration-200 group flex flex-col justify-between ${
                     isHQ
-                      ? "bg-gradient-to-br from-purple-50 via-[#fdfbf7] to-amber-50/50 border-[#d4af37] shadow-sm ring-2 ring-[#d4af37]/30 hover:shadow-md"
-                      : "christmas-card-frost hover:border-[#76248a]/40"
+                      ? "bg-purple-50/70 border-[#76248a] shadow-xs hover:shadow-md"
+                      : "bg-gray-50/60 hover:bg-white border-gray-200 hover:border-[#76248a]/40 hover:shadow-md"
                   }`}
                 >
                   <div>
@@ -915,10 +900,10 @@ const Index = () => {
               <Link
                 key={item.to}
                 to={item.to}
-                className="flex items-center gap-3 p-4 christmas-card-frost rounded-2xl border hover:border-[#76248a]/40 transition-all duration-200 group"
+                className="flex items-center gap-3 p-4 bg-white rounded-2xl border border-gray-200 hover:border-[#76248a]/40 hover:shadow-md transition-all duration-200 group"
               >
-                <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#76248a] to-[#14533c] text-white flex items-center justify-center shrink-0 ring-1 ring-[#f3d98b]/40 group-hover:scale-105 transition-all duration-200">
-                  <i className={`fa-solid ${item.icon} text-sm text-[#f3d98b]`}></i>
+                <div className="w-9 h-9 rounded-xl bg-[#76248a] text-white flex items-center justify-center shrink-0 group-hover:bg-[#561868] transition-all duration-200">
+                  <i className={`fa-solid ${item.icon} text-sm`}></i>
                 </div>
                 <span className="text-sm font-bold text-gray-800 group-hover:text-[#76248a] transition-colors leading-tight">
                   {item.label}
@@ -996,7 +981,7 @@ const Index = () => {
       </section>
 
       {/* Stories of Care & Trust (Moved from About Us to Home Tab with Full Testimonials & Feedback Form) */}
-      <section id="testimonials" className="py-16 md:py-24 bg-[#fdfbf7] border-b border-[#d4af37]/20">        <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16">
+      <section id="testimonials" className="py-16 md:py-24 bg-gray-50/70 border-b border-gray-100">        <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16">
           <div className="grid lg:grid-cols-12 gap-12 items-start">
             {/* Left: Testimonials List */}
             <div className="lg:col-span-7 space-y-6">
@@ -1011,7 +996,7 @@ const Index = () => {
 
               <div className="space-y-4 pt-2">
                 {testimonials.map((item) => (
-                  <div key={item.id} className="christmas-card-frost p-6 rounded-2xl border space-y-3 card-hover-pro">
+                  <div key={item.id} className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-3 card-hover-pro">
                     <div className="flex items-center gap-1 text-amber-400">
                       {[...Array(item.rating || 5)].map((_, i) => (
                         <i key={i} className="fa-solid fa-star text-sm transition-transform duration-200 hover:scale-125"></i>
@@ -1030,11 +1015,9 @@ const Index = () => {
 
             {/* Right: Submit Your Review */}
             <div id="submit-testimonial" className="lg:col-span-5">
-              <div className="christmas-luxury-panel text-white p-8 sm:p-10 rounded-3xl space-y-6 card-hover-pro card-shine relative overflow-hidden">
-                <FairyLightsStrand className="absolute top-0 inset-x-0 opacity-85" />
-                <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
-                <div className="flex items-center gap-3 relative z-10">
-                  <i className="fa-solid fa-comment-dots text-2xl text-[#f3d98b]"></i>
+              <div className="bg-[#76248a] text-white p-8 sm:p-10 rounded-3xl shadow-xl space-y-6 border border-white/10 card-hover-pro card-shine">
+                <div className="flex items-center gap-3">
+                  <i className="fa-solid fa-comment-dots text-2xl text-[#40ddd3]"></i>
                   <h3 className="text-2xl font-black text-white">Share Your Feedback</h3>
                 </div>
                 <p className="text-white/80 text-xs sm:text-sm">
@@ -1148,9 +1131,9 @@ const Index = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {/* Region 1 */}
-            <div className="p-6 rounded-3xl christmas-card-frost border space-y-4 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#76248a] to-[#561868] text-white flex items-center justify-center font-bold text-lg shadow-sm ring-1 ring-[#f3d98b]/50">
-                <i className="fa-solid fa-map-location-dot text-[#f3d98b]"></i>
+            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-map-location-dot text-[#40ddd3]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">Middlesex County (HQ)</h3>
               <p className="text-xs text-gray-500 font-medium">Immediate Same-Day Assessment</p>
@@ -1168,9 +1151,9 @@ const Index = () => {
             </div>
 
             {/* Region 2 */}
-            <div className="p-6 rounded-3xl christmas-card-frost border space-y-4 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#14533c] to-[#0f3d2e] text-white flex items-center justify-center font-bold text-lg shadow-sm ring-1 ring-[#f3d98b]/50">
-                <i className="fa-solid fa-city text-[#f3d98b]"></i>
+            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-city text-[#40ddd3]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">Greater Boston</h3>
               <p className="text-xs text-gray-500 font-medium">Urban & Inner Suburban Hub</p>
@@ -1188,9 +1171,9 @@ const Index = () => {
             </div>
 
             {/* Region 3 */}
-            <div className="p-6 rounded-3xl christmas-card-frost border space-y-4 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#76248a] to-[#991b32] text-white flex items-center justify-center font-bold text-lg shadow-sm ring-1 ring-[#f3d98b]/50">
-                <i className="fa-solid fa-compass text-[#f3d98b]"></i>
+            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-compass text-[#40ddd3]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">North Shore & Essex</h3>
               <p className="text-xs text-gray-500 font-medium">Coastal & Northern Route 128</p>
@@ -1208,9 +1191,9 @@ const Index = () => {
             </div>
 
             {/* Region 4 */}
-            <div className="p-6 rounded-3xl christmas-card-frost border space-y-4 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#14533c] to-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm ring-1 ring-[#f3d98b]/50">
-                <i className="fa-solid fa-tree text-[#f3d98b]"></i>
+            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-tree text-[#40ddd3]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">MetroWest & Central MA</h3>
               <p className="text-xs text-gray-500 font-medium">Route 9 & I-90 Corridor</p>
@@ -1229,18 +1212,17 @@ const Index = () => {
           </div>
 
           {/* Directory Comparison Banner */}
-          <div className="christmas-luxury-panel text-white p-8 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
-            <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-25" />
-            <div className="space-y-1 text-center md:text-left relative z-10">
-              <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-3 py-0.5 rounded-full text-xs uppercase mb-1 ring-1 ring-[#f3d98b]/60">
+          <div className="bg-gradient-to-r from-[#76248a] to-[#561868] text-white p-8 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+            <div className="space-y-1 text-center md:text-left">
+              <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-3 py-0.5 rounded-full text-xs uppercase mb-1">
                 <span>Massachusetts Industry Index</span>
               </div>
               <h3 className="text-2xl font-black text-white">Compare 500 Home Care Agencies Across Massachusetts</h3>
-              <p className="text-white/85 text-sm max-w-2xl">
+              <p className="text-white/80 text-sm max-w-2xl">
                 Compare ratings, care specialties, and service options for licensed agencies across MA in our comprehensive directory.
               </p>
             </div>
-            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold rounded-2xl h-12 px-6 shrink-0 button-shimmer hover:scale-105 transition-all relative z-10">
+            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold rounded-2xl h-12 px-6 shrink-0 button-shimmer hover:scale-105 transition-all">
               <Link to="/ma-home-care-directory">Open MA Directory →</Link>
             </Button>
           </div>
@@ -1248,7 +1230,7 @@ const Index = () => {
       </section>
 
       {/* Frequently Asked Questions Section with Interactive Accordion */}
-      <section className="py-16 md:py-24 bg-[#fdfbf7] border-b border-[#d4af37]/20">
+      <section className="py-16 md:py-24 bg-gray-50/70 border-b border-gray-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 tracking-tight">

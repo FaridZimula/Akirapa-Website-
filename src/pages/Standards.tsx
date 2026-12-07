@@ -4,8 +4,6 @@ import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
 
 export default function Standards() {
   const standardsSchema = {
@@ -100,15 +98,13 @@ export default function Standards() {
       />
 
       {/* Hero Banner */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 christmas-hero-gradient text-white overflow-hidden border-b border-[#d4af37]/35">
-        <div className="absolute inset-0 z-0 christmas-snow-pattern opacity-30 pointer-events-none" />
-        <div className="absolute -top-10 -right-10 w-80 h-80 rounded-full bg-[#f3d98b]/20 blur-3xl pointer-events-none animate-aurora" />
-        <FairyLightsStrand className="absolute top-0 inset-x-0 z-10 opacity-85" />
-        <FestiveCornerFlourish position="top-left" variant="gold" className="z-10 opacity-30" />
-        <FestiveCornerFlourish position="bottom-right" variant="gold" className="z-10 opacity-30" />
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-[#76248a] via-[#561868] to-[#3a0d48] text-white overflow-hidden">
+        <div className="absolute inset-0 z-0 opacity-15">
+          <div className="absolute inset-0 bg-[radial-gradient(#40ddd3_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm ring-1 ring-[#f3d98b]/60">
+          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
             <i className="fa-solid fa-file-contract text-sm"></i>
             Documented Accountability
           </div>
@@ -152,7 +148,7 @@ export default function Standards() {
             {verificationSteps.map((item) => (
               <div
                 key={item.step}
-                className="christmas-card-frost rounded-3xl p-6 sm:p-8 border flex flex-col justify-between"
+                className="bg-gray-50 rounded-3xl p-6 sm:p-8 border border-gray-200/80 hover:border-[#76248a]/30 transition-all hover:shadow-lg flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between gap-4 mb-4">

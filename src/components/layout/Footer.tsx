@@ -1,6 +1,4 @@
 import { Link } from "react-router-dom";
-import { FairyLightsStrand } from "@/components/christmas/FairyLightsStrand";
-import { FestiveCornerFlourish } from "@/components/christmas/FestiveCornerFlourish";
 
 export const socialMediaLinks = [
   {
@@ -28,12 +26,8 @@ export const socialMediaLinks = [
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-b from-[#631c75] via-[#4a1259] to-[#10382b] text-white pt-16 pb-8 border-t-4 border-[#d4af37] relative overflow-hidden">
-      <div className="absolute inset-0 christmas-snow-pattern opacity-20 pointer-events-none" />
-      <FairyLightsStrand className="absolute top-0 inset-x-0 opacity-90" />
-      <FestiveCornerFlourish position="top-left" variant="gold" className="opacity-20" />
-      <FestiveCornerFlourish position="top-right" variant="gold" className="opacity-20" />
-      <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <footer className="bg-[#76248a] text-white pt-16 pb-8 border-t-4 border-[#40ddd3]">
+      <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12 text-center sm:text-left">
           {/* Brand Column */}
           <div className="space-y-4 flex flex-col items-center sm:items-start">
