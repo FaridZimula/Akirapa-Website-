@@ -4,6 +4,9 @@ import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
+import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
+import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 
 export default function SampleShiftReport() {
   const [simulateRedFlag, setSimulateRedFlag] = useState(false);
@@ -46,14 +49,14 @@ export default function SampleShiftReport() {
       />
 
       {/* Header Banner */}
-      <section className="relative pt-28 pb-14 md:pt-36 md:pb-20 bg-gradient-to-b from-[#76248a] via-[#561868] to-[#3a0d48] text-white overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-15">
-          <div className="absolute inset-0 bg-[radial-gradient(#40ddd3_1px,transparent_1px)] [background-size:24px_24px]"></div>
-        </div>
+      <section className="relative pt-28 pb-20 md:pt-36 md:pb-24 xmas-bright-hero text-white overflow-hidden">
+        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
+        <div className="absolute inset-0 z-0 xmas-snow-dots opacity-45 pointer-events-none" />
+        <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
 
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-file-waveform text-sm"></i>
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-20">
+          <div className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-file-waveform text-sm text-[#b91c1c]"></i>
             Real-Time Family Transparency
           </div>
 
@@ -61,19 +64,20 @@ export default function SampleShiftReport() {
             See Exactly What a Real Shift Report Looks Like
           </h1>
 
-          <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-2xl mx-auto leading-relaxed">
-            Most agencies leave families guessing what happened all day. With Akirapa's <strong className="text-[#40ddd3]">AkiVault™ System</strong>, you see verified GPS arrival times, meals, vitals, mobility, and notes delivered straight to your phone.
+          <p className="text-base sm:text-lg md:text-xl text-white/95 max-w-2xl mx-auto leading-relaxed">
+            Most agencies leave families guessing what happened all day. With Akirapa's <strong className="text-[#fef08a]">AkiVault™ System</strong>, you see verified GPS arrival times, meals, vitals, mobility, and notes delivered straight to your phone.
           </p>
 
           {/* Privacy Disclaimer Callout */}
-          <div className="max-w-2xl mx-auto bg-white/10 backdrop-blur-md border border-[#40ddd3]/40 rounded-2xl p-4 text-xs sm:text-sm text-white/90 flex items-start gap-3 text-left">
-            <i className="fa-solid fa-shield-halved text-[#40ddd3] text-lg mt-0.5 shrink-0"></i>
+          <div className="max-w-2xl mx-auto bg-white/15 backdrop-blur-md border border-[#fde047]/60 rounded-2xl p-4 text-xs sm:text-sm text-white flex items-start gap-3 text-left">
+            <i className="fa-solid fa-shield-halved text-[#fef08a] text-lg mt-0.5 shrink-0"></i>
             <div>
-              <strong className="text-[#40ddd3] block uppercase tracking-wide text-xs">HIPAA & Privacy Guarantee</strong>
+              <strong className="text-[#fef08a] block uppercase tracking-wide text-xs">HIPAA & Privacy Guarantee</strong>
               <span>This is a realistic dummy report created to demonstrate our system. We never publish real client data or protected health information. Every real report is accessible exclusively to authorized family members inside our encrypted portal.</span>
             </div>
           </div>
         </div>
+        <SnowDriftDivider fillColor="#f3f4f6" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
 
       {/* Interactive Toolbar */}
@@ -165,27 +169,27 @@ export default function SampleShiftReport() {
             <div className="bg-white rounded-3xl border border-gray-200 shadow-xl overflow-hidden">
               
               {/* Report Header Card */}
-              <div className="bg-gradient-to-r from-[#76248a] to-[#561868] text-white p-6 sm:p-8">
-                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-white/15 pb-6">
+              <div className="xmas-bright-hero text-white p-6 sm:p-8">
+                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-white/20 pb-6">
                   <div>
-                    <div className="flex items-center gap-2 text-xs font-bold text-[#40ddd3] uppercase tracking-wider mb-1">
+                    <div className="flex items-center gap-2 text-xs font-bold text-[#fef08a] uppercase tracking-wider mb-1">
                       <i className="fa-solid fa-vault"></i> AkiVault™ Official Daily Shift Debrief
                     </div>
                     <h2 className="text-2xl sm:text-3xl font-black">
                       Shift Summary: Eleanor V. (Age 82)
                     </h2>
-                    <p className="text-white/80 text-sm mt-1">
+                    <p className="text-white/90 text-sm mt-1">
                       Care Location: Cambridge Street Residence, Burlington, MA 01803
                     </p>
                   </div>
 
                   {/* Shift Status Badges */}
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1.5">
+                    <span className="bg-white/20 text-[#fef08a] border border-[#fde047]/60 px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1.5">
                       <i className="fa-solid fa-circle-check text-xs"></i>
                       Shift Completed & Approved
                     </span>
-                    <span className="bg-white/10 text-white border border-white/20 px-3 py-1 rounded-full text-xs font-bold">
+                    <span className="bg-white/15 text-white border border-white/25 px-3 py-1 rounded-full text-xs font-bold">
                       Care Pod: Burlington Team #2
                     </span>
                   </div>
@@ -194,36 +198,36 @@ export default function SampleShiftReport() {
                 {/* Key Metadata Grid */}
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 text-xs sm:text-sm">
                   <div>
-                    <span className="text-white/60 block text-[11px] uppercase tracking-wider">Assigned Caregiver</span>
+                    <span className="text-white/75 block text-[11px] uppercase tracking-wider">Assigned Caregiver</span>
                     <strong className="text-white font-bold flex items-center gap-1.5 mt-0.5">
-                      <i className="fa-solid fa-user-nurse text-[#40ddd3]"></i>
+                      <i className="fa-solid fa-user-nurse text-[#fef08a]"></i>
                       Sarah Jenkins, CNA
                     </strong>
-                    <span className="text-[#40ddd3] text-[11px] block">MA CNA #84920 · BLS Verified</span>
+                    <span className="text-[#fef08a] text-[11px] block">MA CNA #84920 · BLS Verified</span>
                   </div>
 
                   <div>
-                    <span className="text-white/60 block text-[11px] uppercase tracking-wider">Scheduled Shift</span>
+                    <span className="text-white/75 block text-[11px] uppercase tracking-wider">Scheduled Shift</span>
                     <strong className="text-white font-bold block mt-0.5">
                       8:00 AM – 4:00 PM EDT
                     </strong>
-                    <span className="text-white/70 text-[11px]">8.0 Billable Hours</span>
+                    <span className="text-white/80 text-[11px]">8.0 Billable Hours</span>
                   </div>
 
                   <div>
-                    <span className="text-white/60 block text-[11px] uppercase tracking-wider">Primary Condition</span>
+                    <span className="text-white/75 block text-[11px] uppercase tracking-wider">Primary Condition</span>
                     <strong className="text-white font-bold block mt-0.5">
                       Post-Hip Surgery + Mild MCI
                     </strong>
-                    <span className="text-white/70 text-[11px]">Fall Prevention Protocol</span>
+                    <span className="text-white/80 text-[11px]">Fall Prevention Protocol</span>
                   </div>
 
                   <div>
-                    <span className="text-white/60 block text-[11px] uppercase tracking-wider">Clinical Supervisor</span>
+                    <span className="text-white/75 block text-[11px] uppercase tracking-wider">Clinical Supervisor</span>
                     <strong className="text-white font-bold block mt-0.5">
                       Mary O'Connor, RN
                     </strong>
-                    <span className="text-[#40ddd3] text-[11px]">Signed Off at 4:12 PM</span>
+                    <span className="text-[#fef08a] text-[11px]">Signed Off at 4:12 PM</span>
                   </div>
                 </div>
               </div>
@@ -256,14 +260,14 @@ export default function SampleShiftReport() {
                   <div className="flex items-center justify-between mb-4">
                     <div>
                       <h3 className="text-xl font-black text-gray-900 flex items-center gap-2">
-                        <i className="fa-solid fa-clipboard-check text-[#76248a]"></i>
+                        <i className="fa-solid fa-clipboard-check text-[#dc2626]"></i>
                         Mandatory 8-Point Shift Welfare Diagnostics
                       </h3>
                       <p className="text-xs sm:text-sm text-gray-500">
                         Completed at clock-out. Every metric is evaluated and cross-checked against Eleanor's baseline care plan.
                       </p>
                     </div>
-                    <span className="text-xs font-bold text-[#76248a] bg-purple-50 px-2.5 py-1 rounded-lg">
+                    <span className="text-xs font-bold text-[#b91c1c] bg-red-50 px-2.5 py-1 rounded-lg">
                       8 of 8 Completed
                     </span>
                   </div>
@@ -271,11 +275,11 @@ export default function SampleShiftReport() {
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                     
                     {/* 1. Nutrition & Hydration */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-utensils text-[#76248a]"></i> 1. Appetite & Fluids
+                            <i className="fa-solid fa-utensils text-[#dc2626]"></i> 1. Appetite & Fluids
                           </span>
                           <span className="font-extrabold text-emerald-600">Optimal</span>
                         </div>
@@ -283,18 +287,18 @@ export default function SampleShiftReport() {
                           Breakfast: Oatmeal + berries (100%). Lunch: Vegetable soup + half sandwich (85%).
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Total Fluids:</span>
-                        <span className="text-[#76248a] font-bold">48 oz Water + Tea</span>
+                        <span className="text-[#b91c1c] font-bold">48 oz Water + Tea</span>
                       </div>
                     </div>
 
                     {/* 2. Medication Adherence */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-pills text-[#76248a]"></i> 2. Medications
+                            <i className="fa-solid fa-pills text-[#dc2626]"></i> 2. Medications
                           </span>
                           <span className="font-extrabold text-emerald-600">100% Taken</span>
                         </div>
@@ -302,18 +306,18 @@ export default function SampleShiftReport() {
                           Morning blister pack taken at 8:30 AM with water. Afternoon blood pressure dose confirmed at 1:00 PM.
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Refusal/Missed:</span>
                         <span className="text-emerald-600 font-bold">None (0)</span>
                       </div>
                     </div>
 
                     {/* 3. Mobility & Physical Therapy */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-person-walking text-[#76248a]"></i> 3. Mobility & Transfer
+                            <i className="fa-solid fa-person-walking text-[#dc2626]"></i> 3. Mobility & Transfer
                           </span>
                           <span className="font-extrabold text-emerald-600">Steady</span>
                         </div>
@@ -321,37 +325,37 @@ export default function SampleShiftReport() {
                           Assisted with rolling walker. Completed 2x 15-minute hall walking laps. Gait steady, zero loss of balance.
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Fall Risk Check:</span>
                         <span className="text-emerald-600 font-bold">Passed / Clear</span>
                       </div>
                     </div>
 
                     {/* 4. Mood & Cognitive Engagement */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-brain text-[#76248a]"></i> 4. Mood & Cognition
+                            <i className="fa-solid fa-brain text-[#dc2626]"></i> 4. Mood & Cognition
                           </span>
-                          <span className="font-extrabold text-purple-700">Engaged</span>
+                          <span className="font-extrabold text-[#b91c1c]">Engaged</span>
                         </div>
                         <p className="text-xs text-gray-600 mb-2">
                           Alert and in good spirits. Enjoyed conversation about her favorite songs and solved 12 crossword clues together.
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Agitation / Sundowning:</span>
                         <span className="text-emerald-600 font-bold">None Observed</span>
                       </div>
                     </div>
 
                     {/* 5. Pain & Comfort */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-heart-pulse text-[#76248a]"></i> 5. Pain Level
+                            <i className="fa-solid fa-heart-pulse text-[#dc2626]"></i> 5. Pain Level
                           </span>
                           <span className="font-extrabold text-emerald-600">2 / 10 (Mild)</span>
                         </div>
@@ -359,18 +363,18 @@ export default function SampleShiftReport() {
                           Mild stiffness in left hip upon waking. Relieved within 20 minutes after warm compress and gentle leg extension.
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Comfort Measures:</span>
                         <span className="text-gray-800 font-bold">Compress Applied</span>
                       </div>
                     </div>
 
                     {/* 6. Skin Integrity & Surgical Site */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-bandage text-[#76248a]"></i> 6. Skin & Wound Check
+                            <i className="fa-solid fa-bandage text-[#dc2626]"></i> 6. Skin & Wound Check
                           </span>
                           <span className="font-extrabold text-emerald-600">Intact</span>
                         </div>
@@ -378,18 +382,18 @@ export default function SampleShiftReport() {
                           Surgical incision on left hip inspected: clean, dry, intact. No redness, swelling, or drainage. Sacral skin clear.
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Pressure Sore Risk:</span>
                         <span className="text-emerald-600 font-bold">Zero Breakdown</span>
                       </div>
                     </div>
 
                     {/* 7. Sleep & Fatigue */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-bed text-[#76248a]"></i> 7. Sleep & Rest
+                            <i className="fa-solid fa-bed text-[#dc2626]"></i> 7. Sleep & Rest
                           </span>
                           <span className="font-extrabold text-blue-600">7.5 hrs Night</span>
                         </div>
@@ -397,18 +401,18 @@ export default function SampleShiftReport() {
                           Reported restful night. Took a relaxing 35-minute post-lunch nap from 1:40 PM to 2:15 PM.
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Daytime Lethargy:</span>
                         <span className="text-emerald-600 font-bold">Normal Energy</span>
                       </div>
                     </div>
 
                     {/* 8. Personal Care & Hygiene */}
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200 flex flex-col justify-between">
+                    <div className="bg-red-50/30 rounded-2xl p-4 border border-red-100 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center justify-between text-xs mb-2">
                           <span className="font-bold text-gray-700 flex items-center gap-1.5">
-                            <i className="fa-solid fa-shower text-[#76248a]"></i> 8. Personal Hygiene
+                            <i className="fa-solid fa-shower text-[#dc2626]"></i> 8. Personal Hygiene
                           </span>
                           <span className="font-extrabold text-emerald-600">Complete</span>
                         </div>
@@ -416,7 +420,7 @@ export default function SampleShiftReport() {
                           Assisted shower with shower chair and grab bars. Hair washed, fresh clothes selected, bed linens stripped and washed.
                         </p>
                       </div>
-                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-gray-100 flex items-center justify-between">
+                      <div className="bg-white p-2 rounded-xl text-xs font-semibold text-gray-800 border border-red-100 flex items-center justify-between">
                         <span>Laundry Completed:</span>
                         <span className="text-emerald-600 font-bold">1 Full Load</span>
                       </div>
@@ -426,14 +430,14 @@ export default function SampleShiftReport() {
                 </div>
 
                 {/* Caregiver Narrative Shift Log */}
-                <div className="bg-purple-50/50 rounded-2xl p-6 border border-[#76248a]/15">
+                <div className="bg-red-50/50 rounded-2xl p-6 border border-red-200">
                   <div className="flex items-center gap-2 mb-3">
-                    <i className="fa-solid fa-comment-medical text-[#76248a]"></i>
+                    <i className="fa-solid fa-comment-medical text-[#dc2626]"></i>
                     <h4 className="text-base font-bold text-gray-900">
                       Caregiver's Personal Shift Narrative (Written by Sarah Jenkins, CNA)
                     </h4>
                   </div>
-                  <div className="bg-white p-4 rounded-xl border border-gray-200 text-sm text-gray-700 leading-relaxed italic">
+                  <div className="bg-white p-4 rounded-xl border border-red-100 text-sm text-gray-700 leading-relaxed italic">
                     "Eleanor had a wonderful, cheerful day today. When I arrived at 8:02 AM, she was already sitting up in bed with her morning radio playing. We safely transferred to the bathroom where I assisted with her shower, hair wash, and dressed in her lavender sweater which put a big smile on her face.
                     <br /><br />
                     She ate a full bowl of oatmeal with blueberries and drank a full glass of water. At 10:30 AM we did her physical therapy leg raises and walked down the hallway twice with her walker. She was very steady on her feet. In the afternoon, we sat by the sun porch and looked at pictures of her granddaughter's graduation in New York.
@@ -442,7 +446,7 @@ export default function SampleShiftReport() {
                   </div>
                   <div className="mt-3 flex flex-wrap items-center justify-between text-xs text-gray-500">
                     <span>Logged in AkiVault at 3:58 PM EDT · Device: iPad Mini (AkiVault Encrypted App)</span>
-                    <span className="text-[#76248a] font-bold">Family Read Receipt: Jennifer V. (Daughter) viewed at 4:06 PM</span>
+                    <span className="text-[#b91c1c] font-bold">Family Read Receipt: Jennifer V. (Daughter) viewed at 4:06 PM</span>
                   </div>
                 </div>
 
@@ -453,7 +457,7 @@ export default function SampleShiftReport() {
             <div className="max-w-sm mx-auto bg-gray-900 rounded-[44px] p-3 shadow-2xl border-4 border-gray-800">
               <div className="bg-white rounded-[36px] overflow-hidden text-gray-900">
                 {/* Simulated Phone Status Bar */}
-                <div className="bg-[#76248a] text-white px-6 pt-3 pb-2 flex justify-between items-center text-xs">
+                <div className="bg-[#dc2626] text-white px-6 pt-3 pb-2 flex justify-between items-center text-xs">
                   <span className="font-bold">4:05 PM</span>
                   <div className="flex items-center gap-1.5 text-[10px]">
                     <i className="fa-solid fa-signal"></i>
@@ -463,17 +467,17 @@ export default function SampleShiftReport() {
                 </div>
 
                 {/* App Header */}
-                <div className="bg-[#76248a] text-white px-4 pb-4 pt-1 flex items-center justify-between">
+                <div className="bg-[#dc2626] text-white px-4 pb-4 pt-1 flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-full bg-[#40ddd3] text-gray-950 flex items-center justify-center font-bold text-xs">
+                    <div className="w-8 h-8 rounded-full bg-[#fef08a] text-[#b91c1c] flex items-center justify-center font-bold text-xs">
                       EV
                     </div>
                     <div>
                       <h4 className="font-bold text-sm leading-tight">Mom (Eleanor V.)</h4>
-                      <p className="text-[10px] text-white/70">Burlington, MA · Today's Shift</p>
+                      <p className="text-[10px] text-white/80">Burlington, MA · Today's Shift</p>
                     </div>
                   </div>
-                  <Badge className="bg-emerald-500 text-white text-[10px] font-bold px-2 py-0.5">
+                  <Badge className="bg-[#15803d] text-white text-[10px] font-bold px-2 py-0.5">
                     Shift Done
                   </Badge>
                 </div>
@@ -482,8 +486,8 @@ export default function SampleShiftReport() {
                 <div className="p-4 space-y-3 text-xs max-h-[560px] overflow-y-auto">
                   
                   {/* Push Alert Card */}
-                  <div className="bg-purple-50 p-3 rounded-2xl border border-purple-200">
-                    <div className="flex items-center gap-2 font-bold text-[#76248a] text-xs">
+                  <div className="bg-red-50 p-3 rounded-2xl border border-red-200">
+                    <div className="flex items-center gap-2 font-bold text-[#b91c1c] text-xs">
                       <i className="fa-solid fa-bell text-xs"></i>
                       <span>Daily Shift Debrief Ready</span>
                     </div>
@@ -519,7 +523,7 @@ export default function SampleShiftReport() {
                       </div>
                       <div className="bg-white p-1.5 rounded-lg border border-gray-100">
                         <span className="text-gray-500 block">Mobility Walk:</span>
-                        <strong className="text-[#76248a]">2 Hallway Laps</strong>
+                        <strong className="text-[#b91c1c]">2 Hallway Laps</strong>
                       </div>
                     </div>
                   </div>
@@ -533,7 +537,7 @@ export default function SampleShiftReport() {
                   </div>
 
                   {/* Direct Coordinator Chat Button */}
-                  <Button asChild size="sm" className="w-full bg-[#76248a] text-white font-bold text-xs h-9 rounded-xl">
+                  <Button asChild size="sm" className="w-full bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold text-xs h-9 rounded-xl">
                     <a href="tel:+17812269910">
                       <i className="fa-solid fa-phone mr-1.5 text-xs"></i> Call Supervisor Mary, RN
                     </a>
@@ -544,7 +548,7 @@ export default function SampleShiftReport() {
           )}
 
           {/* Bottom Conversion Section */}
-          <div className="mt-12 bg-white rounded-3xl p-8 sm:p-10 border border-gray-200 shadow-md text-center max-w-3xl mx-auto space-y-6">
+          <div className="mt-12 xmas-snow-card rounded-3xl p-8 sm:p-10 text-center max-w-3xl mx-auto space-y-6">
             <h3 className="text-2xl sm:text-3xl font-black text-gray-900">
               Imagine Having This Peace of Mind Every Single Day
             </h3>
@@ -552,10 +556,10 @@ export default function SampleShiftReport() {
               Whether you live down the street in Burlington or hundreds of miles away in another state, you should never have to wonder if Mom ate lunch or if her caregiver arrived on time.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-              <Button asChild size="lg" className="bg-[#76248a] hover:bg-[#561868] text-white font-black px-6 rounded-xl shadow-md button-shimmer">
+              <Button asChild size="lg" className="bg-[#dc2626] hover:bg-[#b91c1c] text-white font-black px-6 rounded-xl shadow-md button-shimmer">
                 <Link to="/contact">Schedule Free In-Home Assessment</Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-2 border-[#76248a] text-[#76248a] font-bold px-6 rounded-xl">
+              <Button asChild variant="outline" size="lg" className="border-2 border-[#15803d] text-[#15803d] hover:bg-[#15803d] hover:text-white font-bold px-6 rounded-xl">
                 <Link to="/pricing">See Transparent Pricing</Link>
               </Button>
             </div>

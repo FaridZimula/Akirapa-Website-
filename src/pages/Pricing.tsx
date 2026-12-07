@@ -6,6 +6,9 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CareQuoteCalculator } from "@/components/CareQuoteCalculator";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
+import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
+import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
+import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 
 export default function Pricing() {
   const pricingSchema = {
@@ -29,7 +32,7 @@ export default function Pricing() {
       rate: "Custom Plan",
       unit: "tailored hourly schedule",
       badge: "Most Popular",
-      badgeColor: "bg-[#76248a] text-white",
+      badgeColor: "bg-[#dc2626] text-white",
       minimum: "4-Hour Minimum per Visit",
       features: [
         "1-on-1 certified Massachusetts CNA (Registry-Verified)",
@@ -70,7 +73,7 @@ export default function Pricing() {
       rate: "24/7 Coverage",
       unit: "continuous rotating shifts",
       badge: "Nursing Home Alternative",
-      badgeColor: "bg-purple-900 text-white",
+      badgeColor: "bg-[#15803d] text-white",
       minimum: "Continuous 2-3 Shift Rotation",
       features: [
         "Two 12-hour or three 8-hour rotating awake CNA shifts",
@@ -121,14 +124,14 @@ export default function Pricing() {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-[#76248a] via-[#561868] to-[#3a0d48] text-white overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-15">
-          <div className="absolute inset-0 bg-[radial-gradient(#40ddd3_1px,transparent_1px)] [background-size:24px_24px]"></div>
-        </div>
+      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
+        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
+        <div className="absolute inset-0 z-0 xmas-snow-dots opacity-45 pointer-events-none" />
+        <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
 
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-tag text-sm"></i>
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-20">
+          <div className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-tag text-sm text-[#b91c1c]"></i>
             No Hidden Fees · No Long-Term Contracts
           </div>
 
@@ -136,29 +139,30 @@ export default function Pricing() {
             Personalized Home Care Plans in Burlington, MA
           </h1>
 
-          <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl text-white/95 max-w-3xl mx-auto leading-relaxed">
             When you're trying to figure out care for Mom or Dad, the last thing you need is phone tag or rigid contracts. Here is exactly how our care schedules work, how plans are tailored, and how fast we can start.
           </p>
 
           {/* Rapid Availability Banner for the Daughter in Crisis */}
-          <div className="max-w-2xl mx-auto bg-white/10 backdrop-blur-md border border-[#40ddd3]/40 rounded-2xl p-4 text-xs sm:text-sm text-white/95 flex items-start sm:items-center gap-3 text-left">
-            <div className="w-10 h-10 rounded-xl bg-[#40ddd3] text-gray-950 flex items-center justify-center shrink-0 font-bold">
+          <div className="max-w-2xl mx-auto bg-white/15 backdrop-blur-md border border-[#fde047]/60 rounded-2xl p-4 text-xs sm:text-sm text-white flex items-start sm:items-center gap-3 text-left">
+            <div className="w-10 h-10 rounded-xl bg-[#fef08a] text-[#b91c1c] flex items-center justify-center shrink-0 font-bold">
               <i className="fa-solid fa-bolt text-lg"></i>
             </div>
             <div>
-              <strong className="text-[#40ddd3] block uppercase tracking-wider text-xs">Facing a Discharge or Sudden Crisis?</strong>
-              <span>Our Burlington Care Coordinators can complete an in-home assessment within <strong>4 to 12 hours</strong> and place a qualified CNA within <strong>24 hours</strong>. Call our 24/7 Helpline at <a href="tel:+17812269910" className="underline font-bold text-white hover:text-[#40ddd3]">+1 781-226-9910</a>.</span>
+              <strong className="text-[#fef08a] block uppercase tracking-wider text-xs">Facing a Discharge or Sudden Crisis?</strong>
+              <span>Our Burlington Care Coordinators can complete an in-home assessment within <strong>4 to 12 hours</strong> and place a qualified CNA within <strong>24 hours</strong>. Call our 24/7 Helpline at <a href="tel:+17812269910" className="underline font-bold text-white hover:text-[#fef08a]">+1 781-226-9910</a>.</span>
             </div>
           </div>
         </div>
+        <SnowDriftDivider fillColor="#ffffff" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
 
       {/* 3 Core Commitments Bar */}
-      <section className="bg-white border-b border-gray-100 py-6">
+      <section className="bg-white border-b border-red-100 py-6">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
             <div className="flex items-center justify-center md:justify-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-purple-100 text-[#76248a] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-red-50 text-[#dc2626] flex items-center justify-center shrink-0">
                 <i className="fa-solid fa-handshake-slash text-base"></i>
               </div>
               <div>
@@ -168,7 +172,7 @@ export default function Pricing() {
             </div>
 
             <div className="flex items-center justify-center md:justify-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-purple-100 text-[#76248a] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-green-50 text-[#15803d] flex items-center justify-center shrink-0">
                 <i className="fa-solid fa-file-invoice-dollar text-base"></i>
               </div>
               <div>
@@ -178,7 +182,7 @@ export default function Pricing() {
             </div>
 
             <div className="flex items-center justify-center md:justify-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-purple-100 text-[#76248a] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-red-50 text-[#dc2626] flex items-center justify-center shrink-0">
                 <i className="fa-solid fa-clock text-base"></i>
               </div>
               <div>
@@ -191,7 +195,7 @@ export default function Pricing() {
       </section>
 
       {/* Personalized Care Plan Cards */}
-      <section className="py-16 sm:py-20 bg-gray-50">
+      <section className="py-16 sm:py-20 xmas-winter-sky">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -206,11 +210,11 @@ export default function Pricing() {
             {pricingTiers.map((tier, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-md hover:shadow-xl transition-all flex flex-col justify-between relative group"
+                className="xmas-snow-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between relative group"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <Badge className={`${tier.badgeColor} font-bold text-[11px] px-2.5 py-0.5`}>
+                    <Badge className={`${idx === 0 ? "bg-[#dc2626] text-white" : idx === 2 ? "bg-[#15803d] text-white" : tier.badgeColor} font-bold text-[11px] px-2.5 py-0.5`}>
                       {tier.badge}
                     </Badge>
                     <span className="text-[11px] font-bold text-gray-500">
@@ -225,8 +229,8 @@ export default function Pricing() {
                     {tier.subtitle}
                   </p>
 
-                  <div className="bg-purple-50/70 p-4 rounded-2xl border border-[#76248a]/10 mb-6 text-center">
-                    <span className="text-3xl sm:text-4xl font-black text-[#76248a] tracking-tight">
+                  <div className="bg-red-50/70 p-4 rounded-2xl border border-red-100 mb-6 text-center">
+                    <span className="text-3xl sm:text-4xl font-black text-[#b91c1c] tracking-tight">
                       {tier.rate}
                     </span>
                     <span className="text-xs font-bold text-gray-600 block mt-0.5">
@@ -237,7 +241,7 @@ export default function Pricing() {
                   <ul className="space-y-2.5 text-xs text-gray-700 mb-6">
                     {tier.features.map((feature, fIdx) => (
                       <li key={fIdx} className="flex items-start gap-2">
-                        <i className="fa-solid fa-circle-check text-emerald-600 mt-0.5 shrink-0 text-xs"></i>
+                        <i className="fa-solid fa-circle-check text-[#15803d] mt-0.5 shrink-0 text-xs"></i>
                         <span>{feature}</span>
                       </li>
                     ))}
@@ -248,7 +252,7 @@ export default function Pricing() {
                   <div className="text-[11px] text-gray-500 bg-gray-50 p-2.5 rounded-xl border border-gray-100 mb-4">
                     <strong className="text-gray-800">Best for:</strong> {tier.idealFor}
                   </div>
-                  <Button asChild className="w-full bg-[#76248a] hover:bg-[#561868] text-white font-bold rounded-xl shadow-xs text-xs h-10">
+                  <Button asChild className="w-full bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold rounded-xl shadow-xs text-xs h-10">
                     <Link to={tier.ctaLink}>{tier.ctaText}</Link>
                   </Button>
                 </div>
@@ -257,21 +261,21 @@ export default function Pricing() {
           </div>
 
           {/* Explanation of Care Acuity Levels */}
-          <div className="mt-12 bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-xs max-w-4xl mx-auto">
+          <div className="mt-12 xmas-snow-card rounded-3xl p-6 sm:p-8 max-w-4xl mx-auto">
             <h3 className="text-lg font-bold text-gray-900 mb-3 flex items-center gap-2">
-              <i className="fa-solid fa-circle-info text-[#76248a]"></i>
+              <i className="fa-solid fa-circle-info text-[#dc2626]"></i>
               How We Match Care Plans to Your Loved One's Needs
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm text-gray-600">
-              <div className="p-3 bg-gray-50 rounded-xl border border-gray-100">
+              <div className="p-3 bg-red-50/40 rounded-xl border border-red-100">
                 <strong className="text-gray-900 block mb-1">Companion &amp; Daily Support</strong>
                 <span>Light companion care, meal preparation, medication reminders, light housekeeping, and local errand accompaniment.</span>
               </div>
-              <div className="p-3 bg-gray-50 rounded-xl border border-gray-100">
+              <div className="p-3 bg-red-50/40 rounded-xl border border-red-100">
                 <strong className="text-gray-900 block mb-1">Personal Care (ADLs)</strong>
                 <span>Direct personal care: assisted shower/bathing, dressing, incontinence management, and 1-person pivot transfers.</span>
               </div>
-              <div className="p-3 bg-gray-50 rounded-xl border border-gray-100">
+              <div className="p-3 bg-red-50/40 rounded-xl border border-red-100">
                 <strong className="text-gray-900 block mb-1">Specialized &amp; High-Acuity Care</strong>
                 <span>Advanced dementia care (wandering/sundowning), post-stroke rehab, 2-person or mechanical Hoyer transfers, and high-acuity hospice support.</span>
               </div>
@@ -282,11 +286,11 @@ export default function Pricing() {
       </section>
 
       {/* Interactive Care Quote Request Section */}
-      <section className="py-16 bg-white border-t border-gray-200">
+      <section className="py-16 bg-white border-t border-red-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-10 space-y-3">
-            <div className="inline-flex items-center gap-2 bg-[#76248a]/10 text-[#76248a] px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider">
-              <i className="fa-solid fa-clipboard-check text-[#40ddd3]"></i>
+            <div className="inline-flex items-center gap-2 bg-red-50 text-[#b91c1c] px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider">
+              <i className="fa-solid fa-clipboard-check text-[#15803d]"></i>
               Custom Care Request
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -304,14 +308,14 @@ export default function Pricing() {
       </section>
 
       {/* Plain Language Burlington Questions Component */}
-      <section className="py-16 bg-gray-50 border-t border-gray-200">
+      <section className="py-16 xmas-winter-sky border-t border-red-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <BurlingtonCareQuestions />
         </div>
       </section>
 
       {/* Insurance & Payment Options Breakdown */}
-      <section className="py-16 bg-white border-t border-gray-200">
+      <section className="py-16 bg-white border-t border-red-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
           <div className="text-center mb-10 space-y-2">
             <h2 className="text-2xl sm:text-3xl font-black text-gray-900">
@@ -323,9 +327,9 @@ export default function Pricing() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200">
+            <div className="xmas-snow-card p-6 rounded-2xl">
               <div className="flex items-center gap-3 mb-3">
-                <i className="fa-solid fa-file-shield text-2xl text-[#76248a]"></i>
+                <i className="fa-solid fa-file-shield text-2xl text-[#dc2626]"></i>
                 <h3 className="font-bold text-gray-900 text-base">Long-Term Care Insurance (LTCI)</h3>
               </div>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3">
@@ -336,22 +340,22 @@ export default function Pricing() {
               </Badge>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200">
+            <div className="xmas-snow-card p-6 rounded-2xl">
               <div className="flex items-center gap-3 mb-3">
-                <i className="fa-solid fa-medal text-2xl text-[#76248a]"></i>
+                <i className="fa-solid fa-medal text-2xl text-[#15803d]"></i>
                 <h3 className="font-bold text-gray-900 text-base">Veterans Aid & Attendance Pension</h3>
               </div>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3">
                 Eligible wartime veterans and surviving spouses can receive up to <strong>$2,431+ per month</strong> tax-free through the VA to pay for in-home caregiving assistance.
               </p>
-              <Badge variant="outline" className="text-xs font-semibold text-purple-700 bg-purple-50 border-purple-200">
+              <Badge variant="outline" className="text-xs font-semibold text-red-700 bg-red-50 border-red-200">
                 VA Benefit Documentation Assistance
               </Badge>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200">
+            <div className="xmas-snow-card p-6 rounded-2xl">
               <div className="flex items-center gap-3 mb-3">
-                <i className="fa-solid fa-credit-card text-2xl text-[#76248a]"></i>
+                <i className="fa-solid fa-credit-card text-2xl text-[#dc2626]"></i>
                 <h3 className="font-bold text-gray-900 text-base">Private Pay & Family Contribution</h3>
               </div>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3">
@@ -362,9 +366,9 @@ export default function Pricing() {
               </Badge>
             </div>
 
-            <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200">
+            <div className="xmas-snow-card p-6 rounded-2xl">
               <div className="flex items-center gap-3 mb-3">
-                <i className="fa-solid fa-heart-pulse text-2xl text-[#76248a]"></i>
+                <i className="fa-solid fa-heart-pulse text-2xl text-[#15803d]"></i>
                 <h3 className="font-bold text-gray-900 text-base">HSA & FSA Pre-Tax Dollars</h3>
               </div>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3">
@@ -379,23 +383,26 @@ export default function Pricing() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="py-16 bg-gradient-to-r from-[#76248a] to-[#561868] text-white">
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl space-y-6">
+      <section className="relative pt-16 pb-20 xmas-bright-hero text-white overflow-hidden">
+        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
+        <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none" />
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl space-y-6 relative z-20">
           <h2 className="text-2xl sm:text-3xl font-black">
             Get an Exact Care Quote Tailored to Mom's Needs
           </h2>
-          <p className="text-white/90 text-sm sm:text-base leading-relaxed">
+          <p className="text-white/95 text-sm sm:text-base leading-relaxed">
             Our free in-home assessment includes a full functional review, home safety inspection, and a customized care plan tailored to your family's schedule. No pressure, no obligations.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black px-6 rounded-xl shadow-md button-shimmer">
+            <Button asChild size="lg" className="bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-black px-6 rounded-xl shadow-md button-shimmer">
               <Link to="/contact">Book Free In-Home Assessment</Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-[#76248a] font-bold px-6 rounded-xl">
+            <Button asChild variant="outline" size="lg" className="border-2 border-white bg-white/10 text-white hover:bg-white hover:text-[#b91c1c] font-bold px-6 rounded-xl">
               <a href="tel:+17812269910">Call +1 781-226-9910</a>
             </Button>
           </div>
         </div>
+        <SnowDriftDivider fillColor="#ffffff" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
     </Layout>
   );

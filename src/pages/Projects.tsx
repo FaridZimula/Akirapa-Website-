@@ -6,6 +6,10 @@ import { Button } from "@/components/ui/button";
 import { careServices, CareService } from "@/data/careServices";
 import { detailedServices } from "@/data/detailedServicesData";
 import { CareQuoteCalculator } from "@/components/CareQuoteCalculator";
+import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
+import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
+import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
+import { HollySprigIcon } from "@/components/christmas/SantaHatOrnament";
 
 const visualServices = [
   {
@@ -62,39 +66,42 @@ const Projects = () => {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden">
+      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
+        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/CARE GIVER  (2).jpg"
             alt="Akirapa Care Services"
-            className="w-full h-full object-cover opacity-[0.29] mix-blend-luminosity scale-105 animate-ken-burns"
+            className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105 animate-ken-burns"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#76248a]/90 via-[#76248a]/75 to-[#561868]/90" />
-          <div className="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#b91c1c]/90 via-[#dc2626]/80 to-[#e11d48]/88" />
+          <div className="absolute inset-0 xmas-snow-dots opacity-45 pointer-events-none" />
         </div>
+        <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
 
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10">
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-20">
           <h1 className="text-4xl sm:text-5xl font-black text-white animate-word-fade">
             In-Home Senior Care Services in Massachusetts
           </h1>
-          <p className="text-white/90 text-lg max-w-2xl mx-auto font-medium animate-word-fade [animation-delay:150ms]">
+          <p className="text-white/95 text-lg max-w-2xl mx-auto font-medium animate-word-fade [animation-delay:150ms]">
             From flexible hourly visits to 24/7 around-the-clock specialized care, we come to your convenient location in Burlington, MA and surrounding Middlesex County.
           </p>
         </div>
+        <SnowDriftDivider fillColor="#f0f9ff" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
 
       {/* Service Selection Tabs & Detail Section */}
-      <section className="section-padding bg-gray-50">
+      <section className="section-padding xmas-winter-sky">
         <div className="container-narrow mx-auto">
           {/* 5 Services Images Grid */}
           <div className="mb-8 sm:mb-12">
             {/* Mobile Swipe Cue */}
-            <div className="lg:hidden flex items-center justify-between text-xs text-[#76248a] font-bold px-1 mb-2.5">
+            <div className="lg:hidden flex items-center justify-between text-xs text-[#b91c1c] font-bold px-1 mb-2.5">
               <span className="flex items-center gap-1.5">
-                <i className="fa-solid fa-arrows-left-right text-[#40ddd3] animate-pulse"></i>
+                <i className="fa-solid fa-arrows-left-right text-[#dc2626] animate-pulse"></i>
                 <span>Tap or swipe to select a care service</span>
               </span>
-              <span className="text-[10px] bg-purple-100 text-[#76248a] px-2 py-0.5 rounded-full font-black">
+              <span className="text-[10px] bg-red-100 text-[#b91c1c] px-2 py-0.5 rounded-full font-black">
                 {selectedService.title.split(' ')[0]} Active
               </span>
             </div>
@@ -117,8 +124,8 @@ const Projects = () => {
                     <div
                       className={`aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md group-hover:shadow-2xl transition-all duration-500 border relative picture-glaze ${
                         isSelected
-                          ? "border-3 sm:border-4 border-[#76248a] shadow-xl ring-2 sm:ring-4 ring-[#40ddd3]/40"
-                          : "border-gray-100 bg-gray-50"
+                          ? "border-3 sm:border-4 border-[#dc2626] shadow-xl ring-2 sm:ring-4 ring-[#fde047]"
+                          : "border-red-100 bg-white"
                       }`}
                     >
                       <img
@@ -126,11 +133,11 @@ const Projects = () => {
                         alt={item.title}
                         className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                     </div>
                     <h3
                       className={`text-xs sm:text-base font-bold transition-all duration-300 ${
-                        isSelected ? "text-[#76248a] font-black scale-105" : "text-gray-800 group-hover:text-[#0d9488]"
+                        isSelected ? "text-[#b91c1c] font-black scale-105" : "text-gray-800 group-hover:text-[#15803d]"
                       }`}
                     >
                       {item.title}
@@ -151,11 +158,11 @@ const Projects = () => {
                   onClick={() => setSelectedService(service)}
                   className={`px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 shrink-0 sm:shrink cursor-pointer ${
                     isSelected
-                      ? "bg-[#76248a] text-white shadow-lg scale-105"
-                      : "bg-white text-gray-700 hover:bg-gray-100 border border-gray-200"
+                      ? "bg-[#dc2626] text-white shadow-lg ring-2 ring-[#fde047] scale-105"
+                      : "bg-white text-gray-700 hover:bg-red-50 border border-red-100"
                   }`}
                 >
-                  <i className={`${service.icon} text-sm sm:text-base ${isSelected ? "text-white" : "text-[#76248a]"}`}></i>
+                  <i className={`${service.icon} text-sm sm:text-base ${isSelected ? "text-[#fef08a]" : "text-[#dc2626]"}`}></i>
                   <span>{service.title}</span>
                 </button>
               );
@@ -163,17 +170,18 @@ const Projects = () => {
           </div>
 
           {/* Active Service Showcase Card */}
-          <div className="bg-white rounded-3xl p-5 sm:p-8 md:p-12 shadow-xl border border-gray-100 grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-            <div className="lg:col-span-7 space-y-6">
+          <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 md:p-12 shadow-xl grid lg:grid-cols-12 gap-8 lg:gap-10 items-start relative overflow-hidden">
+            <div className="absolute top-0 inset-x-0 h-1.5 xmas-candy-border" />
+            <div className="lg:col-span-7 space-y-6 pt-2">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#76248a] text-white flex items-center justify-center shadow-md shrink-0">
-                  <i className={`${selectedService.icon} text-xl sm:text-2xl`}></i>
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#dc2626] text-white flex items-center justify-center shadow-md shrink-0">
+                  <i className={`${selectedService.icon} text-xl sm:text-2xl text-[#fef08a]`}></i>
                 </div>
                 <div>
                   <h2 className="text-xl sm:text-3xl font-black text-gray-900 leading-tight">
                     {selectedService.title}
                   </h2>
-                  <p className="text-[#76248a] font-bold text-[11px] sm:text-xs uppercase tracking-wider">
+                  <p className="text-[#b91c1c] font-bold text-[11px] sm:text-xs uppercase tracking-wider">
                     {selectedService.tagline}
                   </p>
                 </div>
@@ -188,7 +196,7 @@ const Projects = () => {
                 <div className="grid sm:grid-cols-2 gap-2.5 sm:gap-3 text-xs sm:text-sm text-gray-700">
                   {selectedService.features.map((feature, idx) => (
                     <div key={idx} className="flex items-start gap-2">
-                      <i className="fa-solid fa-circle-check text-[#76248a] text-sm sm:text-base shrink-0 mt-0.5"></i>
+                      <i className="fa-solid fa-circle-check text-[#15803d] text-sm sm:text-base shrink-0 mt-0.5"></i>
                       <span>{feature}</span>
                     </div>
                   ))}
@@ -196,22 +204,23 @@ const Projects = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-5 bg-[#76248a] text-white p-6 sm:p-8 rounded-2xl sm:rounded-3xl space-y-6 shadow-lg border border-[#40ddd3]/30">
+            <div className="lg:col-span-5 xmas-green-panel text-white p-6 sm:p-8 rounded-2xl sm:rounded-3xl space-y-6 relative overflow-hidden">
+              <HollySprigIcon className="w-11 h-8 absolute top-4 right-4 opacity-90" />
               <h3 className="text-xl font-bold text-white">Ideal For:</h3>
-              <ul className="space-y-3 text-sm text-white/90">
+              <ul className="space-y-3 text-sm text-white/95">
                 {selectedService.idealFor.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2">
-                    <span className="text-[#40ddd3] font-bold">›</span>
+                    <span className="text-[#fef08a] font-bold">›</span>
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
 
               <div className="pt-4 border-t border-white/20 space-y-3">
-                <p className="text-xs text-white/80">
+                <p className="text-xs text-white/90">
                   Ready to set up {selectedService.title.toLowerCase()} for your family?
                 </p>
-                <Button asChild size="lg" className="w-full bg-[#40ddd3] hover:bg-[#34c4ba] text-white font-extrabold rounded-xl">
+                <Button asChild size="lg" className="w-full bg-[#dc2626] hover:bg-[#b91c1c] border-2 border-[#fde047] text-white font-extrabold rounded-xl button-shimmer">
                   <Link to="/contact">{selectedService.callToAction}</Link>
                 </Button>
               </div>
@@ -221,10 +230,10 @@ const Projects = () => {
       </section>
 
       {/* Complete 15 Dedicated Services Directory */}
-      <section className="section-padding bg-white border-t border-gray-100">
+      <section className="section-padding bg-white border-t border-red-100">
         <div className="container-narrow mx-auto space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
-            <span className="text-[#76248a] font-extrabold text-xs uppercase tracking-wider bg-[#76248a]/10 px-3.5 py-1 rounded-full inline-block">
+            <span className="text-[#b91c1c] font-extrabold text-xs uppercase tracking-wider bg-red-50 border border-red-200 px-3.5 py-1 rounded-full inline-block">
               Dedicated Service Directory
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-gray-900">
@@ -236,22 +245,24 @@ const Projects = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {detailedServices.map((srv) => (
-              <div key={srv.slug} className="p-6 rounded-3xl bg-gray-50 border border-gray-100 hover:border-[#76248a]/30 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+            {detailedServices.map((srv, idx) => (
+              <div key={srv.slug} className="p-6 rounded-3xl xmas-snow-card flex flex-col justify-between space-y-4 group">
                 <div className="space-y-3">
                   <div className="flex items-center">
-                    <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center shadow-xs group-hover:scale-110 transition-transform">
-                      <i className={`${srv.icon} text-lg`}></i>
+                    <div className={`w-12 h-12 rounded-2xl text-white flex items-center justify-center shadow-xs group-hover:scale-110 transition-transform ${
+                      idx % 2 === 0 ? "bg-[#dc2626]" : "bg-[#15803d]"
+                    }`}>
+                      <i className={`${srv.icon} text-lg text-[#fef08a]`}></i>
                     </div>
                   </div>
                   <h3 className="font-bold text-gray-900 text-lg">{srv.title}</h3>
                   <p className="text-gray-600 text-xs leading-relaxed line-clamp-3">{srv.shortDescription}</p>
                 </div>
 
-                <div className="pt-3 border-t border-gray-200/60">
+                <div className="pt-3 border-t border-red-100">
                   <Link
                     to={`/services/${srv.slug}`}
-                    className="text-[#76248a] font-bold text-xs uppercase tracking-wider hover:text-[#40ddd3] flex items-center justify-between transition-colors"
+                    className="text-[#b91c1c] font-bold text-xs uppercase tracking-wider hover:text-[#15803d] flex items-center justify-between transition-colors"
                   >
                     <span>Read Full Service Guide</span>
                     <i className="fa-solid fa-arrow-right text-xs"></i>
@@ -264,33 +275,36 @@ const Projects = () => {
       </section>
 
       {/* Hotline Assistance Banner */}
-      <section className="relative min-h-[300px] py-10 md:py-12 bg-[#76248a] text-white overflow-hidden flex items-center justify-center">
+      <section className="relative min-h-[340px] pt-14 pb-20 md:pt-16 md:pb-24 xmas-bright-hero text-white overflow-hidden flex items-center justify-center">
+        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
         <div className="absolute inset-0 z-0">
           <img
             src="/CARE GIVER  (10).jpg"
             alt="Akirapa Caregivers Support"
-            className="w-full h-full object-cover opacity-[0.29] mix-blend-luminosity scale-105"
+            className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105"
           />
-          <div className="absolute inset-0 bg-[#76248a]/75" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#b91c1c]/88 via-[#dc2626]/80 to-[#e11d48]/88" />
+          <div className="absolute inset-0 xmas-snow-dots opacity-45 pointer-events-none" />
         </div>
 
-        <div className="container-narrow mx-auto px-4 text-center space-y-4 relative z-10 w-full">
+        <div className="container-narrow mx-auto px-4 text-center space-y-4 relative z-20 w-full">
           <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight">
             Have Questions About Senior Care Coverage?
           </h3>
-          <p className="text-white/90 text-base sm:text-lg max-w-xl mx-auto font-medium">
+          <p className="text-white/95 text-base sm:text-lg max-w-xl mx-auto font-medium">
             Our Burlington care managers are ready to walk you through options, schedule assessments, and answer questions 24/7.
           </p>
           <div className="pt-2">
             <a
               href="tel:+17812269910"
-              className="inline-flex items-center gap-3 bg-[#40ddd3] hover:bg-[#34c4ba] text-white font-extrabold px-8 py-3.5 rounded-2xl shadow-xl transition-all hover:scale-105 text-base sm:text-lg"
+              className="inline-flex items-center gap-3 bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-extrabold px-8 py-3.5 rounded-2xl shadow-xl transition-all hover:scale-105 text-base sm:text-lg button-shimmer"
             >
-              <i className="fa-solid fa-phone text-lg text-white"></i>
+              <i className="fa-solid fa-phone text-lg text-[#b91c1c]"></i>
               <span>Call Helpline: +1 781-226-9910</span>
             </a>
           </div>
         </div>
+        <SnowDriftDivider fillColor="#ffffff" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
 
       {/* Instant Care Cost Estimator / Quote Calculator */}

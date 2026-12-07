@@ -654,6 +654,132 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+    .christmas-snowfall {
+      display: none !important;
+    }
+  }
+
+  /* =========================================================
+     Bright, Joyful & Professional Christmas UI/UX System
+     Clean Separation: Bright Crimson Red + Snow White + Gold
+     Separate Crisp Pine Green accents (never mixed with purple)
+     ========================================================= */
+
+  @keyframes snowFallBright {
+    0% {
+      transform: translate3d(0, -8vh, 0) rotate(0deg);
+      opacity: 0;
+    }
+    12% {
+      opacity: var(--snow-opacity, 0.75);
+    }
+    50% {
+      transform: translate3d(var(--snow-sway, 20px), 50vh, 0) rotate(180deg);
+    }
+    88% {
+      opacity: var(--snow-opacity, 0.75);
+    }
+    100% {
+      transform: translate3d(calc(var(--snow-sway, 20px) * -0.4), 108vh, 0) rotate(360deg);
+      opacity: 0;
+    }
+  }
+
+  .animate-snow-bright {
+    animation: snowFallBright var(--snow-duration, 15s) linear infinite;
+    animation-delay: var(--snow-delay, 0s);
+    will-change: transform, opacity;
+  }
+
+  @keyframes sleighGlide {
+    0%, 100% {
+      transform: translate3d(0px, 0px, 0) rotate(-1deg);
+    }
+    50% {
+      transform: translate3d(-12px, -8px, 0) rotate(1.5deg);
+    }
+  }
+
+  .animate-sleigh-glide {
+    animation: sleighGlide 6s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  @keyframes ornamentTwinkle {
+    0%, 100% {
+      opacity: 0.65;
+      transform: scale(0.95);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.12);
+    }
+  }
+
+  .animate-ornament-twinkle {
+    animation: ornamentTwinkle 2.6s ease-in-out infinite;
+  }
+
+  /* Bright Festive Red Hero & Banner Surface */
+  .xmas-bright-hero {
+    background: linear-gradient(135deg, #b91c1c 0%, #dc2626 50%, #e11d48 100%);
+  }
+
+  /* Bright Candy-Cane / Holiday Stripe Accent */
+  .xmas-candy-border {
+    background: repeating-linear-gradient(
+      -45deg,
+      #dc2626,
+      #dc2626 10px,
+      #ffffff 10px,
+      #ffffff 20px,
+      #15803d 20px,
+      #15803d 26px,
+      #ffffff 26px,
+      #ffffff 36px
+    );
+  }
+
+  /* Crisp Snow-Kissed White Card */
+  .xmas-snow-card {
+    background: linear-gradient(180deg, #ffffff 0%, #fffbfb 100%);
+    border: 1px solid rgba(220, 38, 38, 0.14);
+    box-shadow: 0 10px 30px -10px rgba(185, 28, 28, 0.08), 0 4px 12px -4px rgba(14, 165, 233, 0.08);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.3s ease;
+  }
+
+  .xmas-snow-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(220, 38, 38, 0.35);
+    box-shadow: 0 20px 38px -10px rgba(185, 28, 28, 0.14), 0 6px 18px -4px rgba(245, 158, 11, 0.16);
+  }
+
+  /* Bright Festive Red Highlight Panel (for CTA / Feature Cards) */
+  .xmas-red-panel {
+    background: linear-gradient(135deg, #b91c1c 0%, #dc2626 55%, #991b1b 100%);
+    border: 2px solid rgba(254, 240, 138, 0.55);
+    box-shadow: 0 20px 45px -12px rgba(185, 28, 28, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  }
+
+  /* Separate Crisp Pine Green Panel (never mixed with purple) */
+  .xmas-green-panel {
+    background: linear-gradient(135deg, #166534 0%, #15803d 55%, #14532d 100%);
+    border: 2px solid rgba(254, 240, 138, 0.5);
+    box-shadow: 0 20px 45px -12px rgba(21, 128, 61, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  }
+
+  /* Bright Winter Sky & Snow Sparkle Backdrop */
+  .xmas-winter-sky {
+    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 55%, #fffbfb 100%);
+  }
+
+  .xmas-snow-dots {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.32) 1.5px, transparent 1.5px),
+                      radial-gradient(rgba(254, 240, 138, 0.28) 1px, transparent 1px);
+    background-size: 36px 36px, 52px 52px;
+    background-position: 0 0, 18px 18px;
   }
 }
 

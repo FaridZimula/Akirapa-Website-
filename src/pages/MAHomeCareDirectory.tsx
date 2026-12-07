@@ -5,6 +5,9 @@ import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
 import { maCompetitors, MACompetitor } from '@/data/maCompetitors';
 import { Helmet } from 'react-helmet-async';
+import { ChristmasGarlandStrip } from '@/components/christmas/ChristmasGarlandStrip';
+import { SnowDriftDivider } from '@/components/christmas/SnowDriftDivider';
+import { SantaSleighIllustration } from '@/components/christmas/SantaSleighIllustration';
 
 const REGIONS = [
   'All',

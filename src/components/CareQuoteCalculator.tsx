@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { useToast } from "@/hooks/use-toast";
+import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
+import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 
 export const CareQuoteCalculator: React.FC = () => {
   const { toast } = useToast();
@@ -47,8 +49,11 @@ export const CareQuoteCalculator: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#76248a] rounded-3xl p-5 sm:p-8 md:p-12 lg:p-14 shadow-2xl text-white relative overflow-hidden border border-white/20 card-hover-pro card-shine">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+    <div className="xmas-red-panel rounded-3xl p-5 sm:p-8 md:p-12 lg:p-14 text-white relative overflow-hidden card-hover-pro card-shine">
+      <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none" />
+      <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-10" />
+      <SantaSleighIllustration className="hidden lg:block absolute bottom-2 left-6 w-52 opacity-90 z-10" />
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10 pt-3">
         
         {/* Left Column - Heading & Call to Action text */}
         <div className="lg:col-span-5 space-y-4 sm:space-y-6 text-left">
@@ -56,9 +61,9 @@ export const CareQuoteCalculator: React.FC = () => {
             Request a custom care quote
           </h2>
           
-          <p className="text-[#40ddd3] text-sm sm:text-base md:text-lg leading-relaxed font-medium">
+          <p className="text-[#fef08a] text-sm sm:text-base md:text-lg leading-relaxed font-medium">
             Every care plan is tailored to your loved one's exact needs. If you require services on a public holiday, overnight services, or live-in support, please call{" "}
-            <a href="tel:+17812269910" className="font-bold underline hover:opacity-80 transition-opacity text-[#40ddd3]">
+            <a href="tel:+17812269910" className="font-bold underline hover:opacity-80 transition-opacity text-white">
               +1 781-226-9910
             </a>{" "}
             or submit your schedule below for a complimentary consultation.
@@ -160,16 +165,16 @@ export const CareQuoteCalculator: React.FC = () => {
               <div>
                 <button
                   type="submit"
-                  className="w-full h-12 sm:h-14 bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black tracking-wider uppercase text-sm sm:text-base rounded-xl shadow-lg transition-all duration-300 hover:scale-[1.03] active:scale-[0.98] button-shimmer flex items-center justify-center cursor-pointer"
+                  className="w-full h-12 sm:h-14 bg-[#15803d] hover:bg-[#166534] text-white border-2 border-[#fde047] font-black tracking-wider uppercase text-sm sm:text-base rounded-xl shadow-lg transition-all duration-300 hover:scale-[1.03] active:scale-[0.98] button-shimmer flex items-center justify-center cursor-pointer"
                 >
                   SUBMIT
                 </button>
-                <p className="text-[11px] text-white/70 text-center mt-2.5">
-                  <i className="fa-solid fa-lock text-[#40ddd3] mr-1"></i>
+                <p className="text-[11px] text-white/85 text-center mt-2.5">
+                  <i className="fa-solid fa-lock text-[#fef08a] mr-1"></i>
                   Confidential & Secure. By submitting, you agree to our{" "}
-                  <Link to="/privacy" className="text-[#40ddd3] underline font-bold hover:text-white">Privacy Policy</Link>{" "}
+                  <Link to="/privacy" className="text-[#fef08a] underline font-bold hover:text-white">Privacy Policy</Link>{" "}
                   and{" "}
-                  <Link to="/terms" className="text-[#40ddd3] underline font-bold hover:text-white">Terms</Link>.
+                  <Link to="/terms" className="text-[#fef08a] underline font-bold hover:text-white">Terms</Link>.
                 </p>
               </div>
 

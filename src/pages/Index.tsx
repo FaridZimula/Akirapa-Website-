@@ -12,6 +12,10 @@ import { testimonials } from "@/data/testimonials";
 import { leaders } from "@/data/leadership";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
+import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
+import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
+import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
+import { HollySprigIcon, SantaHatOrnament } from "@/components/christmas/SantaHatOrnament";
 
 const heroSlides = [
   {
@@ -222,11 +226,11 @@ const Index = () => {
         faqs={homepageFaqs}
       />
 
-      {/* Enhanced Hero Section with Seamless Photographic Gradient Blend */}
+      {/* Enhanced Hero Section with Bright Snowy Christmas Sky & Seamless Photographic Blend */}
       <section
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
-        className="relative pt-8 pb-20 sm:pt-24 sm:pb-24 md:pt-32 md:pb-28 lg:pt-36 lg:pb-32 bg-white text-gray-900 overflow-hidden border-b border-gray-100 min-h-[460px] sm:min-h-[580px] md:min-h-[660px] flex items-start sm:items-center"
+        className="relative pt-8 pb-20 sm:pt-24 sm:pb-24 md:pt-32 md:pb-28 lg:pt-36 lg:pb-32 bg-white text-gray-900 overflow-hidden border-b border-red-100 min-h-[460px] sm:min-h-[580px] md:min-h-[660px] flex items-start sm:items-center"
       >
         {/* Animated Background Landscape Images with Smooth Zoom Effect & Living Canvas */}
         <div className="absolute inset-0 z-0 overflow-hidden">
@@ -243,22 +247,25 @@ const Index = () => {
             />
           ))}
 
-          {/* Dynamic Living Aurora Ambient Glows */}
-          <div className="absolute top-1/4 -right-10 w-96 h-96 rounded-full bg-[#76248a]/20 blur-3xl pointer-events-none animate-aurora" />
-          <div className="absolute bottom-10 right-1/4 w-80 h-80 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora [animation-delay:4s]" />
+          {/* Bright Winter Sky & Warm Golden Glows */}
+          <div className="absolute top-1/4 -right-10 w-96 h-96 rounded-full bg-sky-200/35 blur-3xl pointer-events-none animate-aurora" />
+          <div className="absolute bottom-10 right-1/4 w-80 h-80 rounded-full bg-amber-200/30 blur-3xl pointer-events-none animate-aurora [animation-delay:4s]" />
 
-          {/* Seamless directional gradient: crisp white backing on the left where typography sits, gently feathering into the natural image on the right */}
-          <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-r from-white via-white/95 via-35% md:via-white/90 md:via-48% lg:via-white/85 lg:via-52% to-transparent" />
+          {/* Seamless directional gradient: crisp snow white backing on the left where typography sits */}
+          <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-r from-white via-white/95 via-35% md:via-white/92 md:via-48% lg:via-white/88 lg:via-52% to-transparent" />
           {/* Subtle mobile overlay for crystal-clear readability on small portrait screens */}
           <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-b from-white/95 via-white/85 to-white/40 md:hidden" />
           {/* Smooth bottom feathering to naturally transition into the helpline banner below */}
-          <div className="absolute bottom-0 inset-x-0 h-24 z-10 pointer-events-none bg-gradient-to-t from-white via-white/60 to-transparent" />
+          <div className="absolute bottom-0 inset-x-0 h-24 z-10 pointer-events-none bg-gradient-to-t from-white via-white/70 to-transparent" />
         </div>
 
+        {/* Santa & Sleigh gliding across upper-right bright winter sky */}
+        <SantaSleighIllustration className="hidden lg:block absolute top-14 right-10 w-72 xl:w-80 z-20" />
+
         {/* Floating Glassmorphic Verification Badge on Hero Caregiver */}
-        <div className="hidden lg:flex absolute right-12 bottom-28 z-20 items-center gap-3 floating-photo-badge py-2.5 px-4 rounded-2xl animate-float-bob">
-          <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-black text-sm shadow-md">
-            <i className="fa-solid fa-user-shield text-[#40ddd3] text-base"></i>
+        <div className="hidden lg:flex absolute right-12 bottom-28 z-20 items-center gap-3 floating-photo-badge border border-red-200 shadow-xl py-2.5 px-4 rounded-2xl animate-float-bob">
+          <div className="w-10 h-10 rounded-xl bg-[#dc2626] text-white flex items-center justify-center font-black text-sm shadow-md">
+            <i className="fa-solid fa-user-shield text-[#fef08a] text-base"></i>
           </div>
           <div className="text-left">
             <div className="flex items-center gap-1.5">
@@ -281,8 +288,8 @@ const Index = () => {
               aria-label={`Go to slide ${index + 1}`}
               className={`h-2.5 rounded-full transition-all duration-500 ${
                 index === currentSlide
-                  ? "w-8 bg-[#76248a]"
-                  : "w-2.5 bg-gray-400/80 hover:bg-[#76248a]/70"
+                  ? "w-8 bg-[#dc2626]"
+                  : "w-2.5 bg-gray-400/80 hover:bg-[#dc2626]/70"
               }`}
             />
           ))}
@@ -291,14 +298,14 @@ const Index = () => {
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full">
           <div className="max-w-2xl lg:max-w-3xl space-y-6 text-left">
             <div key={slide.id} className="space-y-4 transition-all duration-700 ease-in-out animate-fadeIn">
-              <h1 className="text-4xl lg:text-5xl font-black text-[#76248a] tracking-tight leading-[1.15] text-left">
+              <h1 className="text-4xl lg:text-5xl font-black text-[#b91c1c] tracking-tight leading-[1.15] text-left">
                 In-Home Senior Care in Burlington, MA
               </h1>
               <p className="text-xs sm:text-sm font-bold text-gray-500 -mt-2 text-left">
                 Akirapa Home Care · Concierge Home Care Serving Greater Boston
               </p>
 
-              <p className="text-base sm:text-lg lg:text-xl font-bold text-[#561868] text-left animate-word-fade">
+              <p className="text-base sm:text-lg lg:text-xl font-bold text-gray-900 text-left animate-word-fade">
                 {slide.title}
               </p>
 
@@ -308,34 +315,34 @@ const Index = () => {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-start items-stretch sm:items-center pt-2">
-              <Button asChild size="lg" className="w-full sm:w-auto bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold text-sm sm:text-base h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-lg shadow-[#40ddd3]/20 border-none transition-all duration-300 hover:scale-105 active:scale-95 button-shimmer">
+              <Button asChild size="lg" className="w-full sm:w-auto bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold text-sm sm:text-base h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-lg shadow-red-600/25 border-2 border-[#fde047]/80 transition-all duration-300 hover:scale-105 active:scale-95 button-shimmer">
                 <Link to="/contact">Free In-Home Assessment</Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto bg-white/90 hover:bg-white border-2 border-[#76248a] text-[#76248a] font-bold text-sm sm:text-base h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-sm hover:shadow-md hover:scale-105 active:scale-95 transition-all duration-300 backdrop-blur-sm">
+              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto bg-white/95 hover:bg-green-50 border-2 border-[#15803d] text-[#15803d] font-bold text-sm sm:text-base h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-sm hover:shadow-md hover:scale-105 active:scale-95 transition-all duration-300 backdrop-blur-sm">
                 <Link to="/services">View Care Services</Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto bg-white/90 hover:bg-white border-2 border-gray-300 text-gray-700 font-bold text-sm sm:text-base h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-sm hover:shadow-md hover:scale-105 active:scale-95 transition-all duration-300 backdrop-blur-sm">
+              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto bg-white/95 hover:bg-red-50 border-2 border-red-200 text-gray-800 font-bold text-sm sm:text-base h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-sm hover:shadow-md hover:scale-105 active:scale-95 transition-all duration-300 backdrop-blur-sm">
                 <Link to="/contact">Contact Us</Link>
               </Button>
             </div>
-            <p className="text-xs sm:text-sm text-gray-500 font-medium text-left pt-1">
+            <p className="text-xs sm:text-sm text-gray-600 font-medium text-left pt-1">
               Not ready to talk yet?{" "}
-              <Link to="/blog" className="text-[#76248a] font-bold hover:underline">
+              <Link to="/blog" className="text-[#b91c1c] font-bold hover:underline">
                 Read our Senior Care Planning Guide →
               </Link>
             </p>
 
-            <div className="pt-4 sm:pt-6 border-t border-gray-300/70 flex flex-wrap justify-start gap-x-5 gap-y-2.5 sm:gap-7 text-xs sm:text-sm font-bold text-gray-700">
+            <div className="pt-4 sm:pt-6 border-t border-red-100 flex flex-wrap justify-start gap-x-5 gap-y-2.5 sm:gap-7 text-xs sm:text-sm font-bold text-gray-700">
               <div className="flex items-center gap-2 group transition-transform duration-200 hover:translate-x-1">
-                <i className="fa-solid fa-circle-check text-[#0d9488] text-base group-hover:scale-125 transition-transform"></i>
+                <i className="fa-solid fa-circle-check text-[#15803d] text-base group-hover:scale-125 transition-transform"></i>
                 <span>Licensed Caregivers</span>
               </div>
               <div className="flex items-center gap-2 group transition-transform duration-200 hover:translate-x-1">
-                <i className="fa-solid fa-circle-check text-[#0d9488] text-base group-hover:scale-125 transition-transform"></i>
+                <i className="fa-solid fa-circle-check text-[#15803d] text-base group-hover:scale-125 transition-transform"></i>
                 <span>24/7 Premium Support</span>
               </div>
               <div className="flex items-center gap-2 group transition-transform duration-200 hover:translate-x-1">
-                <i className="fa-solid fa-circle-check text-[#0d9488] text-base group-hover:scale-125 transition-transform"></i>
+                <i className="fa-solid fa-circle-check text-[#15803d] text-base group-hover:scale-125 transition-transform"></i>
                 <span>Burlington & Greater Boston</span>
               </div>
             </div>
@@ -344,15 +351,20 @@ const Index = () => {
       </section>
 
       {/* High Impact Helpline Callout Banner */}
-      <section className="bg-gray-50/80 pt-6 pb-4">
+      <section className="xmas-winter-sky pt-6 pb-4">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-3xl p-5 sm:p-8 shadow-xl border border-gray-100 flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-6 -mt-8 sm:-mt-14 lg:-mt-16 relative z-20 card-hover-pro card-shine group">
+          <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-6 -mt-8 sm:-mt-14 lg:-mt-16 relative z-20 card-hover-pro card-shine group overflow-hidden">
+            <div className="absolute top-0 inset-x-0 h-1.5 xmas-candy-border" />
+            <HollySprigIcon className="w-10 h-8 absolute top-3 right-4 opacity-80 hidden sm:block" />
             <div className="flex items-center gap-3 sm:gap-4 text-center sm:text-left flex-col sm:flex-row">
-              <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-[#76248a] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
-                <i className="fa-solid fa-phone-volume text-xl sm:text-2xl text-white"></i>
+              <div className="relative">
+                <SantaHatOrnament className="w-8 h-6 absolute -top-3 -left-2 z-10 -rotate-12" />
+                <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-[#dc2626] text-white flex items-center justify-center shrink-0 shadow-md ring-2 ring-[#fde047] group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                  <i className="fa-solid fa-phone-volume text-xl sm:text-2xl text-white"></i>
+                </div>
               </div>
               <div className="space-y-1.5 sm:space-y-1">
-                <h3 className="text-lg sm:text-2xl font-black text-gray-900 group-hover:text-[#76248a] transition-colors">Need Care Right Away?</h3>
+                <h3 className="text-lg sm:text-2xl font-black text-gray-900 group-hover:text-[#b91c1c] transition-colors">Need Care Right Away?</h3>
                 <p className="text-gray-600 text-xs sm:text-sm max-w-xs sm:max-w-none mx-auto sm:mx-0">
                   Speak directly with our senior care coordinator in Burlington, MA.
                 </p>
@@ -362,13 +374,13 @@ const Index = () => {
             <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 w-full sm:w-auto shrink-0">
               <a
                 href="tel:+17812269910"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#76248a] hover:bg-[#561868] text-white font-extrabold px-5 sm:px-6 py-3 sm:py-3.5 rounded-2xl shadow-lg transition-all duration-300 text-base hover:scale-105 active:scale-95 button-shimmer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold px-5 sm:px-6 py-3 sm:py-3.5 rounded-2xl shadow-lg border border-[#fde047]/60 transition-all duration-300 text-base hover:scale-105 active:scale-95 button-shimmer"
               >
-                <i className="fa-solid fa-phone text-base sm:text-lg text-[#40ddd3] animate-pulse"></i>
-                <span className="text-base sm:text-lg font-black text-[#40ddd3]">+1 781-226-9910</span>
+                <i className="fa-solid fa-phone text-base sm:text-lg text-[#fef08a] animate-pulse"></i>
+                <span className="text-base sm:text-lg font-black text-white">+1 781-226-9910</span>
               </a>
 
-              <Button asChild size="lg" className="w-full sm:w-auto bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold text-sm sm:text-base h-12 sm:h-14 px-5 sm:px-6 rounded-2xl shadow-md button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
+              <Button asChild size="lg" className="w-full sm:w-auto bg-[#15803d] hover:bg-[#166534] text-white font-extrabold text-sm sm:text-base h-12 sm:h-14 px-5 sm:px-6 rounded-2xl shadow-md button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
                 <Link to="/contact">Request Immediate Callback</Link>
               </Button>
             </div>
@@ -377,7 +389,7 @@ const Index = () => {
       </section>
 
       {/* Put Proof Where Families Look Section */}
-      <section className="py-16 bg-white border-b border-gray-100">
+      <section className="py-16 bg-white border-b border-red-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
             <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black text-gray-900 tracking-tight">
@@ -390,27 +402,27 @@ const Index = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {/* Card 1: See a Real Shift Report */}
-            <div className="bg-gradient-to-br from-purple-900 to-[#561868] text-white rounded-3xl p-6 sm:p-7 shadow-lg flex flex-col justify-between group hover:scale-[1.02] transition-all">
-              <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#40ddd3] text-gray-950 flex items-center justify-center font-bold text-lg shadow-sm">
+            <div className="xmas-red-panel text-white rounded-3xl p-6 sm:p-7 flex flex-col justify-between group hover:scale-[1.02] transition-all relative overflow-hidden">
+              <div className="space-y-3 relative z-10">
+                <div className="w-12 h-12 rounded-2xl bg-white text-[#dc2626] flex items-center justify-center font-bold text-lg shadow-sm ring-2 ring-[#fde047]">
                   <i className="fa-solid fa-file-waveform"></i>
                 </div>
                 <h3 className="text-xl font-black text-white">See a Real Shift Report</h3>
-                <p className="text-white/80 text-xs sm:text-sm leading-relaxed">
+                <p className="text-white/90 text-xs sm:text-sm leading-relaxed">
                   Interactive dummy AkiVault report featuring GPS-verified clock-in, 8-point welfare check, and CNA shift notes. Never real client data.
                 </p>
               </div>
-              <div className="pt-6">
-                <Button asChild size="sm" className="w-full bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black text-xs h-10 rounded-xl">
+              <div className="pt-6 relative z-10">
+                <Button asChild size="sm" className="w-full bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-black text-xs h-10 rounded-xl shadow-md">
                   <Link to="/sample-shift-report">Explore Sample Report</Link>
                 </Button>
               </div>
             </div>
 
             {/* Card 2: Flexible, Contract-Free Care */}
-            <div className="bg-gray-50 rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-sm flex flex-col justify-between group hover:border-[#76248a]/30 hover:shadow-md transition-all">
+            <div className="xmas-snow-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between group transition-all">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <div className="w-12 h-12 rounded-2xl bg-[#15803d] text-white flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-calendar-check"></i>
                 </div>
                 <h3 className="text-xl font-black text-gray-900">Flexible, Contract-Free Care</h3>
@@ -419,16 +431,16 @@ const Index = () => {
                 </p>
               </div>
               <div className="pt-6">
-                <Button asChild variant="outline" size="sm" className="w-full border-2 border-[#76248a] text-[#76248a] font-bold text-xs h-10 rounded-xl hover:bg-[#76248a] hover:text-white">
+                <Button asChild variant="outline" size="sm" className="w-full border-2 border-[#dc2626] text-[#b91c1c] font-bold text-xs h-10 rounded-xl hover:bg-[#dc2626] hover:text-white">
                   <Link to="/contact">Schedule Care Consultation</Link>
                 </Button>
               </div>
             </div>
 
             {/* Card 3: Our Standards */}
-            <div className="bg-gray-50 rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-sm flex flex-col justify-between group hover:border-[#76248a]/30 hover:shadow-md transition-all">
+            <div className="xmas-snow-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between group transition-all">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <div className="w-12 h-12 rounded-2xl bg-[#dc2626] text-white flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-shield-halved"></i>
                 </div>
                 <h3 className="text-xl font-black text-gray-900">Documented Standards</h3>
@@ -437,16 +449,16 @@ const Index = () => {
                 </p>
               </div>
               <div className="pt-6">
-                <Button asChild variant="outline" size="sm" className="w-full border-2 border-[#76248a] text-[#76248a] font-bold text-xs h-10 rounded-xl hover:bg-[#76248a] hover:text-white">
+                <Button asChild variant="outline" size="sm" className="w-full border-2 border-[#15803d] text-[#15803d] font-bold text-xs h-10 rounded-xl hover:bg-[#15803d] hover:text-white">
                   <Link to="/standards">Review Standards</Link>
                 </Button>
               </div>
             </div>
 
             {/* Card 4: Questions to Ask */}
-            <div className="bg-gray-50 rounded-3xl p-6 sm:p-7 border border-gray-200/80 shadow-sm flex flex-col justify-between group hover:border-[#76248a]/30 hover:shadow-md transition-all">
+            <div className="xmas-snow-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between group transition-all">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <div className="w-12 h-12 rounded-2xl bg-amber-500 text-white flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-list-check"></i>
                 </div>
                 <h3 className="text-xl font-black text-gray-900">10 Questions to Ask</h3>
@@ -455,7 +467,7 @@ const Index = () => {
                 </p>
               </div>
               <div className="pt-6">
-                <Button asChild variant="outline" size="sm" className="w-full border-2 border-[#76248a] text-[#76248a] font-bold text-xs h-10 rounded-xl hover:bg-[#76248a] hover:text-white">
+                <Button asChild variant="outline" size="sm" className="w-full border-2 border-[#dc2626] text-[#b91c1c] font-bold text-xs h-10 rounded-xl hover:bg-[#dc2626] hover:text-white">
                   <Link to="/questions-to-ask-a-home-care-agency">Read 10 Questions</Link>
                 </Button>
               </div>
@@ -465,7 +477,7 @@ const Index = () => {
       </section>
 
       {/* 6 Technology Pillars of AkiVault Section */}
-      <section className="py-16 md:py-24 bg-gradient-to-b from-gray-50 to-white border-b border-gray-100">
+      <section className="py-16 md:py-24 xmas-winter-sky border-b border-red-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
@@ -475,7 +487,7 @@ const Index = () => {
               Six technological pillars ensuring security, transparency, and clinical excellence in every shift.
             </p>
             <div className="pt-4">
-              <Button asChild size="lg" className="bg-[#76248a] hover:bg-[#561868] text-white font-bold text-base h-12 px-6 rounded-2xl shadow-md button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
+              <Button asChild size="lg" className="bg-[#dc2626] hover:bg-[#b91c1c] text-white font-bold text-base h-12 px-6 rounded-2xl shadow-md border border-[#fde047] button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
                 <Link to="/akivault">
                   Explore AkiVault Features →
                 </Link>
@@ -489,12 +501,14 @@ const Index = () => {
                 key={index}
                 data-aos="fade-up"
                 data-aos-delay={index * 100}
-                className="bg-white rounded-3xl p-8 border border-gray-100 shadow-lg card-hover-pro card-shine group relative overflow-hidden"
+                className="xmas-snow-card rounded-3xl p-8 card-hover-pro card-shine group relative overflow-hidden"
               >
-                <div className="w-14 h-14 rounded-2xl bg-[#76248a] text-white flex items-center justify-center mb-6 shadow-md group-hover:bg-[#40ddd3] group-hover:text-gray-950 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
+                <div className={`w-14 h-14 rounded-2xl text-white flex items-center justify-center mb-6 shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 ${
+                  index % 2 === 0 ? "bg-[#dc2626] group-hover:bg-[#b91c1c]" : "bg-[#15803d] group-hover:bg-[#166534]"
+                }`}>
                   <i className={`fa-solid ${pillar.icon} text-2xl`}></i>
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mt-3 mb-2 group-hover:text-[#76248a] transition-colors">{pillar.title}</h3>
+                <h3 className="text-xl font-bold text-gray-900 mt-3 mb-2 group-hover:text-[#b91c1c] transition-colors">{pillar.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{pillar.description}</p>
               </div>
             ))}
@@ -503,228 +517,230 @@ const Index = () => {
       </section>
 
       {/* Services Showcase Section with Images from Public Folder */}
-      <section className="py-16 md:py-20 bg-white border-b border-gray-100">
+      <section className="py-16 md:py-20 bg-white border-b border-red-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           {/* Main Headline */}
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#76248a] tracking-tight leading-tight text-left">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#b91c1c] tracking-tight leading-tight text-left">
             Would you rather stay at home than go into a health care facility or nursing home?
           </h2>
 
-          {/* Sub-row with Teal Line and Button */}
+          {/* Sub-row with Gold-Red Line and Button */}
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
-              <div className="w-16 h-1 bg-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
+              <div className="w-16 h-1 bg-gradient-to-r from-[#dc2626] to-[#f59e0b] rounded-full shrink-0 mt-3 hidden sm:block"></div>
               <p className="text-sm sm:text-lg text-gray-700 font-medium leading-relaxed text-left">
                 Akirapa Home Care Inc provides the following home health care programs with flexible schedules tailored to your family's needs.
               </p>
             </div>
 
-            <Button asChild size="lg" className="w-full sm:w-auto bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold uppercase text-xs sm:text-sm h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-md border-none shrink-0 button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
+            <Button asChild size="lg" className="w-full sm:w-auto bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold uppercase text-xs sm:text-sm h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-md border border-[#fde047] shrink-0 button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
               <Link to="/services">View Care Services</Link>
             </Button>
           </div>
 
           {/* Mobile Swipe Cue */}
-          <div className="lg:hidden flex items-center justify-between gap-3 text-xs text-[#76248a] font-bold px-1 pt-1 -mb-2">
+          <div className="lg:hidden flex items-center justify-between gap-3 text-xs text-[#b91c1c] font-bold px-1 pt-1 -mb-2">
             <span className="flex items-center gap-1.5 min-w-0">
-              <i className="fa-solid fa-arrows-left-right text-[#40ddd3] animate-pulse shrink-0"></i>
+              <i className="fa-solid fa-arrows-left-right text-[#dc2626] animate-pulse shrink-0"></i>
               <span className="truncate">Swipe to view all 7 services</span>
             </span>
-            <span className="text-[10px] bg-[#76248a] text-white px-2.5 py-1 rounded-full font-black whitespace-nowrap shrink-0 shadow-xs">7 Services</span>
+            <span className="text-[10px] bg-[#dc2626] text-white px-2.5 py-1 rounded-full font-black whitespace-nowrap shrink-0 shadow-xs">7 Services</span>
           </div>
 
           {/* 7 Services Images Grid (Horizontal Scroll on Mobile, 7-Col Grid on Desktop) */}
           <div className="flex overflow-x-auto gap-4 sm:gap-6 pt-2 pb-4 snap-x snap-mandatory scrollbar-none no-scrollbar touch-scroll-x -mx-4 px-4 sm:-mx-12 sm:px-12 lg:grid lg:grid-cols-7 lg:gap-4 xl:gap-6 lg:mx-0 lg:px-0 lg:overflow-visible">
             {/* Service 1 */}
             <Link to="/services/companion-care" className="group space-y-3.5 text-center w-[220px] sm:w-[250px] shrink-0 snap-start lg:w-auto lg:shrink picture-card-pro">
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-100 bg-gray-50 relative picture-glaze">
+              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border-2 border-red-100 group-hover:border-[#dc2626] bg-gray-50 relative picture-glaze">
                 <img
                   src="/CARE GIVER  (1).jpg"
                   alt="Companion care in Burlington, MA"
                   className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                 />
-                <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
+                <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
                   Flexible Hours
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
-              <h3 className="text-sm sm:text-base font-bold text-[#76248a] group-hover:text-[#0d9488] transition-all duration-300 flex items-center justify-center gap-1.5">
+              <h3 className="text-sm sm:text-base font-bold text-[#b91c1c] group-hover:text-[#15803d] transition-all duration-300 flex items-center justify-center gap-1.5">
                 <span>Companion care in Burlington, MA</span>
-                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#0d9488]"></i>
+                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#15803d]"></i>
               </h3>
             </Link>
 
             {/* Service 2 */}
             <Link to="/services/24-hour-home-care" className="group space-y-3.5 text-center w-[220px] sm:w-[250px] shrink-0 snap-start lg:w-auto lg:shrink picture-card-pro">
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-100 bg-gray-50 relative picture-glaze">
+              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border-2 border-red-100 group-hover:border-[#dc2626] bg-gray-50 relative picture-glaze">
                 <img
                   src="/CARE GIVER  (5).jpg"
                   alt="24-hour home care in Burlington, MA"
                   className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                 />
-                <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
+                <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
                   24/7 Dedicated
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
-              <h3 className="text-sm sm:text-base font-bold text-[#76248a] group-hover:text-[#0d9488] transition-all duration-300 flex items-center justify-center gap-1.5">
+              <h3 className="text-sm sm:text-base font-bold text-[#b91c1c] group-hover:text-[#15803d] transition-all duration-300 flex items-center justify-center gap-1.5">
                 <span>24-hour home care in Burlington, MA</span>
-                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#0d9488]"></i>
+                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#15803d]"></i>
               </h3>
             </Link>
 
             {/* Service 3 */}
             <Link to="/services/post-hospitalization-care" className="group space-y-3.5 text-center w-[220px] sm:w-[250px] shrink-0 snap-start lg:w-auto lg:shrink picture-card-pro">
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-100 bg-gray-50 relative picture-glaze">
+              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border-2 border-red-100 group-hover:border-[#dc2626] bg-gray-50 relative picture-glaze">
                 <img
                   src="/CARE GIVER  (8).jpg"
                   alt="Post-hospitalization care in Burlington, MA"
                   className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                 />
-                <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
+                <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
                   RN Supervised
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
-              <h3 className="text-sm sm:text-base font-bold text-[#76248a] group-hover:text-[#0d9488] transition-all duration-300 flex items-center justify-center gap-1.5">
+              <h3 className="text-sm sm:text-base font-bold text-[#b91c1c] group-hover:text-[#15803d] transition-all duration-300 flex items-center justify-center gap-1.5">
                 <span>Post-hospitalization care in Burlington, MA</span>
-                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#0d9488]"></i>
+                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#15803d]"></i>
               </h3>
             </Link>
 
             {/* Service 4 */}
             <Link to="/services/respite-care" className="group space-y-3.5 text-center w-[220px] sm:w-[250px] shrink-0 snap-start lg:w-auto lg:shrink picture-card-pro">
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-100 bg-gray-50 relative picture-glaze">
+              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border-2 border-red-100 group-hover:border-[#dc2626] bg-gray-50 relative picture-glaze">
                 <img
                   src="/CARE GIVER  (14).jpg"
                   alt="Respite care in Lexington, MA"
                   className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                 />
-                <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
+                <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
                   Family Relief
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
-              <h3 className="text-sm sm:text-base font-bold text-[#76248a] group-hover:text-[#0d9488] transition-all duration-300 flex items-center justify-center gap-1.5">
+              <h3 className="text-sm sm:text-base font-bold text-[#b91c1c] group-hover:text-[#15803d] transition-all duration-300 flex items-center justify-center gap-1.5">
                 <span>Respite care in Lexington, MA</span>
-                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#0d9488]"></i>
+                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#15803d]"></i>
               </h3>
             </Link>
 
             {/* Service 5 */}
             <Link to="/services/dementia-care" className="group space-y-3.5 text-center w-[220px] sm:w-[250px] shrink-0 snap-start lg:w-auto lg:shrink picture-card-pro">
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-100 bg-gray-50 relative picture-glaze">
+              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border-2 border-red-100 group-hover:border-[#dc2626] bg-gray-50 relative picture-glaze">
                 <img
                   src="/CARE GIVER  (16).jpg"
                   alt="Dementia care in Burlington, MA"
                   className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                 />
-                <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
+                <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
                   Clinical Care
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
-              <h3 className="text-sm sm:text-base font-bold text-[#76248a] group-hover:text-[#0d9488] transition-all duration-300 flex items-center justify-center gap-1.5">
+              <h3 className="text-sm sm:text-base font-bold text-[#b91c1c] group-hover:text-[#15803d] transition-all duration-300 flex items-center justify-center gap-1.5">
                 <span>Dementia care in Burlington, MA</span>
-                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#0d9488]"></i>
+                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#15803d]"></i>
               </h3>
             </Link>
 
             {/* Service 6 */}
             <Link to="/services/transportation" className="group space-y-3.5 text-center w-[220px] sm:w-[250px] shrink-0 snap-start lg:w-auto lg:shrink picture-card-pro">
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-100 bg-gray-50 relative picture-glaze">
+              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border-2 border-red-100 group-hover:border-[#dc2626] bg-gray-50 relative picture-glaze">
                 <img
                   src="/CARE GIVER  (7).jpg"
                   alt="Senior transportation in Bedford, MA"
                   className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                 />
-                <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
+                <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
                   Door-Through-Door
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
-              <h3 className="text-sm sm:text-base font-bold text-[#76248a] group-hover:text-[#0d9488] transition-all duration-300 flex items-center justify-center gap-1.5">
+              <h3 className="text-sm sm:text-base font-bold text-[#b91c1c] group-hover:text-[#15803d] transition-all duration-300 flex items-center justify-center gap-1.5">
                 <span>Senior transportation in Bedford, MA</span>
-                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#0d9488]"></i>
+                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#15803d]"></i>
               </h3>
             </Link>
 
             {/* Service 7 */}
             <Link to="/services/consultancy" className="group space-y-3.5 text-center w-[220px] sm:w-[250px] shrink-0 snap-start lg:w-auto lg:shrink picture-card-pro">
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-100 bg-gray-50 relative picture-glaze">
+              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border-2 border-red-100 group-hover:border-[#dc2626] bg-gray-50 relative picture-glaze">
                 <img
                   src="/CARE GIVER  (9).jpg"
                   alt="Care consultancy in Woburn, MA"
                   className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
                 />
-                <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
+                <span className="absolute top-3 left-3 floating-photo-badge text-[#b91c1c] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full shadow-sm z-10">
                   Care Advisory
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#b91c1c]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
-              <h3 className="text-sm sm:text-base font-bold text-[#76248a] group-hover:text-[#0d9488] transition-all duration-300 flex items-center justify-center gap-1.5">
+              <h3 className="text-sm sm:text-base font-bold text-[#b91c1c] group-hover:text-[#15803d] transition-all duration-300 flex items-center justify-center gap-1.5">
                 <span>Care consultancy in Woburn, MA</span>
-                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#0d9488]"></i>
+                <i className="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0 text-[#15803d]"></i>
               </h3>
             </Link>
           </div>
         </div>
       </section>
 
-      {/* 24/7 Helpline Purple CTA Banner with 27% Opacity Background Image & Ken Burns Motion */}
-      <section className="relative min-h-[320px] py-12 md:py-16 bg-[#76248a] text-white overflow-hidden flex items-center justify-center">
+      {/* 24/7 Helpline Bright Christmas CTA Banner */}
+      <section className="relative min-h-[360px] pt-14 pb-20 md:pt-20 md:pb-24 xmas-bright-hero text-white overflow-hidden flex items-center justify-center">
+        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
         {/* Background Image with Cinematic Ken Burns Motion */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/CARE GIVER  (10).jpg"
             alt="Akirapa Caregivers"
-            className="w-full h-full object-cover opacity-[0.27] mix-blend-luminosity scale-105 animate-ken-burns"
+            className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105 animate-ken-burns"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#76248a]/90 via-[#76248a]/75 to-[#561868]/90" />
-          {/* Subtle Aurora orb */}
-          <div className="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#b91c1c]/90 via-[#dc2626]/80 to-[#e11d48]/88" />
+          <div className="absolute inset-0 xmas-snow-dots opacity-50 pointer-events-none" />
         </div>
+        <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
 
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10 w-full">
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-20 w-full">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight animate-word-fade">
             Ready to Begin Your Home Care Journey?
           </h2>
-          <p className="text-white/90 text-lg sm:text-xl max-w-2xl mx-auto font-medium">
+          <p className="text-white/95 text-lg sm:text-xl max-w-2xl mx-auto font-medium">
             Call our 24/7 helpline today or request a free, contract-free in-home assessment in Burlington, MA.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
             <a
               href="tel:+17812269910"
-              className="inline-flex items-center gap-3 bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105 active:scale-95 button-shimmer animate-btn-pulse"
+              className="inline-flex items-center gap-3 bg-[#fef08a] hover:bg-[#fde047] text-gray-950 font-black text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105 active:scale-95 button-shimmer animate-btn-pulse"
             >
-              <i className="fa-solid fa-phone text-xl text-gray-950"></i>
+              <i className="fa-solid fa-phone text-xl text-[#b91c1c]"></i>
               <span>Call Us Now</span>
             </a>
-            <Button asChild variant="outline" size="lg" className="border-2 border-white bg-transparent text-white hover:bg-white/10 font-bold text-lg h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105 active:scale-95">
+            <Button asChild variant="outline" size="lg" className="border-2 border-white bg-white/10 text-white hover:bg-white hover:text-[#b91c1c] font-bold text-lg h-14 px-8 rounded-2xl transition-all duration-300 hover:scale-105 active:scale-95">
               <Link to="/contact">Book Free Consultation</Link>
             </Button>
           </div>
         </div>
+        <SnowDriftDivider fillColor="#ffffff" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
 
       {/* Why Choose Akirapa Home Care Section with Seamless Infinite Loop Auto-Scroll */}
-      <section className="py-16 md:py-24 bg-white border-b border-gray-100 overflow-hidden">
+      <section className="py-16 md:py-24 bg-white border-b border-red-100 overflow-hidden">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           {/* Section Headline */}
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#76248a] tracking-tight leading-tight text-left">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#b91c1c] tracking-tight leading-tight text-left">
             Why choose akirapa home care?
           </h2>
 
-          {/* Sub-row with Teal Accent Line and Button */}
+          {/* Sub-row with Gold-Red Accent Line and Button */}
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
-              <div className="w-16 h-1 bg-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
+              <div className="w-16 h-1 bg-gradient-to-r from-[#dc2626] to-[#f59e0b] rounded-full shrink-0 mt-3 hidden sm:block"></div>
               <p className="text-base sm:text-lg text-gray-700 font-medium leading-relaxed text-left">
                 We are committed to being your shoulder to lean on and providing honest advice for your loved one's situation during this delicate time.
               </p>
             </div>
 
-            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold uppercase text-sm h-14 px-8 rounded-xl shadow-md border-none shrink-0 button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
+            <Button asChild size="lg" className="bg-[#15803d] hover:bg-[#166534] text-white font-extrabold uppercase text-sm h-14 px-8 rounded-xl shadow-md border-none shrink-0 button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
               <a href="#testimonials">READ TESTIMONIALS</a>
             </Button>
           </div>
@@ -735,7 +751,7 @@ const Index = () => {
               {[...whyChooseCards, ...whyChooseCards].map((card, idx) => (
                 <div
                   key={idx}
-                  className={`${card.bg} text-white p-8 rounded-2xl space-y-4 shadow-md card-hover-pro flex flex-col justify-between min-h-[250px] w-[280px] sm:w-[320px] shrink-0 group`}
+                  className={`${card.bg} text-white p-8 rounded-2xl space-y-4 shadow-lg border-2 border-white/40 card-hover-pro flex flex-col justify-between min-h-[250px] w-[280px] sm:w-[320px] shrink-0 group`}
                 >
                   <div className="space-y-4">
                     <i className={`fa-solid ${card.icon} text-4xl text-white icon-bounce-hover`}></i>
@@ -752,42 +768,42 @@ const Index = () => {
       </section>
 
       {/* Featured 99% Satisfaction & Client Review Highlight Section */}
-      <section className="py-16 md:py-24 bg-white border-b border-gray-100">
+      <section className="py-16 md:py-24 xmas-winter-sky border-b border-red-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           {/* Main Headline */}
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#76248a] tracking-tight leading-tight text-left">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#b91c1c] tracking-tight leading-tight text-left">
             Our 99% client satisfaction rate is unparalleled in our field.
           </h2>
 
-          {/* Sub-row with Teal Line and Button */}
+          {/* Sub-row with Red-Gold Line and Button */}
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
-              <div className="w-16 h-1 bg-[#40ddd3] rounded-full shrink-0 mt-3 hidden sm:block"></div>
+              <div className="w-16 h-1 bg-gradient-to-r from-[#dc2626] to-[#f59e0b] rounded-full shrink-0 mt-3 hidden sm:block"></div>
               <p className="text-sm sm:text-lg text-gray-700 font-medium leading-relaxed text-left">
                 Read below what our clients have to say and learn more about what makes us the premier provider of in-home senior care.
               </p>
             </div>
 
-            <Button asChild size="lg" className="w-full sm:w-auto bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold uppercase text-xs sm:text-sm h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-md border-none shrink-0 button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
+            <Button asChild size="lg" className="w-full sm:w-auto bg-[#dc2626] hover:bg-[#b91c1c] text-white font-extrabold uppercase text-xs sm:text-sm h-12 sm:h-14 px-6 sm:px-8 rounded-xl shadow-md border border-[#fde047] shrink-0 button-shimmer hover:scale-105 active:scale-95 transition-all duration-300">
               <a href="#submit-testimonial">WRITE REVIEW</a>
             </Button>
           </div>
 
           {/* Split Feature Box */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 rounded-3xl overflow-hidden shadow-2xl border border-gray-100 min-h-[340px] sm:min-h-[380px] card-hover-pro group">
-            {/* Left Card */}
-            <div className="order-2 lg:order-1 lg:col-span-6 bg-[#218981] text-white p-6 sm:p-10 md:p-12 flex flex-col justify-between space-y-6">
-              <div className="space-y-2">
+          <div className="grid grid-cols-1 lg:grid-cols-12 rounded-3xl overflow-hidden shadow-2xl border-2 border-red-100 min-h-[340px] sm:min-h-[380px] card-hover-pro group">
+            {/* Left Card (Pure Pine Green — zero purple) */}
+            <div className="order-2 lg:order-1 lg:col-span-6 xmas-green-panel border-0 text-white p-6 sm:p-10 md:p-12 flex flex-col justify-between space-y-6 relative overflow-hidden">
+              <div className="space-y-2 relative z-10">
                 <h3 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
                   Shara M.
                 </h3>
-                <p className="text-white/80 text-sm sm:text-lg font-normal">
+                <p className="text-[#fef08a] text-sm sm:text-lg font-normal">
                   caregiving daughter
                 </p>
               </div>
 
-              <div className="space-y-4">
-                <i className="fa-solid fa-quote-left text-2xl sm:text-4xl text-[#40ddd3] transition-transform duration-300 group-hover:scale-110 group-hover:-translate-y-1"></i>
+              <div className="space-y-4 relative z-10">
+                <i className="fa-solid fa-quote-left text-2xl sm:text-4xl text-[#fef08a] transition-transform duration-300 group-hover:scale-110 group-hover:-translate-y-1"></i>
                 <p className="text-white text-sm sm:text-lg font-medium leading-relaxed italic">
                   "Your help and assistance in caring for my mother has been nothing short of extraordinary. The peace of mind your team provides is priceless."
                 </p>
@@ -817,7 +833,7 @@ const Index = () => {
       </section>
 
       {/* Massachusetts Communities We Serve (Local SEO & Authority Hub) */}
-      <section className="py-16 md:py-20 bg-white border-b border-gray-100">
+      <section className="py-16 md:py-20 bg-white border-b border-red-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="text-3xl sm:text-4xl font-black text-gray-900">
@@ -837,23 +853,23 @@ const Index = () => {
                   to={`/locations/${loc.slug}`}
                   className={`p-4 rounded-2xl border transition-all duration-200 group flex flex-col justify-between ${
                     isHQ
-                      ? "bg-purple-50/70 border-[#76248a] shadow-xs hover:shadow-md"
-                      : "bg-gray-50/60 hover:bg-white border-gray-200 hover:border-[#76248a]/40 hover:shadow-md"
+                      ? "bg-red-50/70 border-[#dc2626] shadow-sm ring-2 ring-amber-300/60 hover:shadow-md"
+                      : "xmas-snow-card hover:border-[#dc2626]/50"
                   }`}
                 >
                   <div>
-                    <div className="flex items-center justify-between text-[11px] font-bold text-[#76248a] mb-1">
+                    <div className="flex items-center justify-between text-[11px] font-bold text-[#b91c1c] mb-1">
                       <span>{isHQ ? "★ Headquarters" : loc.county}</span>
                       <i className="fa-solid fa-arrow-right text-[10px] opacity-0 group-hover:opacity-100 transition-opacity"></i>
                     </div>
-                    <h3 className="font-extrabold text-gray-900 group-hover:text-[#76248a] transition-colors text-base">
+                    <h3 className="font-extrabold text-gray-900 group-hover:text-[#b91c1c] transition-colors text-base">
                       {loc.cityName}, MA
                     </h3>
                     <p className="text-[11px] text-gray-500 mt-1 line-clamp-1">
                       {loc.distanceFromHQ}
                     </p>
                   </div>
-                  <span className="text-[11px] font-bold text-[#76248a] mt-3 block">
+                  <span className="text-[11px] font-bold text-[#15803d] mt-3 block">
                     View Care Options →
                   </span>
                 </Link>
@@ -864,7 +880,7 @@ const Index = () => {
           <div className="text-center pt-2">
             <Link
               to="/locations"
-              className="inline-flex items-center gap-2 text-sm font-extrabold text-[#76248a] hover:text-[#561868] hover:underline"
+              className="inline-flex items-center gap-2 text-sm font-extrabold text-[#b91c1c] hover:text-[#991b1b] hover:underline"
             >
               <span>Explore All Massachusetts Care Service Areas</span>
               <i className="fa-solid fa-arrow-right text-xs"></i>
@@ -874,7 +890,7 @@ const Index = () => {
       </section>
 
       {/* Service × Location Cross-Link Hub — SEO authority matrix */}
-      <section className="py-14 md:py-20 bg-gradient-to-b from-white to-gray-50 border-b border-gray-100">
+      <section className="py-14 md:py-20 xmas-winter-sky border-b border-red-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -896,16 +912,18 @@ const Index = () => {
               { label: "Personal care in Bedford, MA", to: "/services/personal-care", icon: "fa-user-nurse" },
               { label: "Companion care in Cambridge, MA", to: "/services/companion-care", icon: "fa-handshake-simple" },
               { label: "Skilled nursing in Boston, MA", to: "/services/skilled-nursing", icon: "fa-stethoscope" },
-            ].map((item) => (
+            ].map((item, idx) => (
               <Link
                 key={item.to}
                 to={item.to}
-                className="flex items-center gap-3 p-4 bg-white rounded-2xl border border-gray-200 hover:border-[#76248a]/40 hover:shadow-md transition-all duration-200 group"
+                className="flex items-center gap-3 p-4 xmas-snow-card rounded-2xl hover:border-[#dc2626]/40 transition-all duration-200 group"
               >
-                <div className="w-9 h-9 rounded-xl bg-[#76248a] text-white flex items-center justify-center shrink-0 group-hover:bg-[#561868] transition-all duration-200">
+                <div className={`w-9 h-9 rounded-xl text-white flex items-center justify-center shrink-0 transition-all duration-200 ${
+                  idx % 2 === 0 ? "bg-[#dc2626] group-hover:bg-[#b91c1c]" : "bg-[#15803d] group-hover:bg-[#166534]"
+                }`}>
                   <i className={`fa-solid ${item.icon} text-sm`}></i>
                 </div>
-                <span className="text-sm font-bold text-gray-800 group-hover:text-[#76248a] transition-colors leading-tight">
+                <span className="text-sm font-bold text-gray-800 group-hover:text-[#b91c1c] transition-colors leading-tight">
                   {item.label}
                 </span>
               </Link>
@@ -914,9 +932,9 @@ const Index = () => {
 
           {/* All services + all locations two-column sub-grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto pt-4">
-            <div className="bg-white rounded-3xl border border-gray-100 shadow-sm p-6 space-y-4">
-              <h3 className="text-base font-black text-[#76248a] flex items-center gap-2">
-                <i className="fa-solid fa-list-check text-[#40ddd3]"></i>
+            <div className="xmas-snow-card rounded-3xl p-6 space-y-4">
+              <h3 className="text-base font-black text-[#b91c1c] flex items-center gap-2">
+                <i className="fa-solid fa-list-check text-[#15803d]"></i>
                 All 16 Care Services
               </h3>
               <ul className="grid grid-cols-2 gap-x-4 gap-y-2">
@@ -941,9 +959,9 @@ const Index = () => {
                   <li key={s.slug}>
                     <Link
                       to={`/services/${s.slug}`}
-                      className="text-xs font-semibold text-gray-700 hover:text-[#76248a] hover:underline flex items-center gap-1 group"
+                      className="text-xs font-semibold text-gray-700 hover:text-[#b91c1c] hover:underline flex items-center gap-1 group"
                     >
-                      <i className="fa-solid fa-angle-right text-[#40ddd3] text-[10px]"></i>
+                      <i className="fa-solid fa-angle-right text-[#dc2626] text-[10px]"></i>
                       {s.label}
                     </Link>
                   </li>
@@ -951,9 +969,9 @@ const Index = () => {
               </ul>
             </div>
 
-            <div className="bg-white rounded-3xl border border-gray-100 shadow-sm p-6 space-y-4">
-              <h3 className="text-base font-black text-[#76248a] flex items-center gap-2">
-                <i className="fa-solid fa-map-location-dot text-[#40ddd3]"></i>
+            <div className="xmas-snow-card rounded-3xl p-6 space-y-4">
+              <h3 className="text-base font-black text-[#15803d] flex items-center gap-2">
+                <i className="fa-solid fa-map-location-dot text-[#dc2626]"></i>
                 All 13 Service Areas
               </h3>
               <ul className="grid grid-cols-2 gap-x-4 gap-y-2">
@@ -961,9 +979,9 @@ const Index = () => {
                   <li key={loc.slug}>
                     <Link
                       to={`/locations/${loc.slug}`}
-                      className="text-xs font-semibold text-gray-700 hover:text-[#76248a] hover:underline flex items-center gap-1 group"
+                      className="text-xs font-semibold text-gray-700 hover:text-[#15803d] hover:underline flex items-center gap-1 group"
                     >
-                      <i className="fa-solid fa-angle-right text-[#40ddd3] text-[10px]"></i>
+                      <i className="fa-solid fa-angle-right text-[#15803d] text-[10px]"></i>
                       {loc.cityName}, MA
                     </Link>
                   </li>
@@ -971,7 +989,7 @@ const Index = () => {
               </ul>
               <Link
                 to="/locations"
-                className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#76248a] hover:underline pt-2"
+                className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#b91c1c] hover:underline pt-2"
               >
                 View All Service Areas →
               </Link>
@@ -981,7 +999,7 @@ const Index = () => {
       </section>
 
       {/* Stories of Care & Trust (Moved from About Us to Home Tab with Full Testimonials & Feedback Form) */}
-      <section id="testimonials" className="py-16 md:py-24 bg-gray-50/70 border-b border-gray-100">        <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16">
+      <section id="testimonials" className="py-16 md:py-24 bg-white border-b border-red-100">        <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16">
           <div className="grid lg:grid-cols-12 gap-12 items-start">
             {/* Left: Testimonials List */}
             <div className="lg:col-span-7 space-y-6">
@@ -996,7 +1014,7 @@ const Index = () => {
 
               <div className="space-y-4 pt-2">
                 {testimonials.map((item) => (
-                  <div key={item.id} className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-3 card-hover-pro">
+                  <div key={item.id} className="xmas-snow-card p-6 rounded-2xl space-y-3 card-hover-pro">
                     <div className="flex items-center gap-1 text-amber-400">
                       {[...Array(item.rating || 5)].map((_, i) => (
                         <i key={i} className="fa-solid fa-star text-sm transition-transform duration-200 hover:scale-125"></i>
@@ -1004,7 +1022,7 @@ const Index = () => {
                     </div>
                     <p className="text-gray-700 italic text-sm sm:text-base leading-relaxed">"{item.text}"</p>
                     <div className="text-xs font-bold text-gray-900 flex items-center gap-2">
-                      <span className="text-[#76248a]">{item.author}</span>
+                      <span className="text-[#b91c1c]">{item.author}</span>
                       <span className="text-gray-400">•</span>
                       <span className="font-normal text-gray-500">{item.relation || "Family"} ({item.location})</span>
                     </div>
@@ -1015,19 +1033,20 @@ const Index = () => {
 
             {/* Right: Submit Your Review */}
             <div id="submit-testimonial" className="lg:col-span-5">
-              <div className="bg-[#76248a] text-white p-8 sm:p-10 rounded-3xl shadow-xl space-y-6 border border-white/10 card-hover-pro card-shine">
-                <div className="flex items-center gap-3">
-                  <i className="fa-solid fa-comment-dots text-2xl text-[#40ddd3]"></i>
+              <div className="xmas-red-panel text-white p-8 sm:p-10 rounded-3xl space-y-6 card-hover-pro card-shine relative overflow-hidden">
+                <ChristmasGarlandStrip className="absolute top-0 inset-x-0" />
+                <div className="flex items-center gap-3 pt-2 relative z-10">
+                  <i className="fa-solid fa-comment-dots text-2xl text-[#fef08a]"></i>
                   <h3 className="text-2xl font-black text-white">Share Your Feedback</h3>
                 </div>
-                <p className="text-white/80 text-xs sm:text-sm">
+                <p className="text-white/90 text-xs sm:text-sm relative z-10">
                   Has your family experienced care from Akirapa Home Care? We welcome your testimonial.
                 </p>
                 <a
                   href="https://www.google.com/search?q=Akirapa+Home+Care+Inc.+Burlington+MA#lrd=0x89e39f0e7f3ceda9:0xb8173043064ff6df,3,,,,"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 w-full bg-white text-[#76248a] hover:bg-[#40ddd3] hover:text-gray-950 font-extrabold text-xs sm:text-sm py-2.5 px-4 rounded-xl shadow-md transition-all duration-200"
+                  className="inline-flex items-center justify-center gap-2 w-full bg-white text-[#b91c1c] hover:bg-[#fef08a] hover:text-gray-950 font-extrabold text-xs sm:text-sm py-2.5 px-4 rounded-xl shadow-md transition-all duration-200 relative z-10"
                 >
                   <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                     <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
@@ -1040,7 +1059,7 @@ const Index = () => {
                 </a>
 
                 {!reviewSubmitted ? (
-                  <form onSubmit={handleTestimonialSubmit} className="space-y-4 text-gray-900">
+                  <form onSubmit={handleTestimonialSubmit} className="space-y-4 text-gray-900 relative z-10">
                     <div>
                       <Label htmlFor="reviewAuthor" className="text-white text-xs font-bold">Your Name</Label>
                       <Input
@@ -1100,15 +1119,15 @@ const Index = () => {
                         className="bg-white h-24 mt-1 rounded-xl"
                       />
                     </div>
-                    <Button type="submit" className="w-full bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black text-base h-12 rounded-xl button-shimmer hover:scale-105 transition-all">
+                    <Button type="submit" className="w-full bg-[#15803d] hover:bg-[#166534] border-2 border-[#fde047] text-white font-black text-base h-12 rounded-xl button-shimmer hover:scale-105 transition-all">
                       Submit Feedback
                     </Button>
                   </form>
                 ) : (
-                  <div className="bg-white/10 p-6 rounded-2xl text-center space-y-2 animate-fadeIn">
-                    <i className="fa-solid fa-circle-check text-4xl text-[#40ddd3] mx-auto"></i>
+                  <div className="bg-white/15 p-6 rounded-2xl text-center space-y-2 animate-fadeIn relative z-10">
+                    <i className="fa-solid fa-circle-check text-4xl text-[#fef08a] mx-auto"></i>
                     <h4 className="font-bold text-white text-lg">Thank You!</h4>
-                    <p className="text-white/80 text-xs">Your testimonial has been submitted for review.</p>
+                    <p className="text-white/90 text-xs">Your testimonial has been submitted for review.</p>
                   </div>
                 )}
               </div>
@@ -1118,7 +1137,7 @@ const Index = () => {
       </section>
 
       {/* Massachusetts Service Areas & Regional Coverage Hub */}
-      <section className="py-16 md:py-24 bg-white border-b border-gray-100">
+      <section className="py-16 md:py-24 xmas-winter-sky border-b border-red-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 tracking-tight">
@@ -1131,80 +1150,80 @@ const Index = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {/* Region 1 */}
-            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
-                <i className="fa-solid fa-map-location-dot text-[#40ddd3]"></i>
+            <div className="p-6 rounded-3xl xmas-snow-card space-y-4 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#dc2626] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-map-location-dot text-[#fef08a]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">Middlesex County (HQ)</h3>
               <p className="text-xs text-gray-500 font-medium">Immediate Same-Day Assessment</p>
-              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-gray-200/60">
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i><strong>Burlington</strong> (Headquarters)</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Woburn & Lexington</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Bedford & Billerica</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Winchester & Arlington</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Concord, Waltham & Newton</li>
+              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-red-100">
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i><strong>Burlington</strong> (Headquarters)</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Woburn & Lexington</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Bedford & Billerica</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Winchester & Arlington</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Concord, Waltham & Newton</li>
               </ul>
-              <Link to="/contact" className="text-xs font-bold text-[#76248a] hover:text-[#0d9488] flex items-center gap-1.5 pt-2">
+              <Link to="/contact" className="text-xs font-bold text-[#b91c1c] hover:text-[#15803d] flex items-center gap-1.5 pt-2">
                 <span>Request Middlesex Care</span>
                 <i className="fa-solid fa-arrow-right text-[10px]"></i>
               </Link>
             </div>
 
             {/* Region 2 */}
-            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
-                <i className="fa-solid fa-city text-[#40ddd3]"></i>
+            <div className="p-6 rounded-3xl xmas-snow-card space-y-4 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#15803d] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-city text-[#fef08a]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">Greater Boston</h3>
               <p className="text-xs text-gray-500 font-medium">Urban & Inner Suburban Hub</p>
-              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-gray-200/60">
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Boston & Cambridge</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Brookline & Somerville</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Medford & Malden</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Melrose & Everett</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Belmont & Watertown</li>
+              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-red-100">
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Boston & Cambridge</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Brookline & Somerville</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Medford & Malden</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Melrose & Everett</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Belmont & Watertown</li>
               </ul>
-              <Link to="/contact" className="text-xs font-bold text-[#76248a] hover:text-[#0d9488] flex items-center gap-1.5 pt-2">
+              <Link to="/contact" className="text-xs font-bold text-[#b91c1c] hover:text-[#15803d] flex items-center gap-1.5 pt-2">
                 <span>Request Boston Care</span>
                 <i className="fa-solid fa-arrow-right text-[10px]"></i>
               </Link>
             </div>
 
             {/* Region 3 */}
-            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
-                <i className="fa-solid fa-compass text-[#40ddd3]"></i>
+            <div className="p-6 rounded-3xl xmas-snow-card space-y-4 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#dc2626] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-compass text-[#fef08a]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">North Shore & Essex</h3>
               <p className="text-xs text-gray-500 font-medium">Coastal & Northern Route 128</p>
-              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-gray-200/60">
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Reading & North Reading</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Wakefield & Stoneham</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Lynnfield & Peabody</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Danvers & Beverly</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Salem & Swampscott</li>
+              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-red-100">
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Reading & North Reading</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Wakefield & Stoneham</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Lynnfield & Peabody</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Danvers & Beverly</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Salem & Swampscott</li>
               </ul>
-              <Link to="/contact" className="text-xs font-bold text-[#76248a] hover:text-[#0d9488] flex items-center gap-1.5 pt-2">
+              <Link to="/contact" className="text-xs font-bold text-[#b91c1c] hover:text-[#15803d] flex items-center gap-1.5 pt-2">
                 <span>Request North Shore Care</span>
                 <i className="fa-solid fa-arrow-right text-[10px]"></i>
               </Link>
             </div>
 
             {/* Region 4 */}
-            <div className="p-6 rounded-3xl bg-gray-50 border border-gray-100 shadow-sm space-y-4 hover:border-[#76248a]/30 transition-all card-hover-pro">
-              <div className="w-12 h-12 rounded-2xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg shadow-sm">
-                <i className="fa-solid fa-tree text-[#40ddd3]"></i>
+            <div className="p-6 rounded-3xl xmas-snow-card space-y-4 transition-all card-hover-pro">
+              <div className="w-12 h-12 rounded-2xl bg-[#15803d] text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                <i className="fa-solid fa-tree text-[#fef08a]"></i>
               </div>
               <h3 className="text-lg font-black text-gray-900">MetroWest & Central MA</h3>
               <p className="text-xs text-gray-500 font-medium">Route 9 & I-90 Corridor</p>
-              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-gray-200/60">
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Wellesley & Needham</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Natick & Framingham</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Wayland & Sudbury</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Marlborough & Westborough</li>
-                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#0d9488]"></i>Greater Worcester</li>
+              <ul className="text-xs text-gray-700 space-y-2 pt-1 border-t border-red-100">
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Wellesley & Needham</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Natick & Framingham</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Wayland & Sudbury</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Marlborough & Westborough</li>
+                <li className="flex items-center gap-2"><i className="fa-solid fa-check text-xs text-[#15803d]"></i>Greater Worcester</li>
               </ul>
-              <Link to="/contact" className="text-xs font-bold text-[#76248a] hover:text-[#0d9488] flex items-center gap-1.5 pt-2">
+              <Link to="/contact" className="text-xs font-bold text-[#b91c1c] hover:text-[#15803d] flex items-center gap-1.5 pt-2">
                 <span>Request MetroWest Care</span>
                 <i className="fa-solid fa-arrow-right text-[10px]"></i>
               </Link>
@@ -1212,17 +1231,17 @@ const Index = () => {
           </div>
 
           {/* Directory Comparison Banner */}
-          <div className="bg-gradient-to-r from-[#76248a] to-[#561868] text-white p-8 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-            <div className="space-y-1 text-center md:text-left">
-              <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-3 py-0.5 rounded-full text-xs uppercase mb-1">
+          <div className="xmas-red-panel text-white p-8 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+            <div className="space-y-1 text-center md:text-left relative z-10">
+              <div className="inline-flex items-center gap-2 bg-[#fef08a] text-gray-950 font-black px-3 py-0.5 rounded-full text-xs uppercase mb-1">
                 <span>Massachusetts Industry Index</span>
               </div>
               <h3 className="text-2xl font-black text-white">Compare 500 Home Care Agencies Across Massachusetts</h3>
-              <p className="text-white/80 text-sm max-w-2xl">
+              <p className="text-white/90 text-sm max-w-2xl">
                 Compare ratings, care specialties, and service options for licensed agencies across MA in our comprehensive directory.
               </p>
             </div>
-            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-extrabold rounded-2xl h-12 px-6 shrink-0 button-shimmer hover:scale-105 transition-all">
+            <Button asChild size="lg" className="bg-[#15803d] hover:bg-[#166534] border-2 border-[#fde047] text-white font-extrabold rounded-2xl h-12 px-6 shrink-0 button-shimmer hover:scale-105 transition-all relative z-10">
               <Link to="/ma-home-care-directory">Open MA Directory →</Link>
             </Button>
           </div>
@@ -1230,7 +1249,7 @@ const Index = () => {
       </section>
 
       {/* Frequently Asked Questions Section with Interactive Accordion */}
-      <section className="py-16 md:py-24 bg-gray-50/70 border-b border-gray-100">
+      <section className="py-16 md:py-24 bg-white border-b border-red-100">
         <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 tracking-tight">
@@ -1252,20 +1271,20 @@ const Index = () => {
               return (
                 <div
                   key={idx}
-                  className="bg-white rounded-2xl border border-gray-200/80 shadow-xs overflow-hidden transition-all duration-200 hover:border-[#76248a]/30"
+                  className="bg-white rounded-2xl border border-red-100 shadow-xs overflow-hidden transition-all duration-200 hover:border-[#dc2626]/40"
                 >
                   <button
                     type="button"
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
-                    className="w-full p-6 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-[#76248a] transition-colors focus:outline-none"
+                    className="w-full p-6 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-[#b91c1c] transition-colors focus:outline-none"
                   >
                     <span className="text-base sm:text-lg">{faq.question}</span>
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors ${isOpen ? "bg-[#76248a] text-white" : "bg-gray-100 text-gray-600"}`}>
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors ${isOpen ? "bg-[#dc2626] text-white" : "bg-red-50 text-[#b91c1c]"}`}>
                       <i className={`fa-solid ${isOpen ? "fa-minus" : "fa-plus"} text-xs`}></i>
                     </div>
                   </button>
                   {isOpen && (
-                    <div className="px-6 pb-6 pt-1 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-gray-100">
+                    <div className="px-6 pb-6 pt-1 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-red-50">
                       {faq.answer}
                     </div>
                   )}
@@ -1281,13 +1300,13 @@ const Index = () => {
             <div className="inline-flex flex-wrap gap-4 justify-center">
               <a
                 href="tel:+17812269910"
-                className="inline-flex items-center gap-2 text-[#76248a] font-black hover:text-[#0d9488] text-base"
+                className="inline-flex items-center gap-2 text-[#b91c1c] font-black hover:text-[#15803d] text-base"
               >
                 <i className="fa-solid fa-phone"></i>
                 <span>Call +1 781-226-9910</span>
               </a>
               <span className="text-gray-400">•</span>
-              <Link to="/contact" className="text-[#76248a] font-bold hover:underline text-base">
+              <Link to="/contact" className="text-[#b91c1c] font-bold hover:underline text-base">
                 Request Free Care Consultation
               </Link>
             </div>
