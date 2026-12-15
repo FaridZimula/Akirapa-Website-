@@ -24,12 +24,6 @@ const navLinks: NavLinkItem[] = [
     path: "/services",
     subLinks: [
       {
-        name: "Consultancy",
-        path: "/services/consultancy",
-        description: "Expert family guidance & senior care navigation",
-        icon: "fa-solid fa-clipboard-list",
-      },
-      {
         name: "Transportation",
         path: "/services/transportation",
         description: "Safe rides to doctor appointments & local errands",
@@ -125,6 +119,12 @@ const navLinks: NavLinkItem[] = [
         description: "Light housekeeping, fresh linens & tidy living",
         icon: "fa-solid fa-broom",
       },
+      {
+        name: "AkiVault",
+        path: "/akivault",
+        description: "GPS EVV verification & HIPAA live family portal",
+        icon: "fa-solid fa-shield-halved",
+      },
     ],
   },
   {
@@ -167,7 +167,7 @@ const navLinks: NavLinkItem[] = [
   { name: "Blog", path: "/blog" },
   { name: "Careers", path: "/careers" },
   { name: "Contact", path: "/contact" },
-  { name: "AkiVault", path: "/akivault" },
+  { name: "Consultancy", path: "/services/consultancy" },
 ];
 
 const Navbar = () => {
@@ -187,7 +187,8 @@ const Navbar = () => {
     if (targetPath === "/sample-shift-report" && location.pathname === "/shift-report") return true;
     if (targetPath === "/standards" && (location.pathname === "/our-standards" || location.pathname === "/standards")) return true;
     if (targetPath === "/pricing" && (location.pathname === "/pricing-guide" || location.pathname === "/pricing")) return true;
-    if (targetPath === "/services" && location.pathname.startsWith("/services/")) return true;
+    if (targetPath === "/services" && location.pathname.startsWith("/services/") && location.pathname !== "/services/consultancy") return true;
+    if (targetPath === "/akivault" && location.pathname === "/AkiVault.html") return true;
     return false;
   };
 
@@ -422,7 +423,6 @@ const Navbar = () => {
         >
           {navLinks.map((link) => {
             const isActive = isItemActive(link);
-            const isAkiVault = link.name === "AkiVault";
             const hasSubLinks = Boolean(link.subLinks && link.subLinks.length > 0);
             const isCareServices = link.name === "Care Services";
             const isDropdownOpen = openDropdown === link.name;
@@ -572,12 +572,9 @@ const Navbar = () => {
                 className={`px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 ${
                   isActive
                     ? "bg-[#76248a] text-white shadow-sm ring-1 ring-[#fde047] scale-105"
-                    : isAkiVault
-                    ? "bg-[#561868] hover:bg-[#76248a] text-white shadow-xs hover:scale-105 active:scale-95"
                     : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50 hover:scale-105 active:scale-95"
                 }`}
               >
-                {isAkiVault && <i className="fa-solid fa-shield-halved text-xs text-[#40ddd3]"></i>}
                 <span>{link.name}</span>
               </Link>
             );
@@ -605,7 +602,6 @@ const Navbar = () => {
 
             {navLinks.map((link) => {
               const isActive = isItemActive(link);
-              const isAkiVault = link.name === "AkiVault";
               const hasSubLinks = Boolean(link.subLinks && link.subLinks.length > 0);
               const isMenuOpen = Boolean(mobileOpenMenus[link.name]);
 
@@ -680,13 +676,10 @@ const Navbar = () => {
                   className={`px-4 py-3 rounded-xl text-base font-bold transition-all duration-200 flex items-center justify-between ${
                     isActive
                       ? "bg-[#76248a] text-white shadow-sm"
-                      : isAkiVault
-                      ? "bg-[#561868] hover:bg-[#76248a] text-white shadow-sm"
                       : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50"
                   }`}
                 >
                   <span className="flex items-center gap-2">
-                    {isAkiVault && <i className="fa-solid fa-shield-halved text-sm text-[#40ddd3]"></i>}
                     {link.name}
                   </span>
                   {isActive && <i className="fa-solid fa-check text-xs text-[#fef08a]"></i>}
