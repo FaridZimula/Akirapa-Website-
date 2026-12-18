@@ -1,3 +1,4 @@
+const DEFAULT_PLACE_ID = "ChIJqe08fw6f44kR3_ZPBkMwF7g";
 const BUSINESS_QUERY = "Akirapa Home Care Inc. 281 Cambridge Street Burlington MA 01803";
 const BUSINESS_COORDS = { latitude: 42.50289, longitude: -71.19694 };
 
@@ -17,6 +18,7 @@ async function fetchFromPlacesNew(apiKey, placeId) {
       }
     );
     if (!res.ok) {
+      console.error("Places API (New) details error:", res.status, await res.text());
       return { ok: false, rating: null, userRatingCount: null };
     }
     const data = await res.json();
@@ -47,6 +49,7 @@ async function fetchFromPlacesNew(apiKey, placeId) {
   });
 
   if (!res.ok) {
+    console.error("Places API (New) searchText error:", res.status, await res.text());
     return { ok: false, rating: null, userRatingCount: null };
   }
 
@@ -74,6 +77,7 @@ async function fetchFromPlacesLegacy(apiKey, placeId) {
     )}&fields=rating,user_ratings_total&key=${encodeURIComponent(apiKey)}`;
     const res = await fetch(url);
     if (!res.ok) {
+      console.error("Places API (New) details error:", res.status, await res.text());
       return { ok: false, rating: null, userRatingCount: null };
     }
     const data = await res.json();
@@ -97,6 +101,7 @@ async function fetchFromPlacesLegacy(apiKey, placeId) {
   },${BUSINESS_COORDS.longitude}&key=${encodeURIComponent(apiKey)}`;
   const res = await fetch(url);
   if (!res.ok) {
+    console.error("Places API (New) searchText error:", res.status, await res.text());
     return { ok: false, rating: null, userRatingCount: null };
   }
   const data = await res.json();
@@ -122,7 +127,7 @@ export async function fetchGoogleBusinessRating(env) {
     return { rating: null, userRatingCount: null, configured: false };
   }
 
-  const placeId = env.GOOGLE_PLACE_ID?.trim() || undefined;
+  const placeId = env.GOOGLE_PLACE_ID?.trim() || DEFAULT_PLACE_ID;
 
   try {
     const modern = await fetchFromPlacesNew(apiKey, placeId);
