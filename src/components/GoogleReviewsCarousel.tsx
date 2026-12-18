@@ -140,29 +140,29 @@ export const GoogleReviewsCarousel = () => {
   return (
     <section
       aria-label="Verified Google Business Profile Reviews"
-      className="relative overflow-hidden py-5 sm:py-6 bg-gradient-to-br from-[#340944] via-[#561868] to-[#76248a] text-white border-b-2 border-[#fde047]/60"
+      className="relative overflow-hidden py-8 sm:py-10 bg-gradient-to-br from-[#340944] via-[#561868] to-[#76248a] text-white border-b-2 border-[#fde047]/60"
     >
       {/* Exotic Ambient Orbs & Starry Backdrop */}
       <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none" />
-      <div className="absolute -top-16 -left-16 w-64 h-64 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-16 -right-16 w-64 h-64 rounded-full bg-[#fde047]/20 blur-3xl pointer-events-none" />
+      <div className="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-20 -right-20 w-72 h-72 rounded-full bg-[#fde047]/20 blur-3xl pointer-events-none" />
 
       <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 max-w-4xl">
-        {/* Compact Header Row */}
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
-          <div className="flex items-center gap-2.5">
+        {/* Header Row */}
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
+          <div className="space-y-1.5">
             <a
               href={GOOGLE_PROFILE_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 backdrop-blur-md border border-[#fde047]/60 rounded-full px-3 py-1 text-[11px] font-extrabold text-[#fef08a] transition-all"
+              className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-md border border-[#fde047]/60 rounded-full px-3.5 py-1 text-xs font-extrabold text-[#fef08a] transition-all"
             >
               <GoogleGlyph className="w-3.5 h-3.5" />
-              <span>Google Reviews</span>
+              <span>Verified Google Business Profile</span>
               <Sparkles className="w-3 h-3 text-[#40ddd3]" />
             </a>
-            <h2 className="text-base sm:text-lg font-black tracking-tight text-white">
-              Trusted Voices
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] font-black tracking-tight leading-tight text-white">
+              Trusted Voices From Families We Care For
             </h2>
           </div>
 
@@ -171,25 +171,29 @@ export const GoogleReviewsCarousel = () => {
               href={GOOGLE_PROFILE_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-white text-gray-900 border border-[#fde047] rounded-full px-3 py-1 shadow-md hover:scale-[1.03] transition-transform"
+              className="inline-flex items-center gap-2.5 self-start sm:self-auto bg-white text-gray-900 border-2 border-[#fde047] rounded-2xl px-4 py-2 shadow-lg hover:scale-[1.03] transition-transform shrink-0"
             >
-              <GoogleGlyph className="w-3.5 h-3.5" />
-              <span className="text-xs font-black tabular-nums leading-none text-gray-950">
-                {rating.toFixed(1)}
-              </span>
-              <ProportionalStars rating={rating} sizeClass="w-3 h-3" />
-              {userRatingCount !== null && (
-                <span className="text-[11px] font-bold text-gray-500">
-                  ({userRatingCount})
-                </span>
-              )}
+              <GoogleGlyph className="w-4 h-4" />
+              <div className="flex flex-col">
+                <div className="flex items-center gap-1.5">
+                  <span className="text-sm font-black tabular-nums leading-none text-gray-950">
+                    {rating.toFixed(1)}
+                  </span>
+                  <ProportionalStars rating={rating} sizeClass="w-3.5 h-3.5" />
+                </div>
+                {userRatingCount !== null && (
+                  <span className="text-[11px] font-bold text-gray-500 mt-0.5">
+                    {userRatingCount} Google Reviews
+                  </span>
+                )}
+              </div>
             </a>
           )}
         </div>
 
-        {/* Compact Exotic Carousel Card */}
+        {/* Exotic Carousel Card */}
         {isLoading ? (
-          <div className="rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20 p-4 animate-pulse h-28" />
+          <div className="rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20 p-6 animate-pulse h-40" />
         ) : activeReview ? (
           <div
             onMouseEnter={() => setIsHovered(true)}
@@ -199,12 +203,12 @@ export const GoogleReviewsCarousel = () => {
             className="relative"
           >
             {/* Subtle Exotic Depth Halo */}
-            <div className="hidden sm:block absolute -inset-x-2 top-1.5 bottom-0.5 rounded-2xl bg-gradient-to-r from-[#40ddd3]/25 via-fuchsia-400/20 to-[#fde047]/25 blur-sm pointer-events-none" />
+            <div className="hidden sm:block absolute -inset-x-3 top-2.5 bottom-1 rounded-3xl bg-gradient-to-r from-[#40ddd3]/25 via-fuchsia-400/20 to-[#fde047]/25 blur-sm -rotate-[0.5deg] pointer-events-none" />
 
-            <div className="relative rounded-2xl bg-white/95 backdrop-blur-xl text-gray-900 border-2 border-[#fde047] shadow-[0_14px_34px_rgba(17,5,28,0.38)] overflow-hidden">
-              <div className="h-1 w-full bg-gradient-to-r from-[#76248a] via-[#40ddd3] to-[#fde047]" />
+            <div className="relative rounded-2xl bg-white/95 backdrop-blur-xl text-gray-900 border-2 border-[#fde047] shadow-[0_18px_44px_rgba(17,5,28,0.42)] overflow-hidden">
+              <div className="h-1.5 w-full bg-gradient-to-r from-[#76248a] via-[#40ddd3] to-[#fde047]" />
 
-              <div className="px-4 py-3.5 sm:px-6 sm:py-4">
+              <div className="px-5 py-5 sm:px-8 sm:py-6 min-h-[156px] flex flex-col justify-between">
                 <AnimatePresence mode="wait" custom={direction}>
                   <motion.div
                     key={activeReview.id}
@@ -213,12 +217,12 @@ export const GoogleReviewsCarousel = () => {
                     initial="enter"
                     animate="center"
                     exit="exit"
-                    transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-                    className="space-y-2.5"
+                    transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
+                    className="space-y-3.5"
                   >
-                    {/* Top Meta Row: Author + Stars + Read Counter */}
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex items-center gap-2.5 min-w-0">
+                    {/* Top Meta Row: Author + Stars + View Link */}
+                    <div className="flex flex-wrap items-center justify-between gap-2.5">
+                      <div className="flex items-center gap-3 min-w-0">
                         {activeReview.authorPhotoUrl && !failedAvatars[activeReview.id] ? (
                           <img
                             src={activeReview.authorPhotoUrl}
@@ -227,28 +231,34 @@ export const GoogleReviewsCarousel = () => {
                             onError={() =>
                               setFailedAvatars((prev) => ({ ...prev, [activeReview.id]: true }))
                             }
-                            className="w-8 h-8 rounded-full object-cover ring-2 ring-[#fde047] shrink-0"
+                            className="w-10 h-10 rounded-full object-cover ring-2 ring-[#fde047] shadow-sm shrink-0"
                           />
                         ) : (
-                          <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#561868] to-[#8e24aa] text-[#fef08a] font-black text-xs flex items-center justify-center ring-2 ring-[#fde047] shrink-0">
+                          <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#561868] to-[#8e24aa] text-[#fef08a] font-black text-xs flex items-center justify-center ring-2 ring-[#fde047] shadow-sm shrink-0">
                             {getInitials(activeReview.authorName)}
                           </div>
                         )}
 
-                        <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 min-w-0">
-                          <span className="font-black text-gray-950 text-sm truncate">
-                            {activeReview.authorName}
-                          </span>
-                          <span className="text-[11px] font-medium text-gray-500">
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-2">
+                            <span className="font-black text-gray-950 text-sm sm:text-base truncate">
+                              {activeReview.authorName}
+                            </span>
+                            <span className="inline-flex items-center gap-1 text-[10px] font-extrabold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-full">
+                              <GoogleGlyph className="w-2.5 h-2.5" />
+                              Google
+                            </span>
+                          </div>
+                          <p className="text-xs font-medium text-gray-500">
                             {activeReview.relativeTime}
-                          </span>
+                          </p>
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-2.5 shrink-0">
-                        <div className="inline-flex items-center gap-1.5 bg-purple-50 border border-purple-200/80 rounded-full px-2.5 py-0.5">
-                          <ProportionalStars rating={activeReview.rating} sizeClass="w-3 h-3" />
-                          <span className="text-[11px] font-black text-[#561868] tabular-nums">
+                      <div className="flex items-center gap-3 shrink-0">
+                        <div className="inline-flex items-center gap-1.5 bg-purple-50 border border-purple-200/80 rounded-full px-3 py-1">
+                          <ProportionalStars rating={activeReview.rating} sizeClass="w-3.5 h-3.5" />
+                          <span className="text-xs font-black text-[#561868] tabular-nums">
                             {activeReview.rating.toFixed(1)}
                           </span>
                         </div>
@@ -259,19 +269,19 @@ export const GoogleReviewsCarousel = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label={`View ${activeReview.authorName}'s review on Google`}
-                            className="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#76248a] hover:text-[#561868] hover:underline"
+                            className="inline-flex items-center gap-1 text-xs font-extrabold text-[#76248a] hover:text-[#561868] hover:underline"
                           >
-                            <span className="hidden sm:inline">Google</span>
-                            <ExternalLink className="w-3 h-3" />
+                            <span className="hidden sm:inline">View on Google</span>
+                            <ExternalLink className="w-3.5 h-3.5" />
                           </a>
                         )}
                       </div>
                     </div>
 
-                    {/* Compact Quote */}
+                    {/* Quote */}
                     <blockquote
                       title={activeReview.text}
-                      className="text-sm sm:text-[15px] font-semibold text-gray-800 leading-snug line-clamp-3"
+                      className="text-base sm:text-[17px] font-semibold text-gray-800 leading-relaxed line-clamp-4"
                     >
                       “{activeReview.text}”
                     </blockquote>
@@ -281,7 +291,7 @@ export const GoogleReviewsCarousel = () => {
 
               {/* Adaptive Read-Time Progress Track */}
               {reviews.length > 1 && (
-                <div className="h-1 w-full bg-purple-100 overflow-hidden">
+                <div className="h-1.5 w-full bg-purple-100 overflow-hidden">
                   <div
                     className="h-full bg-gradient-to-r from-[#76248a] via-[#40ddd3] to-[#fbbf24] transition-none"
                     style={{ width: `${progress}%` }}
@@ -290,16 +300,16 @@ export const GoogleReviewsCarousel = () => {
               )}
             </div>
 
-            {/* Compact Controls Row */}
-            <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2">
-              <div className="flex items-center gap-1.5">
+            {/* Controls Row */}
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2">
                 {reviews.length > 1 && (
                   <>
                     <button
                       type="button"
                       onClick={handlePrev}
                       aria-label="Previous Google review"
-                      className="w-7 h-7 rounded-full bg-white/15 hover:bg-white text-white hover:text-[#561868] border border-white/30 flex items-center justify-center transition-all"
+                      className="w-8 h-8 rounded-full bg-white/15 hover:bg-white text-white hover:text-[#561868] border border-white/30 flex items-center justify-center transition-all shadow-sm"
                     >
                       <ChevronLeft className="w-4 h-4" />
                     </button>
@@ -307,7 +317,7 @@ export const GoogleReviewsCarousel = () => {
                       type="button"
                       onClick={handleNext}
                       aria-label="Next Google review"
-                      className="w-7 h-7 rounded-full bg-white/15 hover:bg-white text-white hover:text-[#561868] border border-white/30 flex items-center justify-center transition-all"
+                      className="w-8 h-8 rounded-full bg-white/15 hover:bg-white text-white hover:text-[#561868] border border-white/30 flex items-center justify-center transition-all shadow-sm"
                     >
                       <ChevronRight className="w-4 h-4" />
                     </button>
@@ -315,7 +325,7 @@ export const GoogleReviewsCarousel = () => {
                       type="button"
                       onClick={() => setIsPaused((prev) => !prev)}
                       aria-label={isPaused ? "Resume auto-play" : "Pause auto-play"}
-                      className="inline-flex items-center gap-1 px-2.5 h-7 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/30 text-[11px] font-bold transition-all"
+                      className="inline-flex items-center gap-1.5 px-3 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/30 text-xs font-bold transition-all"
                     >
                       {isPaused ? (
                         <>
@@ -343,7 +353,7 @@ export const GoogleReviewsCarousel = () => {
                       aria-label={`Show review by ${rev.authorName}`}
                       className={`h-2 rounded-full transition-all duration-300 ${
                         idx === safeIndex
-                          ? "w-6 bg-[#fde047] shadow-[0_0_8px_rgba(253,224,71,0.8)]"
+                          ? "w-7 bg-[#fde047] shadow-[0_0_8px_rgba(253,224,71,0.8)]"
                           : "w-2 bg-white/35 hover:bg-white/65"
                       }`}
                     />
@@ -355,10 +365,10 @@ export const GoogleReviewsCarousel = () => {
                 href={GOOGLE_WRITE_REVIEW_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 bg-[#fef08a] hover:bg-white text-gray-950 font-black text-[11px] px-3 py-1.5 rounded-full shadow-md border border-white/60 transition-all hover:scale-105"
+                className="inline-flex items-center gap-2 bg-[#fef08a] hover:bg-white text-gray-950 font-black text-xs px-3.5 py-2 rounded-full shadow-md border border-white/60 transition-all hover:scale-105"
               >
                 <GoogleGlyph className="w-3.5 h-3.5" />
-                <span>Leave a Review</span>
+                <span>Leave a Google Review</span>
               </a>
             </div>
           </div>
