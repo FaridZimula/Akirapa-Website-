@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
-import { leaders } from "@/data/leadership";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
 import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
@@ -128,7 +127,118 @@ const Leadership = () => {
         </div>
       </section>
 
+      {/* The Woman Behind Akirapa Home Care - Founder's Story */}
+      <section className="section-padding bg-gradient-to-b from-purple-50/70 via-white to-white border-t border-purple-100">
+        <div className="container-narrow mx-auto max-w-4xl">
+          {/* Header */}
+          <div className="text-center space-y-3 mb-10 sm:mb-12">
+            <div className="inline-flex items-center gap-2 bg-[#76248a]/10 border border-[#76248a]/20 text-[#561868] text-xs font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full">
+              <i className="fa-solid fa-heart text-[#76248a]"></i>
+              <span>Founder's Story</span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black text-gray-900 leading-tight">
+              The Woman Behind Akirapa Home Care
+            </h2>
+            <p className="text-lg sm:text-xl font-bold text-[#76248a]">
+              The Story of Cathy Akirapa – Founder &amp; Entrepreneur
+            </p>
+            <p className="text-base sm:text-lg font-semibold text-gray-600 italic">
+              Turning Determination into Compassionate Care
+            </p>
+          </div>
 
+          {/* Story Content */}
+          <article className="xmas-snow-card rounded-3xl p-6 sm:p-10 md:p-12 space-y-6 text-gray-700 text-base sm:text-[17px] leading-relaxed">
+            <p>
+              Building a business is never easy. Building one in a new country, navigating unfamiliar systems, and overcoming financial and institutional barriers requires something even greater: courage, resilience, and an unwavering belief in one&apos;s vision.
+            </p>
+            <p>
+              For Cathy Akirapa, founder of Akirapa Home Care Inc., that belief became the foundation of a business dedicated to helping individuals live with dignity, independence, and compassionate support.
+            </p>
+            <p>
+              As an African immigrant woman who came to the United States with aspirations of building something meaningful, Cathy understood that success would not come without challenges. Establishing a business in a highly regulated industry meant learning new systems, navigating complex approval processes, understanding operational requirements, and finding ways to compete in an established marketplace.
+            </p>
+            <p>
+              There were moments when the financial demands and administrative obstacles made the journey particularly difficult. Yet, rather than abandon her vision, Cathy remained committed to building an organization that could make a meaningful difference in people&apos;s lives.
+            </p>
+            <p>
+              That commitment gave birth to Akirapa Home Care Inc., a Massachusetts-based, woman-founded home care company established to address an important need: helping older adults and individuals who require assistance remain comfortable, supported, and independent in their own homes.
+            </p>
+            <p>
+              Cathy recognized that behind every individual receiving care is a family with concerns, responsibilities, and hopes for their loved one&apos;s well-being. She wanted Akirapa to be more than a company that provides care services. She envisioned an organization that understands families, values human connections, and treats every client with dignity and respect.
+            </p>
+
+            {/* Three Guiding Principles */}
+            <div className="py-4 space-y-4">
+              <p className="font-bold text-gray-900">
+                Akirapa&apos;s philosophy is built around three guiding principles:
+              </p>
+              <div className="grid md:grid-cols-3 gap-4">
+                <div className="rounded-2xl bg-purple-50/70 border border-[#76248a]/15 p-5 space-y-2">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center shadow-xs">
+                    <i className="fa-solid fa-heart-pulse text-base"></i>
+                  </div>
+                  <h3 className="text-base font-black text-[#561868]">Predictive Care</h3>
+                  <p className="text-sm text-gray-700 leading-relaxed">
+                    Anticipating individual needs and providing thoughtful, proactive support.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-purple-50/70 border border-[#76248a]/15 p-5 space-y-2">
+                  <div className="w-10 h-10 rounded-xl bg-[#561868] text-white flex items-center justify-center shadow-xs">
+                    <i className="fa-solid fa-people-group text-base"></i>
+                  </div>
+                  <h3 className="text-base font-black text-[#561868]">Connected Families</h3>
+                  <p className="text-sm text-gray-700 leading-relaxed">
+                    Strengthening communication, trust, and meaningful connections between clients and their loved ones.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-purple-50/70 border border-[#76248a]/15 p-5 space-y-2">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center shadow-xs">
+                    <i className="fa-solid fa-hands-holding-circle text-base"></i>
+                  </div>
+                  <h3 className="text-base font-black text-[#561868]">Empowered Independence</h3>
+                  <p className="text-sm text-gray-700 leading-relaxed">
+                    Helping individuals maintain their dignity, confidence, and ability to live as independently as possible.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p>
+              One of Cathy&apos;s most significant milestones was successfully navigating the demanding process of obtaining approval to participate in state-supported care programs. This achievement represented more than administrative progress. It was proof that persistence could turn an ambitious vision into a tangible business opportunity.
+            </p>
+            <p>
+              However, Cathy understands that obtaining approval is only the beginning. Building a sustainable home care organization requires financial investment, qualified caregivers, reliable technology, operational infrastructure, and strong community relationships.
+            </p>
+            <p>
+              As a small, woman-founded business, Akirapa continues to face the financial realities of competing in an established industry while building the capacity needed to serve more families.
+            </p>
+            <p>
+              Her vision extends beyond the growth of one company. Cathy wants Akirapa to create employment opportunities, support caregivers, expand access to dependable home care, and demonstrate what immigrant women entrepreneurs can accomplish when determination meets opportunity.
+            </p>
+            <p>
+              She believes that the experience of building a business should not be defined by the barriers encountered along the way, but by the lives that business ultimately touches.
+            </p>
+            <p>
+              For Cathy, Akirapa is more than a business. It is a story of resilience, purpose, and the determination to turn a personal dream into a service that strengthens families and communities.
+            </p>
+            <p>
+              Her journey is still unfolding, but the mission remains clear: to make compassionate care accessible, keep families connected, and empower individuals to live with dignity and independence.
+            </p>
+
+            {/* Closing Tagline */}
+            <div className="pt-4">
+              <div className="xmas-red-panel rounded-2xl px-6 py-5 text-center text-white">
+                <p className="text-sm sm:text-base font-black tracking-wide text-[#fef08a]">
+                  Akirapa Home Care – Predictive Care. Connected Families. Empowered Independence.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
       {/* Free Senior Care Decision Guides & Downloadable Resources */}
       <section className="section-padding xmas-winter-sky border-t border-purple-100 relative overflow-hidden">

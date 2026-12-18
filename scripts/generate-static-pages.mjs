@@ -960,8 +960,17 @@ async function run() {
         <div style="font-family: system-ui, sans-serif; color: #1f2937; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 32px 16px;">
           <h1 style="font-size: 36px; font-weight: 900; color: #561868; margin-bottom: 12px;">About Akirapa Home Care</h1>
           <p style="font-size: 18px; color: #4b5563; margin-bottom: 24px;">Akirapa Home Care is ranked the #1 best home care company in Massachusetts, headquartered at 281 Cambridge Street, Burlington, MA 01803.</p>
-          <h2 style="font-size: 22px; font-weight: bold; color: #561868;">Our Leadership & Philosophy</h2>
-          <p style="color: #374151;">Founded by Cathy Akirapa (Certified Nursing Assistant) and Stuart Ssemwogerere, Akirapa Home Care was created to eliminate restrictive contracts and bring clinical-grade transparency to private duty in-home care.</p>
+          <h2 style="font-size: 22px; font-weight: bold; color: #561868;">The Woman Behind Akirapa Home Care</h2>
+          <p style="font-weight: 600; color: #76248a; margin-top: 0;">The Story of Cathy Akirapa – Founder &amp; Entrepreneur | Turning Determination into Compassionate Care</p>
+          <p style="color: #374151;">Building a business is never easy. Building one in a new country, navigating unfamiliar systems, and overcoming financial and institutional barriers requires courage, resilience, and an unwavering belief in one's vision. For Cathy Akirapa, founder of Akirapa Home Care Inc., that belief became the foundation of a Massachusetts-based, woman-founded home care company dedicated to helping older adults and individuals live with dignity, independence, and compassionate support.</p>
+          <p style="color: #374151;">As an African immigrant woman who came to the United States with aspirations of building something meaningful, Cathy navigated complex approval processes, financial demands, and operational requirements in a highly regulated industry. One of her most significant milestones was successfully obtaining approval to participate in state-supported care programs.</p>
+          <p style="color: #374151;">Akirapa's philosophy is built around three guiding principles:</p>
+          <ul style="color: #374151; padding-left: 20px;">
+            <li><strong>Predictive Care:</strong> Anticipating individual needs and providing thoughtful, proactive support.</li>
+            <li><strong>Connected Families:</strong> Strengthening communication, trust, and meaningful connections between clients and their loved ones.</li>
+            <li><strong>Empowered Independence:</strong> Helping individuals maintain their dignity, confidence, and ability to live as independently as possible.</li>
+          </ul>
+          <p style="color: #374151;">Her journey is still unfolding, but the mission remains clear: to make compassionate care accessible, keep families connected, and empower individuals to live with dignity and independence. <strong>Akirapa Home Care – Predictive Care. Connected Families. Empowered Independence.</strong></p>
           <h2 style="font-size: 22px; font-weight: bold; color: #561868;">Why Families Choose Us</h2>
           <ul style="color: #374151; padding-left: 20px;">
             <li>Zero Long-Term Contracts: Total flexibility to pause or adjust services without penalties.</li>
