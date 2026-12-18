@@ -4,7 +4,7 @@ export async function GET() {
   try {
     const result = await fetchGoogleBusinessRating(process.env);
     const cacheControl = result.configured
-      ? "public, s-maxage=60, stale-while-revalidate=300"
+      ? "public, s-maxage=30, stale-while-revalidate=120"
       : "no-store";
 
     return Response.json(result, {

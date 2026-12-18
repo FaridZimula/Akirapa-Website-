@@ -57,8 +57,8 @@ export function useGoogleBusinessProfile() {
   const { data, isLoading } = useQuery({
     queryKey: ["google-business-profile"],
     queryFn: fetchGoogleBusinessProfile,
-    staleTime: 60 * 1000,
-    refetchInterval: 5 * 60 * 1000,
+    staleTime: 30 * 1000,
+    refetchInterval: 60 * 1000,
     refetchOnWindowFocus: true,
     retry: 1,
   });
