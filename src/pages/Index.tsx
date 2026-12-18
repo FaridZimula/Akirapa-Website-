@@ -11,6 +11,7 @@ import { careServices } from "@/data/careServices";
 import { testimonials } from "@/data/testimonials";
 import { leaders } from "@/data/leadership";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
+import { GoogleReviewsCarousel } from "@/components/GoogleReviewsCarousel";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
@@ -387,6 +388,9 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      {/* Exotic Live Google Business Profile Reviews Carousel */}
+      <GoogleReviewsCarousel />
 
       {/* Put Proof Where Families Look Section */}
       <section className="py-16 bg-white border-b border-red-100">

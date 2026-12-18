@@ -16,7 +16,7 @@ export async function GET() {
   } catch (error) {
     console.error("Unhandled error in /api/google-rating:", error);
     return Response.json(
-      { rating: null, userRatingCount: null, configured: false },
+      { rating: null, userRatingCount: null, configured: false, reviews: [] },
       {
         status: 500,
         headers: {
