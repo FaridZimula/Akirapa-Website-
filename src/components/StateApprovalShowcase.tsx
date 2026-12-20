@@ -29,9 +29,9 @@ const approvedServices = [
 ];
 
 const serviceRegions = [
-  { label: "Middlesex County", note: "Burlington HQ" },
-  { label: "Boston Area", note: "Greater Boston" },
-  { label: "Springfield", note: "Springfield Office" },
+  "Middlesex County",
+  "Boston Area",
+  "Springfield",
 ];
 
 export const StateApprovalShowcase = () => {
@@ -62,105 +62,88 @@ export const StateApprovalShowcase = () => {
     <section
       id="breaking-state-approval"
       aria-labelledby="state-approval-heading"
-      className="relative overflow-hidden border-y-4 border-[#fde047] bg-gradient-to-br from-[#2e0744] via-[#4c1163] to-[#134e5e] text-white"
+      className="relative overflow-hidden border-y-2 border-[#fde047] bg-gradient-to-br from-[#2e0744] via-[#4c1163] to-[#134e5e] text-white"
     >
       {/* Top animated brand ribbon */}
-      <div className="h-1.5 w-full xmas-candy-border" />
+      <div className="h-1 w-full xmas-candy-border" />
 
       {/* Subtle ambient glow accents */}
-      <div className="pointer-events-none absolute -top-24 -left-24 h-80 w-80 rounded-full bg-[#40ddd3]/20 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-24 -right-24 h-96 w-96 rounded-full bg-[#fde047]/15 blur-3xl" />
-      <div className="pointer-events-none absolute inset-0 xmas-snow-dots opacity-30" />
+      <div className="pointer-events-none absolute -top-16 -left-16 h-56 w-56 rounded-full bg-[#40ddd3]/20 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-16 -right-16 h-64 w-64 rounded-full bg-[#fde047]/15 blur-3xl" />
+      <div className="pointer-events-none absolute inset-0 xmas-snow-dots opacity-25" />
 
-      {/* Urgent Breaking News Ticker Bar */}
+      {/* Compact Breaking News Ticker Bar */}
       <div className="relative z-10 border-b border-white/15 bg-[#230435]/85 backdrop-blur-sm">
-        <div className="container-narrow mx-auto flex flex-wrap items-center justify-center sm:justify-between gap-2 px-4 sm:px-6 lg:px-8 py-2.5 text-xs font-extrabold tracking-wide">
-          <div className="flex items-center gap-2.5">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#dc2626] px-3 py-0.5 text-[11px] font-black uppercase tracking-wider text-white shadow-md ring-1 ring-[#fde047]/80">
-              <span className="relative flex h-2 w-2">
+        <div className="container-narrow mx-auto flex flex-wrap items-center justify-center sm:justify-between gap-2 px-4 sm:px-6 lg:px-8 py-1.5 text-[11px] font-extrabold tracking-wide">
+          <div className="flex items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#dc2626] px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-white shadow-sm ring-1 ring-[#fde047]/80">
+              <span className="relative flex h-1.5 w-1.5">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#fef08a] opacity-90" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#fef08a]" />
+                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#fef08a]" />
               </span>
               Breaking News
             </span>
-            <span className="text-[#fef08a] uppercase tracking-wider text-[11px] sm:text-xs">
-              Major State Approval Milestone • Dec 20, 2026
+            <span className="text-[#fef08a] uppercase tracking-wider">
+              Official MassHealth State Approval • Dec 20, 2026
             </span>
           </div>
           <a
             href="tel:+17812269910"
             className="hidden sm:inline-flex items-center gap-1.5 text-[#40ddd3] hover:text-[#fef08a] transition-colors"
           >
-            <Phone className="h-3.5 w-3.5" />
+            <Phone className="h-3 w-3" />
             <span>Accepting Referrals: 781-226-9910</span>
           </a>
         </div>
       </div>
 
-      {/* Main Content Container */}
-      <div className="container-narrow relative z-10 mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
-        {/* Section Heading */}
-        <div className="mx-auto max-w-4xl text-center space-y-4 mb-10 sm:mb-12">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#fde047]/60 bg-[#fde047]/15 px-4 py-1.5 text-xs sm:text-sm font-black uppercase tracking-wider text-[#fef08a] shadow-sm backdrop-blur-sm">
-            <Megaphone className="h-4 w-4 text-[#fde047]" />
-            <span>Official Massachusetts State Provider Announcement</span>
+      {/* Main Compact Content Container */}
+      <div className="container-narrow relative z-10 mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+        {/* Compact Header */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-3 mb-5">
+          <div className="space-y-1.5 text-center lg:text-left">
+            <div className="inline-flex items-center gap-1.5 rounded-full border border-[#fde047]/55 bg-[#fde047]/15 px-3 py-0.5 text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-[#fef08a]">
+              <Megaphone className="h-3.5 w-3.5 text-[#fde047]" />
+              <span>Official Massachusetts State Provider</span>
+            </div>
+            <h2
+              id="state-approval-heading"
+              className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight leading-tight text-white"
+            >
+              Akirapa Home Care Is{" "}
+              <span className="bg-gradient-to-r from-[#fef08a] via-[#fde047] to-[#40ddd3] bg-clip-text text-transparent">
+                Now State Approved!
+              </span>
+            </h2>
+            <p className="text-xs sm:text-sm font-medium text-white/90">
+              Official{" "}
+              <strong className="font-extrabold text-[#fef08a]">
+                MassHealth Home &amp; Community-Based Services (HCBS) Provider
+              </strong>{" "}
+              serving Middlesex County, the Boston Area &amp; Springfield.
+            </p>
           </div>
 
-          <h2
-            id="state-approval-heading"
-            className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-white"
-          >
-            Akirapa Home Care Is{" "}
-            <span className="bg-gradient-to-r from-[#fef08a] via-[#fde047] to-[#40ddd3] bg-clip-text text-transparent">
-              Now State Approved!
-            </span>
-          </h2>
-
-          <p className="mx-auto max-w-3xl text-sm sm:text-lg font-medium text-white/90 leading-relaxed">
-            We are officially approved as a{" "}
-            <strong className="font-extrabold text-[#fef08a]">
-              MassHealth Home &amp; Community-Based Services (HCBS) Provider
-            </strong>
-            . Eligible families across Middlesex County, the Boston Area, and
-            Springfield can now access our trusted, predictive in-home care.
-          </p>
-
           {/* Approved Services Chips */}
-          <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+          <div className="flex flex-wrap items-center justify-center lg:justify-end gap-1.5 shrink-0">
             {approvedServices.map((service) => (
               <span
                 key={service}
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#40ddd3]/45 bg-white/10 px-3.5 py-1 text-xs sm:text-sm font-bold text-white backdrop-blur-sm"
+                className="inline-flex items-center gap-1 rounded-full border border-[#40ddd3]/40 bg-white/10 px-2.5 py-0.5 text-[11px] font-bold text-white backdrop-blur-sm"
               >
-                <BadgeCheck className="h-4 w-4 text-[#40ddd3] shrink-0" />
+                <BadgeCheck className="h-3.5 w-3.5 text-[#40ddd3] shrink-0" />
                 {service}
               </span>
             ))}
           </div>
         </div>
 
-        {/* 2 Featured Front Posts Side-by-Side */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        {/* 2 Compact Horizontal Featured Front Posts Side-by-Side */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-5 items-stretch">
           {/* POST 1: Official State Approval Poster */}
-          <article className="group flex flex-col overflow-hidden rounded-3xl border-2 border-[#fde047]/80 bg-white text-gray-900 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.45)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_28px_70px_-12px_rgba(253,224,71,0.28)]">
-            {/* Top Priority Strip */}
-            <div className="flex items-center justify-between gap-2 bg-gradient-to-r from-[#561868] to-[#76248a] px-4 sm:px-5 py-2.5 text-white">
-              <div className="flex items-center gap-2 min-w-0">
-                <span className="inline-flex items-center gap-1 rounded-full bg-[#fde047] px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-gray-950 shrink-0">
-                  <Sparkles className="h-3 w-3" />
-                  Crucial #1
-                </span>
-                <span className="truncate text-xs font-extrabold uppercase tracking-wider text-white/95">
-                  Official Announcement Poster
-                </span>
-              </div>
-              <span className="shrink-0 text-[11px] font-bold text-[#fef08a]">
-                Dec 20, 2026
-              </span>
-            </div>
-
-            {/* Full Poster Display (uncropped so all text is readable) */}
-            <div className="relative flex aspect-[4/5] w-full items-center justify-center overflow-hidden bg-gradient-to-b from-[#2e0744] via-[#3c0958] to-[#2e0744]">
+          <article className="group flex flex-col sm:flex-row overflow-hidden rounded-2xl border-2 border-[#fde047]/80 bg-white text-gray-900 shadow-xl transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-10px_rgba(253,224,71,0.3)]">
+            {/* Compact Portrait Poster Frame (matches 4:5 poster naturally) */}
+            <div className="relative flex h-56 sm:h-auto sm:w-44 xl:w-48 shrink-0 items-center justify-center overflow-hidden bg-gradient-to-b from-[#2e0744] via-[#3c0958] to-[#2e0744]">
               <button
                 type="button"
                 onClick={() => setIsPosterModalOpen(true)}
@@ -170,90 +153,75 @@ export const StateApprovalShowcase = () => {
                 <img
                   src={POSTER_SRC}
                   alt="Now State Approved! Akirapa Home Care MassHealth Home & Community-Based Services Provider poster"
-                  className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+                  className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </button>
+              <span className="absolute top-2 left-2 inline-flex items-center gap-1 rounded-full bg-[#fde047] px-2 py-0.5 text-[9px] font-black uppercase tracking-wider text-gray-950 shadow">
+                <Sparkles className="h-2.5 w-2.5" />
+                Crucial #1
+              </span>
               <button
                 type="button"
                 onClick={() => setIsPosterModalOpen(true)}
-                className="absolute top-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-gray-950/75 px-3 py-1.5 text-[11px] font-bold text-white backdrop-blur-md transition-all hover:bg-[#fde047] hover:text-gray-950"
+                className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded-full bg-gray-950/80 px-2 py-1 text-[10px] font-bold text-white backdrop-blur-sm transition-colors hover:bg-[#fde047] hover:text-gray-950"
                 aria-label="Zoom poster image"
               >
-                <Expand className="h-3.5 w-3.5" />
-                <span>Full View</span>
+                <Expand className="h-3 w-3" />
+                <span>Zoom</span>
               </button>
             </div>
 
-            {/* Card Copy & Actions */}
-            <div className="flex flex-1 flex-col justify-between p-5 sm:p-6 space-y-4">
-              <div className="space-y-2.5 text-left">
-                <div className="flex flex-wrap items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[#76248a]">
-                  <span className="inline-flex items-center gap-1 rounded-full bg-purple-100 px-2.5 py-0.5">
-                    <ShieldCheck className="h-3.5 w-3.5" />
-                    MassHealth HCBS Approved
+            {/* Compact Card Copy & Actions */}
+            <div className="flex flex-1 flex-col justify-between p-4 space-y-3 text-left min-w-0">
+              <div className="space-y-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-1 text-[10px] font-extrabold uppercase tracking-wider">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-purple-100 px-2 py-0.5 text-[#76248a]">
+                    <ShieldCheck className="h-3 w-3" />
+                    Official Poster
                   </span>
-                  <span className="text-gray-500">4 min read</span>
+                  <span className="text-gray-400">Dec 20, 2026</span>
                 </div>
-                <h3 className="text-xl sm:text-2xl font-black leading-snug text-gray-900 group-hover:text-[#76248a] transition-colors">
+                <h3 className="text-base sm:text-lg font-black leading-snug text-gray-900 group-hover:text-[#76248a] transition-colors">
                   <Link to={POSTER_POST_PATH}>
-                    NOW STATE APPROVED: Official MassHealth Home &amp;
-                    Community-Based Services Provider
+                    NOW STATE APPROVED: Official MassHealth HCBS Provider
                   </Link>
                 </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  Akirapa Home Care is now state approved to deliver{" "}
-                  <strong className="text-gray-800">
-                    Adult Companion, Home Health Aide, Homemaker, and Personal
-                    Care
-                  </strong>{" "}
-                  across Middlesex, the Boston Area, and Springfield.
+                <p className="text-xs text-gray-600 leading-relaxed line-clamp-3">
+                  Authorized to provide Adult Companion, Home Health Aide,
+                  Homemaker, and Personal Care across Middlesex, Boston &amp;
+                  Springfield.
                 </p>
               </div>
 
-              <div className="flex flex-col sm:flex-row gap-2.5 pt-2 border-t border-purple-100">
+              <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-purple-100">
                 <Button
                   asChild
-                  className="flex-1 bg-[#76248a] hover:bg-[#561868] text-white font-extrabold rounded-xl h-11 shadow-md button-shimmer"
+                  size="sm"
+                  className="flex-1 bg-[#76248a] hover:bg-[#561868] text-white font-extrabold rounded-xl h-9 text-xs shadow-sm button-shimmer"
                 >
                   <Link to={POSTER_POST_PATH}>
-                    <span>Read Full Notice</span>
-                    <ArrowRight className="ml-2 h-4 w-4" />
+                    <span>Read Notice</span>
+                    <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
                   </Link>
                 </Button>
                 <Button
                   type="button"
+                  size="sm"
                   variant="outline"
                   onClick={() => setIsPosterModalOpen(true)}
-                  className="border-2 border-[#76248a]/30 text-[#561868] hover:bg-purple-50 font-bold rounded-xl h-11"
+                  className="border-[#76248a]/35 text-[#561868] hover:bg-purple-50 font-bold rounded-xl h-9 text-xs px-3"
                 >
-                  <Expand className="mr-1.5 h-4 w-4" />
-                  View Poster
+                  <Expand className="mr-1 h-3.5 w-3.5" />
+                  Poster
                 </Button>
               </div>
             </div>
           </article>
 
           {/* POST 2: Official State Approval Video Announcement */}
-          <article className="group flex flex-col overflow-hidden rounded-3xl border-2 border-[#40ddd3]/80 bg-white text-gray-900 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.45)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_28px_70px_-12px_rgba(64,221,211,0.28)]">
-            {/* Top Priority Strip */}
-            <div className="flex items-center justify-between gap-2 bg-gradient-to-r from-[#0f525c] via-[#136f7d] to-[#561868] px-4 sm:px-5 py-2.5 text-white">
-              <div className="flex items-center gap-2 min-w-0">
-                <span className="inline-flex items-center gap-1 rounded-full bg-[#40ddd3] px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-gray-950 shrink-0">
-                  <Play className="h-3 w-3 fill-current" />
-                  Crucial #2
-                </span>
-                <span className="truncate text-xs font-extrabold uppercase tracking-wider text-white/95">
-                  Official Video Announcement
-                </span>
-              </div>
-              <span className="inline-flex items-center gap-1 shrink-0 text-[11px] font-bold text-[#fef08a]">
-                <Volume2 className="h-3.5 w-3.5" />
-                0:25
-              </span>
-            </div>
-
-            {/* Vertical Video Stage matching Poster aspect ratio */}
-            <div className="relative flex aspect-[4/5] w-full items-center justify-center overflow-hidden bg-gradient-to-b from-[#230435] via-[#350a4e] to-[#0f3d47]">
+          <article className="group flex flex-col sm:flex-row overflow-hidden rounded-2xl border-2 border-[#40ddd3]/80 bg-white text-gray-900 shadow-xl transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-10px_rgba(64,221,211,0.3)]">
+            {/* Compact Portrait Video Stage */}
+            <div className="relative flex h-56 sm:h-auto sm:w-44 xl:w-48 shrink-0 items-center justify-center overflow-hidden bg-gradient-to-b from-[#230435] via-[#350a4e] to-[#0f3d47]">
               <video
                 ref={videoRef}
                 src={VIDEO_SRC}
@@ -268,67 +236,70 @@ export const StateApprovalShowcase = () => {
                 Your browser does not support HTML5 video playback.
               </video>
 
-              {/* Sleek Play Overlay shown before user starts playback */}
+              <span className="pointer-events-none absolute top-2 left-2 inline-flex items-center gap-1 rounded-full bg-[#40ddd3] px-2 py-0.5 text-[9px] font-black uppercase tracking-wider text-gray-950 shadow z-10">
+                <Play className="h-2.5 w-2.5 fill-current" />
+                Crucial #2
+              </span>
+
               {!isVideoStarted && (
                 <button
                   type="button"
                   onClick={handlePlayVideo}
-                  className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-gradient-to-t from-[#1f0330]/80 via-[#1f0330]/25 to-transparent transition-all hover:bg-[#1f0330]/45 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#40ddd3]"
+                  className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-gradient-to-t from-[#1f0330]/80 via-[#1f0330]/25 to-transparent transition-all hover:bg-[#1f0330]/45 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#40ddd3]"
                   aria-label="Play Akirapa State Approval announcement video"
                 >
-                  <span className="flex h-20 w-20 items-center justify-center rounded-full bg-[#fde047] text-[#3b0764] shadow-[0_0_0_8px_rgba(253,224,71,0.28),0_12px_32px_rgba(0,0,0,0.5)] transition-transform duration-300 group-hover:scale-110">
-                    <Play className="h-9 w-9 translate-x-0.5 fill-current" />
+                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#fde047] text-[#3b0764] shadow-[0_0_0_5px_rgba(253,224,71,0.28),0_8px_20px_rgba(0,0,0,0.45)] transition-transform duration-300 group-hover:scale-110">
+                    <Play className="h-5 w-5 translate-x-0.5 fill-current" />
                   </span>
-                  <span className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-gray-950/75 px-4 py-1.5 text-xs font-black uppercase tracking-wider text-white backdrop-blur-md">
-                    <Volume2 className="h-3.5 w-3.5 text-[#40ddd3]" />
-                    Watch Official Announcement (0:25)
+                  <span className="inline-flex items-center gap-1 rounded-full border border-white/25 bg-gray-950/75 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-white backdrop-blur-sm">
+                    <Volume2 className="h-3 w-3 text-[#40ddd3]" />
+                    0:25 Video
                   </span>
                 </button>
               )}
             </div>
 
-            {/* Card Copy & Actions */}
-            <div className="flex flex-1 flex-col justify-between p-5 sm:p-6 space-y-4">
-              <div className="space-y-2.5 text-left">
-                <div className="flex flex-wrap items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[#0f6d75]">
-                  <span className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-0.5">
-                    <Megaphone className="h-3.5 w-3.5" />
-                    Watch Now • Sound On
+            {/* Compact Card Copy & Actions */}
+            <div className="flex flex-1 flex-col justify-between p-4 space-y-3 text-left min-w-0">
+              <div className="space-y-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-1 text-[10px] font-extrabold uppercase tracking-wider">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2 py-0.5 text-[#0f6d75]">
+                    <Megaphone className="h-3 w-3" />
+                    Video Announcement
                   </span>
-                  <span className="text-gray-500">25 sec spotlight</span>
+                  <span className="text-gray-400">0:25 watch</span>
                 </div>
-                <h3 className="text-xl sm:text-2xl font-black leading-snug text-gray-900 group-hover:text-[#0f6d75] transition-colors">
+                <h3 className="text-base sm:text-lg font-black leading-snug text-gray-900 group-hover:text-[#0f6d75] transition-colors">
                   <Link to={VIDEO_POST_PATH}>
                     WATCH: Big News — Akirapa Home Care Is Now State Approved!
                   </Link>
                 </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  Hear the official announcement covering our new MassHealth
-                  HCBS approval and offices in{" "}
-                  <strong className="text-gray-800">
-                    Burlington &amp; Springfield
-                  </strong>
-                  . Predictive Care. Connected Families. Empowered Independence.
+                <p className="text-xs text-gray-600 leading-relaxed line-clamp-3">
+                  Watch the announcement from our Burlington &amp; Springfield
+                  offices. Predictive Care. Connected Families. Empowered
+                  Independence.
                 </p>
               </div>
 
-              <div className="flex flex-col sm:flex-row gap-2.5 pt-2 border-t border-teal-100">
+              <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-teal-100">
                 <Button
                   type="button"
+                  size="sm"
                   onClick={handlePlayVideo}
-                  className="flex-1 bg-gradient-to-r from-[#0f6d75] to-[#561868] hover:from-[#0c575d] hover:to-[#431251] text-white font-extrabold rounded-xl h-11 shadow-md button-shimmer"
+                  className="flex-1 bg-gradient-to-r from-[#0f6d75] to-[#561868] hover:from-[#0c575d] hover:to-[#431251] text-white font-extrabold rounded-xl h-9 text-xs shadow-sm button-shimmer"
                 >
-                  <Play className="mr-2 h-4 w-4 fill-current" />
-                  <span>{isVideoStarted ? "Replay / Focus Video" : "Play Video Now"}</span>
+                  <Play className="mr-1.5 h-3.5 w-3.5 fill-current" />
+                  <span>{isVideoStarted ? "Replay" : "Play Video"}</span>
                 </Button>
                 <Button
                   asChild
+                  size="sm"
                   variant="outline"
-                  className="border-2 border-[#0f6d75]/35 text-[#0f525c] hover:bg-teal-50 font-bold rounded-xl h-11"
+                  className="border-[#0f6d75]/35 text-[#0f525c] hover:bg-teal-50 font-bold rounded-xl h-9 text-xs px-3"
                 >
                   <Link to={VIDEO_POST_PATH}>
-                    Read Story
-                    <ArrowRight className="ml-1.5 h-4 w-4" />
+                    Story
+                    <ArrowRight className="ml-1 h-3.5 w-3.5" />
                   </Link>
                 </Button>
               </div>
@@ -336,63 +307,47 @@ export const StateApprovalShowcase = () => {
           </article>
         </div>
 
-        {/* Crucial Regional & Call-To-Action Strip */}
-        <div className="mt-8 sm:mt-10 rounded-3xl border border-[#fde047]/45 bg-white/10 p-5 sm:p-6 backdrop-blur-md shadow-xl">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-5">
-            {/* Service Regions */}
-            <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 text-center sm:text-left">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#fde047] text-[#3b0764] shadow-md">
-                <MapPin className="h-6 w-6" />
-              </div>
-              <div className="space-y-1.5">
-                <p className="text-xs font-black uppercase tracking-wider text-[#fef08a]">
-                  Now Accepting MassHealth &amp; Private-Duty Referrals
-                </p>
-                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                  {serviceRegions.map((region) => (
-                    <span
-                      key={region.label}
-                      className="inline-flex items-center gap-1.5 rounded-lg bg-[#230435]/60 px-2.5 py-1 text-xs font-bold text-white border border-white/15"
-                    >
-                      <span>{region.label}</span>
-                      <span className="text-[#40ddd3] font-semibold">
-                        · {region.note}
-                      </span>
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            {/* CTAs */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto shrink-0">
-              <a
-                href="tel:+17812269910"
-                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#fde047] hover:bg-[#fef08a] px-6 py-3.5 text-sm sm:text-base font-black text-gray-950 shadow-lg transition-all hover:scale-105 active:scale-95 button-shimmer"
+        {/* Compact Bottom Regional & Referral Strip */}
+        <div className="mt-4 rounded-2xl border border-[#fde047]/40 bg-white/10 px-4 py-2.5 backdrop-blur-md flex flex-col md:flex-row items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-bold text-white">
+            <span className="inline-flex items-center gap-1.5 text-[#fef08a] font-black uppercase tracking-wider text-[11px]">
+              <MapPin className="h-3.5 w-3.5" />
+              Now Serving:
+            </span>
+            {serviceRegions.map((region) => (
+              <span
+                key={region}
+                className="rounded-md bg-[#230435]/60 px-2 py-0.5 text-[11px] border border-white/15"
               >
-                <Phone className="h-4 w-4 text-[#561868]" />
-                <span>Call 781-226-9910</span>
-              </a>
-              <Button
-                asChild
-                variant="outline"
-                className="rounded-2xl border-2 border-[#40ddd3] bg-white/10 text-white hover:bg-[#40ddd3] hover:text-gray-950 font-extrabold h-auto py-3.5 px-5 transition-all"
-              >
-                <Link to="/contact">
-                  <span>Request Eligibility Check</span>
-                  <ArrowRight className="ml-1.5 h-4 w-4" />
-                </Link>
-              </Button>
-            </div>
+                {region}
+              </span>
+            ))}
+            <span className="hidden xl:inline text-[11px] text-white/75 font-medium">
+              • Offices in Burlington &amp; Springfield
+            </span>
           </div>
 
-          <div className="mt-4 flex items-center justify-center border-t border-white/15 pt-3">
+          <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
+            <a
+              href="tel:+17812269910"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#fde047] hover:bg-[#fef08a] px-4 py-1.5 text-xs font-black text-gray-950 shadow-md transition-all hover:scale-105"
+            >
+              <Phone className="h-3.5 w-3.5 text-[#561868]" />
+              <span>Call 781-226-9910</span>
+            </a>
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-1 rounded-xl border border-[#40ddd3]/70 bg-white/10 hover:bg-[#40ddd3] hover:text-gray-950 px-3.5 py-1.5 text-xs font-extrabold text-white transition-all"
+            >
+              <span>Eligibility Check</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
             <Link
               to="/blog"
-              className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#fef08a] hover:text-[#40ddd3] transition-colors"
+              className="inline-flex items-center gap-1 text-[11px] font-bold text-[#fef08a] hover:text-[#40ddd3] px-1.5 transition-colors"
             >
-              <span>Explore All Official Updates &amp; Senior Care Blog Posts</span>
-              <ArrowRight className="h-3.5 w-3.5" />
+              <span>All Posts</span>
+              <ArrowRight className="h-3 w-3" />
             </Link>
           </div>
         </div>
