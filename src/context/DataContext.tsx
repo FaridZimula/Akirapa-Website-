@@ -261,6 +261,8 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
                             ...p,
                             image: match.image,
                             videoEmbed: match.videoEmbed || p.videoEmbed,
+                            videoUrl: match.videoUrl || p.videoUrl,
+                            isBreaking: match.isBreaking ?? p.isBreaking,
                             facebookUrl: match.facebookUrl || p.facebookUrl,
                             facebookPostId: match.facebookPostId || p.facebookPostId,
                         };

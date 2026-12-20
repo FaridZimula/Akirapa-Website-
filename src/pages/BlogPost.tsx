@@ -216,6 +216,15 @@ const BlogPostPage = () => {
             <span>›</span>
             <span className="text-white/95">{post.category}</span>
           </div>
+          {post.isBreaking && (
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#dc2626] px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-md ring-2 ring-[#fde047]/80">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fef08a] opacity-90" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#fef08a]" />
+              </span>
+              <span>Breaking News • Official State Approval</span>
+            </div>
+          )}
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight max-w-3xl">
             {post.title}
           </h1>
@@ -252,14 +261,40 @@ const BlogPostPage = () => {
             {/* Main Content */}
             <article className="lg:col-span-8">
               <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 md:p-12 space-y-6">
-                {/* Featured Image */}
-                <div className="rounded-2xl overflow-hidden h-52 sm:h-80 md:h-96 w-full shadow-md">
-                  <img
-                    src={post.image}
-                    alt={post.title}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+                {/* Featured Image or Local Video */}
+                {post.videoUrl ? (
+                  <div className="rounded-2xl overflow-hidden bg-gradient-to-b from-[#230435] via-[#350a4e] to-[#0f3d47] w-full shadow-xl border-2 border-[#40ddd3]/50 flex items-center justify-center">
+                    <video
+                      src={post.videoUrl}
+                      poster={post.image}
+                      controls
+                      playsInline
+                      preload="metadata"
+                      className="max-h-[620px] w-full object-contain"
+                      aria-label={post.title}
+                    >
+                      Your browser does not support HTML5 video playback.
+                    </video>
+                  </div>
+                ) : (
+                  <div
+                    className={`rounded-2xl overflow-hidden w-full shadow-md ${
+                      post.isBreaking
+                        ? "bg-[#2e0744] border-2 border-[#fde047]/60 flex items-center justify-center max-h-[680px]"
+                        : "h-52 sm:h-80 md:h-96"
+                    }`}
+                  >
+                    <img
+                      src={post.image}
+                      alt={post.title}
+                      className={`w-full ${
+                        post.isBreaking
+                          ? "max-h-[680px] object-contain"
+                          : "h-full object-cover"
+                      }`}
+                    />
+                  </div>
+                )}
 
                 {/* Excerpt highlight */}
                 <p className="font-semibold text-lg text-gray-900 text-left border-l-4 border-[#76248a] pl-4 py-1 bg-purple-50/70 rounded-r-xl">

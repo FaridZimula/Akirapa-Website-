@@ -12,6 +12,7 @@ import { testimonials } from "@/data/testimonials";
 import { leaders } from "@/data/leadership";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
 import { GoogleReviewsCarousel } from "@/components/GoogleReviewsCarousel";
+import { StateApprovalShowcase } from "@/components/StateApprovalShowcase";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
@@ -351,10 +352,13 @@ const Index = () => {
         </div>
       </section>
 
+      {/* BREAKING NEWS: State Approved MassHealth Provider — First Front Posts Immediately After Hero */}
+      <StateApprovalShowcase />
+
       {/* High Impact Helpline Callout Banner */}
-      <section className="xmas-winter-sky pt-6 pb-4">
+      <section className="xmas-winter-sky pt-10 pb-4">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-6 -mt-8 sm:-mt-14 lg:-mt-16 relative z-20 card-hover-pro card-shine group overflow-hidden">
+          <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-6 relative z-20 card-hover-pro card-shine group overflow-hidden">
             <div className="absolute top-0 inset-x-0 h-1.5 xmas-candy-border" />
             <HollySprigIcon className="w-10 h-8 absolute top-3 right-4 opacity-80 hidden sm:block" />
             <div className="flex items-center gap-3 sm:gap-4 text-center sm:text-left flex-col sm:flex-row">

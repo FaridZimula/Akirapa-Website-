@@ -12,6 +12,7 @@ import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllus
 
 const TOPICS = [
   { id: "all", label: "All Topics", icon: "fa-newspaper" },
+  { id: "Official Announcement", label: "Official Announcement", icon: "fa-bullhorn" },
   { id: "Senior Transportation", label: "Senior Transportation", icon: "fa-car-side" },
   { id: "Care Advisory & Planning", label: "Care Advisory & Planning", icon: "fa-clipboard-user" },
   { id: "Caregiver Support", label: "Caregiver Support", icon: "fa-heart-pulse" },
@@ -410,15 +411,34 @@ const Blog = () => {
                   className="xmas-snow-card rounded-3xl overflow-hidden flex flex-col justify-between picture-card-pro group"
                 >
                   <div>
-                    <Link to={`/blog/${post.slug}`} className="block h-52 overflow-hidden relative picture-glaze">
+                    <Link
+                      to={`/blog/${post.slug}`}
+                      className={`block h-52 overflow-hidden relative picture-glaze ${
+                        post.isBreaking ? "bg-[#2e0744]" : ""
+                      }`}
+                    >
                       <img
                         src={post.image}
                         alt={post.title}
-                        className="w-full h-full object-cover img-zoom-hover group-hover:scale-110 transition-transform duration-700"
+                        className={`w-full h-full img-zoom-hover group-hover:scale-105 transition-transform duration-700 ${
+                          post.isBreaking ? "object-contain" : "object-cover"
+                        }`}
                       />
-                      <span className="absolute top-3 left-3 floating-photo-badge text-[#76248a] text-[10px] font-extrabold uppercase px-3 py-1 rounded-full shadow-sm z-10 border border-purple-100">
-                        {post.category}
+                      <span
+                        className={`absolute top-3 left-3 text-[10px] font-extrabold uppercase px-3 py-1 rounded-full shadow-sm z-10 ${
+                          post.isBreaking
+                            ? "bg-[#dc2626] text-white border border-[#fde047]"
+                            : "floating-photo-badge text-[#76248a] border border-purple-100"
+                        }`}
+                      >
+                        {post.isBreaking ? "Breaking News" : post.category}
                       </span>
+                      {post.videoUrl && (
+                        <span className="absolute top-3 right-3 inline-flex items-center gap-1 bg-gray-950/80 text-[#fef08a] text-[10px] font-black uppercase px-2.5 py-1 rounded-full border border-[#40ddd3]/50 z-10">
+                          <i className="fa-solid fa-play text-[9px]" />
+                          Video
+                        </span>
+                      )}
                       <div className="absolute inset-0 bg-gradient-to-t from-[#76248a]/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                     </Link>
                     <div className="p-6 space-y-3">

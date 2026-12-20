@@ -15,10 +15,95 @@ export interface BlogPost {
   facebookPostId?: string;
   facebookUrl?: string;
   videoEmbed?: string;
+  videoUrl?: string;
+  isBreaking?: boolean;
   created_at?: string;
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    id: "post-state-approved-masshealth-provider",
+    slug: "now-state-approved-masshealth-hcbs-provider",
+    title: "NOW STATE APPROVED: Akirapa Home Care Is an Official MassHealth HCBS Provider",
+    excerpt: "Breaking News: Akirapa Home Care is now officially state approved as a MassHealth Home & Community-Based Services (HCBS) provider—delivering Adult Companion, Home Health Aide, Homemaker, and Personal Care across Middlesex County, the Boston Area, and Springfield.",
+    content: `**Official Breaking Announcement:** Akirapa Home Care is proud to announce that we are now officially **State Approved as a MassHealth Home & Community-Based Services (HCBS) Provider** in Massachusetts.
+
+This landmark milestone expands access to our trusted, predictive home care model—allowing eligible MassHealth members and their families to receive compassionate, state-covered in-home support while continuing to live safely and independently at home.
+
+## Approved MassHealth HCBS Services Now Available
+
+Through our new state provider approval, Akirapa Home Care is authorized to deliver four essential community-based care programs tailored to each individual's care plan:
+
+1. **Adult Companion Care**: Meaningful social engagement, safety supervision, cognitive stimulation, mealtime companionship, and community outing support to prevent isolation and promote emotional well-being.
+2. **Home Health Aide (HHA) Services**: Hands-on clinical support from trained, background-checked aides assisting with daily wellness monitoring, mobility assistance, vital observation, and recovery routines.
+3. **Homemaker Services**: Practical household assistance including light housekeeping, laundry, linen changes, kitchen sanitization, grocery errands, and nutritious meal preparation to keep the home safe and comfortable.
+4. **Personal Care Assistance**: Dignified, individualized help with Activities of Daily Living (ADLs) such as bathing, grooming, dressing, toileting, hygiene care, and safe transfers.
+
+## Expanded Regional Coverage & Offices
+
+We are actively accepting new MassHealth HCBS referrals and private-duty families across three major Massachusetts service regions:
+
+- **Middlesex County**: Burlington, Lexington, Bedford, Woburn, Winchester, Billerica, Concord, Arlington, Waltham, Newton, and neighboring towns.
+- **Greater Boston Area**: Boston, Cambridge, Brookline, Somerville, Medford, Malden, Melrose, Belmont, and Watertown.
+- **Springfield & Western MA**: Expanding our commitment to safe, connected home care directly to families in Springfield and surrounding communities.
+
+Our team operates from dedicated offices in **Burlington & Springfield, Massachusetts**, ensuring responsive local care coordination wherever your family calls home.
+
+## Why Families Choose Akirapa Home Care
+
+- **Predictive Care**: Proactive shift monitoring that spots subtle changes in mobility, hydration, mood, or health early—before crises lead to ER visits.
+- **Connected Families**: Transparent communication and AkiVault Electronic Visit Verification (EVV) keep loved ones informed in real time.
+- **Empowered Independence**: Individualized care plans designed to honor dignity, preserve routines, and help seniors and adults thrive at home.
+
+## How to Get Started Today
+
+If you or a loved one are enrolled in MassHealth (or exploring Home & Community-Based Services eligibility), our care coordinators are ready to help you navigate next steps quickly.
+
+Call **781-226-9910** today to speak directly with our team, verify eligibility, and schedule a personalized care consultation.`,
+    date: "December 20, 2026",
+    author: "Akirapa Home Care Leadership",
+    category: "Official Announcement",
+    readTime: "4 min read",
+    image: "/Blog Posters/IMG-20261220-WA0011.jpg",
+    initialViews: 1420,
+    status: "published",
+    source: "manual",
+    isBreaking: true
+  },
+  {
+    id: "post-state-approved-video-announcement",
+    slug: "watch-akirapa-home-care-now-state-approved-masshealth-provider",
+    title: "WATCH: Big News — Akirapa Home Care Is Now State Approved!",
+    excerpt: "Watch our official announcement video celebrating Akirapa Home Care's approval as a Massachusetts MassHealth Home & Community-Based Services provider serving Middlesex County, the Boston Area, and Springfield.",
+    content: `**Big news from Akirapa Home Care!** Watch our official video announcement as we celebrate becoming an **approved Massachusetts State Provider** for **MassHealth Home & Community-Based Services (HCBS)**.
+
+## Official Video Announcement Highlights
+
+1. **Now State Approved**: Akirapa Home Care has earned official Massachusetts state approval as a MassHealth provider for Home & Community-Based Services.
+2. **Approved Care Programs**: We are approved to provide **Adult Companion**, **Home Health Aide**, **Homemaker**, and **Personal Care** services.
+3. **Now Serving Three Key Regions**: Supporting individuals and families across **Middlesex County**, the **Boston Area**, and **Springfield**.
+4. **Local Offices in Burlington & Springfield**: Accessible local care coordinators ready to assist families with referrals, assessments, and onboarding.
+
+## Our Promise to Massachusetts Families
+
+**Predictive Care. Connected Families. Empowered Independence.**
+
+Whether you are a family member seeking trusted support for a loved one, a case manager, or a hospital discharge planner looking for a reliable MassHealth HCBS partner, our team is ready to serve.
+
+## Speak With Our Care Team
+
+Call **781-226-9910** today to learn more about our approved MassHealth services and get care started without delay.`,
+    date: "December 20, 2026",
+    author: "Akirapa Home Care Leadership",
+    category: "Official Announcement",
+    readTime: "2 min watch",
+    image: "/Blog Posters/IMG-20261220-WA0011.jpg",
+    videoUrl: "/Blog Posters/VID-20261220-WA0010.mp4",
+    initialViews: 1685,
+    status: "published",
+    source: "manual",
+    isBreaking: true
+  },
   {
     id: "post-transportation",
     slug: "vital-role-of-assisted-senior-transportation",
