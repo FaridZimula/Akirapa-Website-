@@ -962,6 +962,10 @@ async function run() {
           <p style="font-size: 18px; color: #4b5563; margin-bottom: 24px;">Akirapa Home Care is ranked the #1 best home care company in Massachusetts, headquartered at 281 Cambridge Street, Burlington, MA 01803.</p>
           <h2 style="font-size: 22px; font-weight: bold; color: #561868;">The Woman Behind Akirapa Home Care</h2>
           <p style="font-weight: 600; color: #76248a; margin-top: 0;">The Story of Cathy Akirapa – Founder &amp; Entrepreneur | Turning Determination into Compassionate Care</p>
+          <figure style="margin: 20px 0; max-width: 480px;">
+            <img src="/Blog%20Posters/WhatsApp%20Image%202026-12-21%20at%2012.36.11%20AM%20(1).jpeg" alt="Cathy Akirapa, Founder &amp; Entrepreneur of Akirapa Home Care Inc." style="width: 100%; height: auto; border-radius: 16px; border: 3px solid #76248a; display: block; object-fit: cover; object-position: top;" />
+            <figcaption style="font-size: 13px; color: #561868; font-weight: 600; margin-top: 8px;">Cathy Akirapa – Founder &amp; Entrepreneur, Akirapa Home Care Inc.</figcaption>
+          </figure>
           <p style="color: #374151;">Building a business is never easy. Building one in a new country, navigating unfamiliar systems, and overcoming financial and institutional barriers requires courage, resilience, and an unwavering belief in one's vision. For Cathy Akirapa, founder of Akirapa Home Care Inc., that belief became the foundation of a Massachusetts-based, woman-founded home care company dedicated to helping older adults and individuals live with dignity, independence, and compassionate support.</p>
           <p style="color: #374151;">As an African immigrant woman who came to the United States with aspirations of building something meaningful, Cathy navigated complex approval processes, financial demands, and operational requirements in a highly regulated industry. One of her most significant milestones was successfully obtaining approval to participate in state-supported care programs.</p>
           <p style="color: #374151;">Akirapa's philosophy is built around three guiding principles:</p>

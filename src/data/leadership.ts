@@ -46,7 +46,7 @@ For Cathy, Akirapa is more than a business. It is a story of resilience, purpose
 Her journey is still unfolding, but the mission remains clear: to make compassionate care accessible, keep families connected, and empower individuals to live with dignity and independence.
 
 Akirapa Home Care – Predictive Care. Connected Families. Empowered Independence.`,
-        image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600",
+        image: "/Blog Posters/WhatsApp Image 2026-12-21 at 12.36.11 AM (1).jpeg",
         email: "info@akirapahomecareus.com"
     },
     {

@@ -1,4 +1,6 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { Expand, X } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
@@ -7,7 +9,19 @@ import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandSt
 import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 import { ChristmasTreeGiftIllustration } from "@/components/christmas/ChristmasTreeGiftIllustration";
 
+const CATHY_PORTRAIT_SRC = "/Blog Posters/WhatsApp Image 2026-12-21 at 12.36.11 AM (1).jpeg";
+
 const Leadership = () => {
+  const [isPortraitOpen, setIsPortraitOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isPortraitOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsPortraitOpen(false);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isPortraitOpen]);
 
   return (
     <Layout>
@@ -15,6 +29,7 @@ const Leadership = () => {
         title="About Us & Leadership | #1 Best Home Care Company in Massachusetts | Akirapa"
         description="Learn about Akirapa Home Care, ranked the #1 best home care company in Massachusetts. Founded by Cathy Akirapa (CNA) and Stuart Ssemwogerere in Burlington, MA. Zero contracts, GPS-verified EVV, and 24/7 care."
         keywords="about Akirapa Home Care, best home care company Massachusetts, Burlington MA senior care agency, Cathy Akirapa, home care leaders Massachusetts, trusted home health Burlington MA"
+        image={encodeURI(CATHY_PORTRAIT_SRC)}
         path="/about"
         breadcrumbs={[
           { name: "Home", path: "/" },
@@ -128,8 +143,8 @@ const Leadership = () => {
       </section>
 
       {/* The Woman Behind Akirapa Home Care - Founder's Story */}
-      <section className="section-padding bg-gradient-to-b from-purple-50/70 via-white to-white border-t border-purple-100">
-        <div className="container-narrow mx-auto max-w-4xl">
+      <section id="founders-story" className="section-padding bg-gradient-to-b from-purple-50/70 via-white to-white border-t border-purple-100">
+        <div className="container-narrow mx-auto max-w-5xl">
           {/* Header */}
           <div className="text-center space-y-3 mb-10 sm:mb-12">
             <div className="inline-flex items-center gap-2 bg-[#76248a]/10 border border-[#76248a]/20 text-[#561868] text-xs font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full">
@@ -149,15 +164,63 @@ const Leadership = () => {
 
           {/* Story Content */}
           <article className="xmas-snow-card rounded-3xl p-6 sm:p-10 md:p-12 space-y-6 text-gray-700 text-base sm:text-[17px] leading-relaxed">
-            <p>
-              Building a business is never easy. Building one in a new country, navigating unfamiliar systems, and overcoming financial and institutional barriers requires something even greater: courage, resilience, and an unwavering belief in one&apos;s vision.
-            </p>
-            <p>
-              For Cathy Akirapa, founder of Akirapa Home Care Inc., that belief became the foundation of a business dedicated to helping individuals live with dignity, independence, and compassionate support.
-            </p>
-            <p>
-              As an African immigrant woman who came to the United States with aspirations of building something meaningful, Cathy understood that success would not come without challenges. Establishing a business in a highly regulated industry meant learning new systems, navigating complex approval processes, understanding operational requirements, and finding ways to compete in an established marketplace.
-            </p>
+            {/* Editorial Split Opening: Portrait + Lead Narrative */}
+            <div className="grid lg:grid-cols-12 gap-7 lg:gap-10 items-center pb-2">
+              {/* Cathy Akirapa Portrait Frame */}
+              <figure className="lg:col-span-6 w-full max-w-md mx-auto lg:max-w-none">
+                <div className="p-[3px] rounded-2xl bg-gradient-to-br from-[#76248a] via-[#d4af37]/75 to-[#40ddd3] shadow-[0_20px_48px_-14px_rgba(86,24,104,0.3)]">
+                  <div className="overflow-hidden rounded-[13px] bg-white">
+                    <button
+                      type="button"
+                      onClick={() => setIsPortraitOpen(true)}
+                      className="group relative block w-full cursor-zoom-in focus:outline-none focus-visible:ring-2 focus-visible:ring-[#76248a] focus-visible:ring-inset"
+                      aria-label="View full-size portrait of Cathy Akirapa, Founder of Akirapa Home Care Inc."
+                    >
+                      <img
+                        src={CATHY_PORTRAIT_SRC}
+                        alt="Cathy Akirapa, Founder & Entrepreneur of Akirapa Home Care Inc., standing beside the Akirapa Home Care signage and podium"
+                        className="block w-full h-auto aspect-[1312/1199] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                      />
+                    </button>
+                    <figcaption className="flex items-center justify-between gap-3 bg-gradient-to-r from-[#561868] via-[#76248a] to-[#561868] px-4 py-2.5 text-white">
+                      <div className="min-w-0">
+                        <p className="text-sm font-black tracking-wide leading-tight truncate">
+                          Cathy Akirapa
+                        </p>
+                        <p className="text-[11px] font-semibold text-[#fef08a] leading-tight truncate">
+                          Founder &amp; Entrepreneur · Akirapa Home Care Inc.
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => setIsPortraitOpen(true)}
+                        className="inline-flex shrink-0 items-center gap-1 rounded-full border border-white/30 bg-white/15 px-2.5 py-1 text-[11px] font-bold text-white transition-colors hover:bg-white hover:text-[#561868]"
+                        aria-label="Expand portrait of Cathy Akirapa"
+                      >
+                        <Expand className="h-3 w-3" />
+                        <span>View</span>
+                      </button>
+                    </figcaption>
+                  </div>
+                </div>
+              </figure>
+
+              {/* Opening Story Paragraphs */}
+              <div className="lg:col-span-6 space-y-4">
+                <p className="text-gray-900 font-medium text-base sm:text-[18px] leading-relaxed">
+                  Building a business is never easy. Building one in a new country, navigating unfamiliar systems, and overcoming financial and institutional barriers requires something even greater: courage, resilience, and an unwavering belief in one&apos;s vision.
+                </p>
+                <p>
+                  For Cathy Akirapa, founder of Akirapa Home Care Inc., that belief became the foundation of a business dedicated to helping individuals live with dignity, independence, and compassionate support.
+                </p>
+                <p>
+                  As an African immigrant woman who came to the United States with aspirations of building something meaningful, Cathy understood that success would not come without challenges. Establishing a business in a highly regulated industry meant learning new systems, navigating complex approval processes, understanding operational requirements, and finding ways to compete in an established marketplace.
+                </p>
+              </div>
+            </div>
+
+            <div className="border-t border-purple-100" />
+
             <p>
               There were moments when the financial demands and administrative obstacles made the journey particularly difficult. Yet, rather than abandon her vision, Cathy remained committed to building an organization that could make a meaningful difference in people&apos;s lives.
             </p>
@@ -283,6 +346,36 @@ const Leadership = () => {
           </div>
         </div>
       </section>
+
+      {/* Full-Size Portrait Lightbox Modal */}
+      {isPortraitOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Portrait of Cathy Akirapa, Founder of Akirapa Home Care Inc."
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#140321]/90 p-4 backdrop-blur-sm animate-fadeIn"
+          onClick={() => setIsPortraitOpen(false)}
+        >
+          <div
+            className="relative max-h-[92vh] max-w-3xl overflow-hidden rounded-2xl border-2 border-[#d4af37]/70 bg-[#2e0744] shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setIsPortraitOpen(false)}
+              aria-label="Close full-size portrait"
+              className="absolute top-3 right-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white/95 text-[#2e0744] hover:bg-[#76248a] hover:text-white transition-colors shadow-lg"
+            >
+              <X className="h-5 w-5" />
+            </button>
+            <img
+              src={CATHY_PORTRAIT_SRC}
+              alt="Cathy Akirapa, Founder & Entrepreneur of Akirapa Home Care Inc."
+              className="max-h-[90vh] w-auto object-contain"
+            />
+          </div>
+        </div>
+      )}
     </Layout>
   );
 };
