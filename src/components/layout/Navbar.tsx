@@ -458,7 +458,7 @@ const Navbar = () => {
       <div className="hidden lg:flex justify-center w-full px-4 pointer-events-none">
         <nav
           ref={navDockRef}
-          className="pointer-events-auto bg-white/95 backdrop-blur-xl rounded-b-2xl xl:rounded-b-3xl border border-t-0 border-purple-200/90 shadow-[0_14px_36px_rgba(118,36,138,0.14),0_4px_12px_rgba(64,221,211,0.12)] px-3.5 xl:px-5 py-2 inline-flex items-center justify-center gap-1 xl:gap-2 transition-all duration-300 hover:shadow-[0_18px_44px_rgba(118,36,138,0.18),0_6px_16px_rgba(253,224,71,0.18)]"
+          className="pointer-events-auto bg-white/95 backdrop-blur-xl rounded-b-2xl xl:rounded-b-3xl border border-t-0 border-purple-200/90 shadow-[0_14px_36px_rgba(118,36,138,0.14),0_4px_12px_rgba(64,221,211,0.12)] px-3.5 xl:px-5 py-2 inline-flex flex-nowrap items-center justify-center gap-1 xl:gap-2 transition-all duration-300 hover:shadow-[0_18px_44px_rgba(118,36,138,0.18),0_6px_16px_rgba(253,224,71,0.18)]"
         >
           {navLinks.map((link) => {
             const isActive = isItemActive(link);
@@ -604,17 +604,47 @@ const Navbar = () => {
               );
             }
 
+            const isConsultancy = link.name === "Consultancy";
+
             return (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 ${
-                  isActive
-                    ? "bg-[#76248a] text-white shadow-sm ring-1 ring-[#fde047] scale-105"
-                    : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50 hover:scale-105 active:scale-95"
+                className={`group px-3 xl:px-3.5 py-1.5 rounded-xl text-xs xl:text-[13.5px] font-bold transition-all duration-300 ease-out whitespace-nowrap flex items-center gap-1.5 shrink-0 ${
+                  isConsultancy
+                    ? isActive
+                      ? "consultancy-nav-cta text-[#461156] ring-2 ring-[#76248a] ring-offset-1 scale-105"
+                      : "consultancy-nav-cta text-[#461156] hover:-translate-y-0.5 hover:scale-105 active:scale-95"
+                    : isActive
+                      ? "bg-[#76248a] text-white shadow-sm ring-1 ring-[#fde047] scale-105"
+                      : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50 hover:scale-105 active:scale-95"
                 }`}
               >
+                {isConsultancy && (
+                  <svg
+                    className="w-[13px] h-[13px] shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="#561868"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 2l2.1 6.2L20 10.5l-5.9 2.3L12 19l-2.1-6.2L4 10.5l5.9-2.3L12 2z" />
+                  </svg>
+                )}
                 <span>{link.name}</span>
+                {isConsultancy && (
+                  <svg
+                    className="w-[11px] h-[11px] shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="#561868"
+                    strokeWidth="2.3"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 8h10M9 4l4 4-4 4" />
+                  </svg>
+                )}
               </Link>
             );
           })}
@@ -707,21 +737,58 @@ const Navbar = () => {
                 );
               }
 
+              const isConsultancy = link.name === "Consultancy";
+
               return (
                 <Link
                   key={link.path}
                   to={link.path}
                   onClick={() => setIsOpen(false)}
                   className={`px-4 py-3 rounded-xl text-base font-bold transition-all duration-200 flex items-center justify-between ${
-                    isActive
-                      ? "bg-[#76248a] text-white shadow-sm"
-                      : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50"
+                    isConsultancy
+                      ? isActive
+                        ? "consultancy-nav-cta text-[#461156] ring-2 ring-[#76248a]"
+                        : "consultancy-nav-cta text-[#461156]"
+                      : isActive
+                        ? "bg-[#76248a] text-white shadow-sm"
+                        : "text-gray-700 hover:text-[#76248a] hover:bg-purple-50"
                   }`}
                 >
                   <span className="flex items-center gap-2">
-                    {link.name}
+                    {isConsultancy && (
+                      <svg
+                        className="w-4 h-4 shrink-0"
+                        viewBox="0 0 24 24"
+                        fill="#561868"
+                        aria-hidden="true"
+                      >
+                        <path d="M12 2l2.1 6.2L20 10.5l-5.9 2.3L12 19l-2.1-6.2L4 10.5l5.9-2.3L12 2z" />
+                      </svg>
+                    )}
+                    <span>{link.name}</span>
                   </span>
-                  {isActive && <i className="fa-solid fa-check text-xs text-[#fef08a]"></i>}
+                  {isActive ? (
+                    <i
+                      className={`fa-solid fa-check text-xs ${
+                        isConsultancy ? "text-[#561868]" : "text-[#fef08a]"
+                      }`}
+                    ></i>
+                  ) : (
+                    isConsultancy && (
+                      <svg
+                        className="w-3.5 h-3.5 shrink-0"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#561868"
+                        strokeWidth="2.3"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M3 8h10M9 4l4 4-4 4" />
+                      </svg>
+                    )
+                  )}
                 </Link>
               );
             })}

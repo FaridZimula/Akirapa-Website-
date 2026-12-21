@@ -340,6 +340,35 @@
     pointer-events: none;
   }
 
+  /* Featured Consultancy Navbar Tab: Gold Gradient + Glow + Shimmer */
+  @keyframes consultancyGoldGlow {
+    0%, 100% {
+      box-shadow: 0 3px 10px -2px rgba(245, 158, 11, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+    50% {
+      box-shadow: 0 5px 18px 1px rgba(245, 158, 11, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+  }
+
+  .consultancy-nav-cta {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #fde047 0%, #fbbf24 55%, #f59e0b 100%);
+    border: 1px solid #f59e0b;
+    animation: consultancyGoldGlow 2.8s ease-in-out infinite;
+  }
+
+  .consultancy-nav-cta::after {
+    content: '';
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 55%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+    transform: translateX(-140%) skewX(-20deg);
+    animation: buttonShimmer 3.2s infinite;
+    pointer-events: none;
+  }
+
   @keyframes buttonPulse {
     0%, 100% {
       transform: scale(1);
