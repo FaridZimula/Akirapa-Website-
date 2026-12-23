@@ -34,6 +34,7 @@ import BlogEditor from "./pages/admin/BlogEditor";
 
 import AkiVault from "./pages/AkiVault";
 import ServiceDetail from "./pages/ServiceDetail";
+import Consultancy from "./pages/Consultancy";
 import MAHomeCareDirectory from "./pages/MAHomeCareDirectory";
 import MACompetitorDetail from "./pages/MACompetitorDetail";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -83,6 +84,8 @@ const App = () => {
                   <Route path="/" element={<Index />} />
                   <Route path="/about" element={<Leadership />} />
                   <Route path="/services" element={<Projects />} />
+                  <Route path="/services/consultancy" element={<Consultancy />} />
+                  <Route path="/consultancy" element={<Consultancy />} />
                   <Route path="/services/:slug" element={<ServiceDetail />} />
 
                   {/* Massachusetts Communities & Location Pages */}

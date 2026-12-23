@@ -664,52 +664,58 @@ export const detailedServices: DetailedService[] = [
   },
   {
     slug: "consultancy",
-    title: "Senior Care Consultancy & Care Advisory",
-    tagline: "Expert Eldercare Navigation, In-Home Assessments & Family Guidance in MA",
-    shortDescription: "Professional geriatric care consultation, healthcare advocacy, comprehensive assessments, and personalized aging-in-place care plans.",
-    fullDefinition: "Navigating senior care options, progressive diagnoses, and community resources can be one of the most overwhelming challenges a family ever faces. Akirapa Home Care's Senior Care Consultancy & Advisory Services provide families with seasoned geriatric care advisors who cut through confusion with clinical insight and deep local knowledge. From conducting rigorous in-home safety and functional ADL evaluations to demystifying long-term care insurance benefits, coordinating multi-disciplinary healthcare teams, and helping families resolve disagreements over living arrangements, our eldercare consultants create clear, compassionate, and actionable roadmaps that preserve client dignity and protect family peace of mind.",
+    title: "MassHealth, MassAbility, DDS & Federal Provider Enrollment Consultancy",
+    tagline: "Become a MassHealth Provider — Without the Guesswork",
+    shortDescription: "Akirapa Home Care helps Massachusetts home care agencies and individuals become MassHealth providers with confidence — application guidance, HCSIS setup, provider orientation preparation, and step-by-step support from a team that has done it. Book a free discovery call: 781-226-9910.",
+    fullDefinition: "You started your home care agency to serve families. Becoming a MassHealth state provider opens the door to more clients, steadier referrals, and a stronger business — but the application process can feel long, confusing, and lonely. Akirapa Home Care is an approved MassHealth provider, and today our caregivers are already serving families across Massachusetts. We proudly help fellow agency owners and individual providers navigate the same journey — smoothly, confidently, and without costly mistakes.",
     whoCanBenefit: [
-      "Families facing sudden hospital or rehabilitation discharges without a clear care plan",
-      "Adult children caring for aging parents who feel overwhelmed, confused, or burned out",
-      "Seniors diagnosed with progressive memory loss, dementia, Parkinson's, or chronic illness",
-      "Families needing professional guidance on long-term care insurance (LTCI) benefits and claim filing",
-      "Long-distance family members seeking an experienced local care manager in Greater Boston"
+      "New agencies in Massachusetts preparing their first MassHealth provider application",
+      "Growing private-pay agencies ready to add MassHealth waiver services and expand",
+      "Owners with stuck applications or correction requests who need a clear way forward",
+      "Agency leaders preparing their team for HCSIS, orientation, and day-one service delivery",
+      "Individuals with work authorization ready to work with the state as an individual provider"
     ],
     whatIsIncluded: [
-      "Holistic in-home assessment covering physical safety, cognition, functional ADLs, and nutrition",
-      "Development of an individualized, step-by-step aging-in-place care roadmap",
-      "Healthcare advocacy: attending physician appointments and facilitating hospital-to-home transitions",
-      "Review and navigation of long-term care insurance policies and private-duty benefit qualification",
-      "Environmental home hazard inspection with specific equipment and modification recommendations",
-      "Objective family mediation and guidance on in-home care vs. assisted living or memory care facilities",
-      "Crisis intervention and immediate care team deployment during acute medical emergencies"
+      "Readiness Assessment: honest review of services, staffing, policies, and documentation",
+      "Application Guidance, Step by Step: from start to confident submission",
+      "Document & Policy Preparation with guidance from our legal team and experts",
+      "HCSIS & Virtual Gateway Setup so your team can receive authorizations and serve clients",
+      "Provider Orientation Preparation: what to expect, bring, and set up internally",
+      "After Approval: scheduling, documentation, compliance habits, and billing readiness"
     ],
     familyConsiderations: [
-      "Care consultations are tailored to each family's specific medical, emotional, and financial circumstances.",
-      "Our advisors serve as objective advocates solely focused on the health, safety, and dignity of the senior.",
-      "Consultancy can be engaged as a one-time comprehensive assessment or ongoing care management.",
-      "Consultation sessions can be conducted in person at your home or via video conference for long-distance family."
+      "Akirapa Home Care consultancy provides guidance and preparation support based on our experience as a MassHealth provider.",
+      "We are not a law firm and do not provide legal advice.",
+      "Provider enrollment decisions are made solely by MassHealth (the Massachusetts Executive Office of Health and Human Services), and approval is never guaranteed."
     ],
     faqs: [
       {
-        question: "What is the difference between a care consultant and a home caregiver?",
-        answer: "A home caregiver provides direct personal support, companionship, and daily assistance. A care consultant (or geriatric care manager) provides strategic oversight, clinical assessments, healthcare system navigation, insurance guidance, and ongoing care plan coordination."
+        question: "How long does it take to become a MassHealth provider?",
+        answer: "Timelines vary depending on your agency's readiness and MassHealth's review. What we can control together is submitting a complete, well-prepared application the first time — that is where most delays are won or lost."
       },
       {
-        question: "When is the right time to engage a senior care consultant?",
-        answer: "The best time is before a crisis occurs, such as when you first notice memory changes, frequent balance stumbles, or increasing caregiver stress. However, we also provide rapid crisis intervention following acute hospitalizations or sudden health declines."
+        question: "Can you guarantee our approval?",
+        answer: "No consultant honestly can — approval decisions rest with MassHealth. What we guarantee is thorough preparation, honest feedback, and guidance based on real, recent experience, so you give your application its best possible chance."
       },
       {
-        question: "Can you help our family navigate Long-Term Care Insurance (LTCI)?",
-        answer: "Yes, our advisors routinely review long-term care insurance policies, verify elimination periods and benefit triggers (such as ADL limitations), and assist families in submitting necessary care logs and documentation."
+        question: "We are a brand-new agency. Can you still help?",
+        answer: "Yes. In fact, starting with the end in mind saves time and money. We will help you build your agency on a foundation that is ready for MassHealth from day one."
       },
       {
-        question: "Does Akirapa provide consultancy throughout Massachusetts?",
-        answer: "Yes, our senior care consultants serve families in Burlington, Bedford, Lexington, Woburn, Winchester, Concord, Greater Boston, and surrounding Massachusetts communities."
+        question: "Which services can we apply to provide?",
+        answer: "That depends on your agency's capacity and the services, but there are thousands of state programs for which providers are needed in Massachusetts and other states at large. During your discovery call, we will talk through options such as Adult Companion, Home Health Aide, Homemaker, Personal Care, Housing Search and Transition Assistance (TA), Personal Care Management (PCM), and Independent Support."
+      },
+      {
+        question: "Do you only help agencies in Massachusetts?",
+        answer: "Our consultancy focuses on Massachusetts and other states in New England where our direct experience lies. If you are outside Massachusetts, call us, and we will tell you honestly whether we can help."
+      },
+      {
+        question: "What do we need to get started?",
+        answer: "Just your story. Book a free discovery call, tell us about your agency, and we will map out the rest together."
       }
     ],
-    relatedServiceSlugs: ["24-hour-home-care", "post-hospitalization-care", "respite-care", "alzheimers-care", "skilled-nursing"],
-    category: "Care Advisory & Management",
-    icon: "fa-solid fa-clipboard-user"
+    relatedServiceSlugs: ["companion-care", "personal-care", "homemaker-services", "24-hour-home-care"],
+    category: "Agency Consultancy",
+    icon: "fa-solid fa-handshake"
   }
 ];
