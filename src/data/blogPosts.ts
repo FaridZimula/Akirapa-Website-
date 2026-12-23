@@ -24,15 +24,15 @@ export const blogPosts: BlogPost[] = [
   {
     id: "post-state-approved-masshealth-provider",
     slug: "now-state-approved-masshealth-hcbs-provider",
-    title: "NOW STATE APPROVED: Akirapa Home Care Is an Official MassHealth HCBS Provider",
-    excerpt: "Breaking News: Akirapa Home Care is now officially state approved as a MassHealth Home & Community-Based Services (HCBS) provider—delivering Adult Companion, Home Health Aide, Homemaker, and Personal Care across Middlesex County, the Boston Area, and Springfield.",
-    content: `**Official Breaking Announcement:** Akirapa Home Care is proud to announce that we are now officially **State Approved as a MassHealth Home & Community-Based Services (HCBS) Provider** in Massachusetts.
+    title: "Proudly State Approved: Akirapa Home Care Is an Official MassHealth HCBS Provider",
+    excerpt: "Akirapa Home Care is proudly state approved as an official MassHealth Home & Community-Based Services (HCBS) provider—delivering Adult Companion, Home Health Aide, Homemaker, and Personal Care across Middlesex County, the Boston Area, and Springfield.",
+    content: `**Official Announcement:** Akirapa Home Care is proud to be an **Officially State Approved MassHealth Home & Community-Based Services (HCBS) Provider** in Massachusetts.
 
-This landmark milestone expands access to our trusted, predictive home care model—allowing eligible MassHealth members and their families to receive compassionate, state-covered in-home support while continuing to live safely and independently at home.
+This milestone expands access to our trusted, predictive home care model—allowing eligible MassHealth members and their families to receive compassionate, state-covered in-home support while continuing to live safely and independently at home.
 
-## Approved MassHealth HCBS Services Now Available
+## Approved MassHealth HCBS Services Available
 
-Through our new state provider approval, Akirapa Home Care is authorized to deliver four essential community-based care programs tailored to each individual's care plan:
+Through our state provider approval, Akirapa Home Care is authorized to deliver four essential community-based care programs tailored to each individual's care plan:
 
 1. **Adult Companion Care**: Meaningful social engagement, safety supervision, cognitive stimulation, mealtime companionship, and community outing support to prevent isolation and promote emotional well-being.
 2. **Home Health Aide (HHA) Services**: Hands-on clinical support from trained, background-checked aides assisting with daily wellness monitoring, mobility assistance, vital observation, and recovery routines.
@@ -73,15 +73,15 @@ Call **781-226-9910** today to speak directly with our team, verify eligibility,
   {
     id: "post-state-approved-video-announcement",
     slug: "watch-akirapa-home-care-now-state-approved-masshealth-provider",
-    title: "WATCH: Big News — Akirapa Home Care Is Now State Approved!",
-    excerpt: "Watch our official announcement video celebrating Akirapa Home Care's approval as a Massachusetts MassHealth Home & Community-Based Services provider serving Middlesex County, the Boston Area, and Springfield.",
-    content: `**Big news from Akirapa Home Care!** Watch our official video announcement as we celebrate becoming an **approved Massachusetts State Provider** for **MassHealth Home & Community-Based Services (HCBS)**.
+    title: "WATCH: Akirapa Home Care Is Proudly State Approved",
+    excerpt: "Watch our official announcement video celebrating Akirapa Home Care's distinction as a Massachusetts MassHealth Home & Community-Based Services provider serving Middlesex County, the Boston Area, and Springfield.",
+    content: `**A proud milestone for Akirapa Home Care!** Watch our official video announcement as we celebrate serving Massachusetts as an **approved State Provider** for **MassHealth Home & Community-Based Services (HCBS)**.
 
 ## Official Video Announcement Highlights
 
-1. **Now State Approved**: Akirapa Home Care has earned official Massachusetts state approval as a MassHealth provider for Home & Community-Based Services.
+1. **Proudly State Approved**: Akirapa Home Care holds official Massachusetts state approval as a MassHealth provider for Home & Community-Based Services.
 2. **Approved Care Programs**: We are approved to provide **Adult Companion**, **Home Health Aide**, **Homemaker**, and **Personal Care** services.
-3. **Now Serving Three Key Regions**: Supporting individuals and families across **Middlesex County**, the **Boston Area**, and **Springfield**.
+3. **Proudly Serving Three Key Regions**: Supporting individuals and families across **Middlesex County**, the **Boston Area**, and **Springfield**.
 4. **Local Offices in Burlington & Springfield**: Accessible local care coordinators ready to assist families with referrals, assessments, and onboarding.
 
 ## Our Promise to Massachusetts Families

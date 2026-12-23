@@ -222,7 +222,7 @@ const BlogPostPage = () => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fef08a] opacity-90" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#fef08a]" />
               </span>
-              <span>Breaking News • Official State Approval</span>
+              <span>Official State Approval</span>
             </div>
           )}
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight max-w-3xl">

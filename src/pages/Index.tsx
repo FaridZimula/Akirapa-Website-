@@ -352,7 +352,7 @@ const Index = () => {
         </div>
       </section>
 
-      {/* BREAKING NEWS: State Approved MassHealth Provider — First Front Posts Immediately After Hero */}
+      {/* State Approved MassHealth Provider — Featured Showcase Immediately After Hero */}
       <StateApprovalShowcase />
 
       {/* High Impact Helpline Callout Banner */}

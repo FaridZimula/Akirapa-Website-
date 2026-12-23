@@ -431,7 +431,7 @@ const Blog = () => {
                             : "floating-photo-badge text-[#76248a] border border-purple-100"
                         }`}
                       >
-                        {post.isBreaking ? "Breaking News" : post.category}
+                        {post.isBreaking ? "Featured Announcement" : post.category}
                       </span>
                       {post.videoUrl && (
                         <span className="absolute top-3 right-3 inline-flex items-center gap-1 bg-gray-950/80 text-[#fef08a] text-[10px] font-black uppercase px-2.5 py-1 rounded-full border border-[#40ddd3]/50 z-10">

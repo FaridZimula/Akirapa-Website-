@@ -80,17 +80,11 @@ export const StateApprovalShowcase = () => {
         }}
       />
 
-      {/* Compact Breaking News Ticker Bar */}
+      {/* Compact Announcement Bar */}
       <div className="relative z-10 border-b border-white/20 bg-[#230435]/90 backdrop-blur-sm">
         <div className="container-narrow mx-auto flex flex-wrap items-center justify-center sm:justify-between gap-2 px-4 sm:px-6 lg:px-8 py-1.5 text-[11px] font-extrabold tracking-wide">
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-white shadow-sm ring-1 ring-white/80">
-              <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-90" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-white" />
-              </span>
-              Breaking News
-            </span>
+            <BadgeCheck className="h-3.5 w-3.5 text-blue-300 shrink-0" />
             <span className="text-blue-100 uppercase tracking-wider">
               Official MassHealth State Approval • Dec 20, 2026
             </span>
@@ -120,7 +114,7 @@ export const StateApprovalShowcase = () => {
             >
               Akirapa Home Care Is{" "}
               <span className="bg-gradient-to-r from-white via-blue-200 to-blue-400 bg-clip-text text-transparent">
-                Now State Approved!
+                Proudly State Approved
               </span>
             </h2>
             <p className="text-xs sm:text-sm font-medium text-white/90">
@@ -156,11 +150,11 @@ export const StateApprovalShowcase = () => {
                 type="button"
                 onClick={() => setIsPosterModalOpen(true)}
                 className="relative h-full w-full cursor-zoom-in focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
-                aria-label="Open full-size Now State Approved MassHealth poster"
+                aria-label="Open full-size Proudly State Approved MassHealth poster"
               >
                 <img
                   src={POSTER_SRC}
-                  alt="Now State Approved! Akirapa Home Care MassHealth Home & Community-Based Services Provider poster"
+                  alt="Proudly State Approved — Akirapa Home Care MassHealth Home & Community-Based Services Provider poster"
                   className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               </button>
@@ -191,7 +185,7 @@ export const StateApprovalShowcase = () => {
                 </div>
                 <h3 className="text-base sm:text-lg font-black leading-snug text-[#2e0744] group-hover:text-[#76248a] transition-colors">
                   <Link to={POSTER_POST_PATH}>
-                    NOW STATE APPROVED: Official MassHealth HCBS Provider
+                    Proudly State Approved: Official MassHealth HCBS Provider
                   </Link>
                 </h3>
                 <p className="text-xs text-[#4c1163]/85 leading-relaxed line-clamp-3">
@@ -239,7 +233,7 @@ export const StateApprovalShowcase = () => {
                 preload="metadata"
                 onPlay={() => setIsVideoStarted(true)}
                 className="h-full w-full object-contain bg-[#1e1b4b]"
-                aria-label="Big News: Akirapa Home Care is now State Approved MassHealth Provider video announcement"
+                aria-label="Akirapa Home Care — Proudly State Approved MassHealth Provider video announcement"
               >
                 Your browser does not support HTML5 video playback.
               </video>
@@ -279,7 +273,7 @@ export const StateApprovalShowcase = () => {
                 </div>
                 <h3 className="text-base sm:text-lg font-black leading-snug text-[#2e0744] group-hover:text-blue-700 transition-colors">
                   <Link to={VIDEO_POST_PATH}>
-                    WATCH: Big News — Akirapa Home Care Is Now State Approved!
+                    WATCH: Akirapa Home Care Is Proudly State Approved
                   </Link>
                 </h3>
                 <p className="text-xs text-[#1e3a8a]/85 leading-relaxed line-clamp-3">
@@ -320,7 +314,7 @@ export const StateApprovalShowcase = () => {
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-bold text-white">
             <span className="inline-flex items-center gap-1.5 text-blue-200 font-black uppercase tracking-wider text-[11px]">
               <MapPin className="h-3.5 w-3.5" />
-              Now Serving:
+              Proudly Serving:
             </span>
             {serviceRegions.map((region) => (
               <span
@@ -366,7 +360,7 @@ export const StateApprovalShowcase = () => {
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="Official Now State Approved Poster"
+          aria-label="Official State Approved Poster"
           className="fixed inset-0 z-50 flex items-center justify-center bg-[#140321]/90 p-4 backdrop-blur-sm animate-fadeIn"
           onClick={() => setIsPosterModalOpen(false)}
         >
@@ -384,7 +378,7 @@ export const StateApprovalShowcase = () => {
             </button>
             <img
               src={POSTER_SRC}
-              alt="Now State Approved! Akirapa Home Care MassHealth Home & Community-Based Services Provider full poster"
+              alt="Proudly State Approved — Akirapa Home Care MassHealth Home & Community-Based Services Provider full poster"
               className="max-h-[90vh] w-auto object-contain"
             />
           </div>
