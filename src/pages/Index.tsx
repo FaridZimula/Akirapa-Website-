@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import { motion, useReducedMotion } from "framer-motion";
 import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
@@ -14,6 +15,38 @@ import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
 import { GoogleReviewsCarousel } from "@/components/GoogleReviewsCarousel";
 import { StateApprovalShowcase } from "@/components/StateApprovalShowcase";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
+
+const heroHeadlineWords = ["In-Home", "Senior", "Care", "in", "Burlington,", "MA"];
+
+const heroHeadlineContainerVariants = {
+  hidden: { opacity: 1 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.085,
+      delayChildren: 0.08,
+    },
+  },
+};
+
+const heroHeadlineWordVariants = {
+  hidden: {
+    y: "110%",
+    opacity: 0,
+    rotateZ: 1.5,
+    filter: "blur(6px)",
+  },
+  visible: {
+    y: "0%",
+    opacity: 1,
+    rotateZ: 0,
+    filter: "blur(0px)",
+    transition: {
+      duration: 0.85,
+      ease: [0.22, 1, 0.36, 1] as const,
+    },
+  },
+};
 
 const heroSlides = [
   {
@@ -176,6 +209,7 @@ const homepageFaqs = [
 const Index = () => {
   const { toast } = useToast();
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const shouldReduceMotion = useReducedMotion();
   const [reviewAuthor, setReviewAuthor] = useState("");
   const [reviewRelation, setReviewRelation] = useState("");
   const [reviewLocation, setReviewLocation] = useState("");
@@ -292,21 +326,49 @@ const Index = () => {
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full">
           <div className="max-w-2xl lg:max-w-3xl space-y-6 text-left">
-            <div key={slide.id} className="space-y-4 transition-all duration-700 ease-in-out animate-fadeIn">
-              <h1 className="text-4xl lg:text-5xl font-black text-[#76248a] tracking-tight leading-[1.15] text-left">
-                In-Home Senior Care in Burlington, MA
-              </h1>
+            <div className="space-y-4">
+              <motion.div
+                animate={shouldReduceMotion ? undefined : { y: [0, -3.5, 0] }}
+                transition={
+                  shouldReduceMotion
+                    ? undefined
+                    : { duration: 6, ease: "easeInOut", repeat: Infinity, delay: 1.3 }
+                }
+              >
+                <motion.h1
+                  variants={shouldReduceMotion ? undefined : heroHeadlineContainerVariants}
+                  initial={shouldReduceMotion ? false : "hidden"}
+                  animate="visible"
+                  className="text-4xl lg:text-5xl font-black text-[#76248a] tracking-tight leading-[1.15] text-left"
+                >
+                  {heroHeadlineWords.map((word, index) => (
+                    <span key={word}>
+                      <span className="inline-block overflow-hidden align-bottom pb-[0.08em] -mb-[0.08em]">
+                        <motion.span
+                          variants={shouldReduceMotion ? undefined : heroHeadlineWordVariants}
+                          className="inline-block will-change-transform origin-bottom-left"
+                        >
+                          {word}
+                        </motion.span>
+                      </span>
+                      {index < heroHeadlineWords.length - 1 ? " " : null}
+                    </span>
+                  ))}
+                </motion.h1>
+              </motion.div>
               <p className="text-xs sm:text-sm font-bold text-gray-500 -mt-2 text-left">
                 Akirapa Home Care · Concierge Home Care Serving Greater Boston
               </p>
 
-              <p className="text-base sm:text-lg lg:text-xl font-bold text-[#561868] text-left animate-word-fade">
-                {slide.title}
-              </p>
+              <div key={slide.id} className="space-y-4 transition-all duration-700 ease-in-out animate-fadeIn">
+                <p className="text-base sm:text-lg lg:text-xl font-bold text-[#561868] text-left animate-word-fade">
+                  {slide.title}
+                </p>
 
-              <p className="text-sm sm:text-base lg:text-lg text-gray-700 font-medium leading-relaxed max-w-2xl text-left animate-word-fade [animation-delay:150ms]">
-                {slide.subtitle}
-              </p>
+                <p className="text-sm sm:text-base lg:text-lg text-gray-700 font-medium leading-relaxed max-w-2xl text-left animate-word-fade [animation-delay:150ms]">
+                  {slide.subtitle}
+                </p>
+              </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-start items-stretch sm:items-center pt-2">
