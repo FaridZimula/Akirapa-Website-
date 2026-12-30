@@ -67,7 +67,7 @@ const Footer = () => {
           {/* Brand Column */}
           <div className="space-y-2.5 flex flex-col items-center sm:items-start">
             <Link to="/" className="inline-flex items-center gap-3 group" title="Akirapa Home Care">
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white border-2 border-white shadow-md flex items-center justify-center p-1.5 overflow-hidden shrink-0 transition-transform duration-300 group-hover:scale-105 group-hover:shadow-lg">
+              <div className="w-[37px] h-[37px] sm:w-[43px] sm:h-[43px] rounded-full bg-white border-2 border-white shadow-md flex items-center justify-center p-1 overflow-hidden shrink-0 transition-transform duration-300 group-hover:scale-105 group-hover:shadow-lg">
                 <img
                   src="/akirapa-logo.png"
                   alt="Akirapa Home Care"
