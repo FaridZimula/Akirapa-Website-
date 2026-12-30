@@ -1,6 +1,29 @@
 import { Link } from "react-router-dom";
 import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
 import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+
+const serviceAreaLinks = [
+  { label: "Burlington, MA (HQ)", path: "/locations/burlington-ma" },
+  { label: "Billerica, MA", path: "/locations/billerica-ma" },
+  { label: "Lexington, MA", path: "/locations/lexington-ma" },
+  { label: "Woburn, MA", path: "/locations/woburn-ma" },
+  { label: "Bedford, MA", path: "/locations/bedford-ma" },
+  { label: "Winchester, MA", path: "/locations/winchester-ma" },
+  { label: "Concord, MA", path: "/locations/concord-ma" },
+  { label: "Waltham, MA", path: "/locations/waltham-ma" },
+  { label: "Arlington, MA", path: "/locations/arlington-ma" },
+  { label: "Belmont, MA", path: "/locations/belmont-ma" },
+  { label: "Boston, MA", path: "/locations/boston-ma" },
+  { label: "Cambridge, MA", path: "/locations/cambridge-ma" },
+  { label: "Newton, MA", path: "/locations/newton-ma" },
+];
 
 export const socialMediaLinks = [
   {
@@ -48,28 +71,6 @@ const Footer = () => {
               <strong className="text-[#fef08a] font-bold block mb-1">#1 Best Home Care Company in Massachusetts</strong>
               Providing compassionate, licensed in-home care tailored around your schedule. 24/7 peace of mind with AkiVault™ GPS verification.
             </p>
-
-            {/* Social Media Links */}
-            <div className="pt-2 w-full flex flex-col items-center sm:items-start">
-              <span className="text-[11px] uppercase font-extrabold tracking-wider text-[#fef08a] block mb-2.5">
-                Connect With Us
-              </span>
-              <div className="flex items-center gap-3">
-                {socialMediaLinks.map((social) => (
-                  <a
-                    key={social.name}
-                    href={social.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={social.label}
-                    title={social.label}
-                    className={`w-10 h-10 rounded-xl bg-white/15 text-white flex items-center justify-center transition-all duration-300 hover:scale-110 hover:-translate-y-1 shadow-md border border-white/25 ${social.hoverClass}`}
-                  >
-                    <i className={`${social.icon} text-lg`}></i>
-                  </a>
-                ))}
-              </div>
-            </div>
           </div>
 
           {/* Quick Links */}
@@ -158,6 +159,79 @@ const Footer = () => {
               </li>
             </ul>
 
+            {/* Massachusetts Service Areas Dropdown */}
+            <div className="pt-5 w-full flex flex-col items-center sm:items-start">
+              <span className="text-[11px] uppercase font-extrabold tracking-wider text-[#fef08a] block mb-2 leading-snug">
+                Massachusetts Service Areas &amp; Communities (24/7 Care Dispatch)
+              </span>
+              <DropdownMenu modal={false}>
+                <DropdownMenuTrigger asChild>
+                  <button
+                    type="button"
+                    aria-label="Massachusetts Service Areas and Communities"
+                    className="group w-full max-w-[260px] inline-flex items-center justify-between gap-2.5 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm transition-all duration-200 shadow-md border border-white/25 hover:border-[#fde047] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#fde047]"
+                  >
+                    <span className="inline-flex items-center gap-2">
+                      <i className="fa-solid fa-map-location-dot text-[#fef08a] text-sm"></i>
+                      <span>Select a Community</span>
+                    </span>
+                    <i className="fa-solid fa-chevron-down text-xs text-[#fef08a] transition-transform duration-200 group-data-[state=open]:rotate-180"></i>
+                  </button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent
+                  side="top"
+                  align="start"
+                  sideOffset={8}
+                  collisionPadding={16}
+                  className="w-[var(--radix-dropdown-menu-trigger-width)] min-w-[240px] max-h-72 overflow-y-auto rounded-xl border border-white/25 bg-[#4a1459] text-white shadow-2xl p-1.5 z-50"
+                >
+                  {serviceAreaLinks.map((area) => (
+                    <DropdownMenuItem
+                      key={area.path}
+                      asChild
+                      className="cursor-pointer rounded-lg px-3 py-2 text-sm text-white/95 font-medium focus:bg-white/15 focus:text-[#fef08a] hover:bg-white/15 hover:text-[#fef08a]"
+                    >
+                      <Link to={area.path} className="flex items-center gap-2 w-full">
+                        <span className="text-[#fef08a] text-xs">›</span>
+                        <span>{area.label}</span>
+                      </Link>
+                    </DropdownMenuItem>
+                  ))}
+                  <DropdownMenuSeparator className="bg-white/20 my-1.5" />
+                  <DropdownMenuItem
+                    asChild
+                    className="cursor-pointer rounded-lg px-3 py-2 text-sm text-[#fef08a] font-bold focus:bg-white/15 focus:text-[#fef08a] hover:bg-white/15 hover:text-[#fef08a]"
+                  >
+                    <Link to="/locations" className="flex items-center justify-between w-full">
+                      <span>All Locations →</span>
+                    </Link>
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+            </div>
+
+            {/* Social Media Links */}
+            <div className="pt-5 w-full flex flex-col items-center sm:items-start">
+              <span className="text-[11px] uppercase font-extrabold tracking-wider text-[#fef08a] block mb-2.5">
+                Connect With Us
+              </span>
+              <div className="flex items-center gap-3">
+                {socialMediaLinks.map((social) => (
+                  <a
+                    key={social.name}
+                    href={social.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.label}
+                    title={social.label}
+                    className={`w-10 h-10 rounded-xl bg-white/15 text-white flex items-center justify-center transition-all duration-300 hover:scale-110 hover:-translate-y-1 shadow-md border border-white/25 ${social.hoverClass}`}
+                  >
+                    <i className={`${social.icon} text-lg`}></i>
+                  </a>
+                ))}
+              </div>
+            </div>
+
             {/* AkiVault System Portal Link */}
             <div className="pt-5 w-full flex flex-col items-center sm:items-start">
               <span className="text-[11px] uppercase font-extrabold tracking-wider text-[#fef08a] block mb-2">
@@ -176,44 +250,6 @@ const Footer = () => {
                 <i className="fa-solid fa-arrow-up-right-from-square text-xs text-[#fef08a]"></i>
               </a>
             </div>
-          </div>
-        </div>
-
-        {/* Massachusetts Communities Service Grid in Footer */}
-        <div className="border-t border-white/20 pt-8 mb-8">
-          <div className="text-center sm:text-left mb-4">
-            <h5 className="font-bold text-xs uppercase tracking-wider text-[#fef08a]">
-              Massachusetts Service Areas &amp; Communities (24/7 Care Dispatch):
-            </h5>
-          </div>
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-2 text-xs text-white/90">
-            <Link to="/locations/burlington-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Burlington, MA (HQ)</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/billerica-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Billerica, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/lexington-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Lexington, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/woburn-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Woburn, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/bedford-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Bedford, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/winchester-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Winchester, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/concord-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Concord, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/waltham-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Waltham, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/arlington-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Arlington, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/belmont-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Belmont, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/boston-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Boston, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/cambridge-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Cambridge, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations/newton-ma" className="hover:text-[#fef08a] transition-colors font-semibold">Newton, MA</Link>
-            <span className="text-white/40">•</span>
-            <Link to="/locations" className="text-[#fef08a] font-bold hover:underline">All Locations →</Link>
           </div>
         </div>
 
