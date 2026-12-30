@@ -66,14 +66,17 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1fr_1.05fr_1.65fr] gap-8 lg:gap-6 xl:gap-8 mb-6 text-center sm:text-left">
           {/* Brand Column */}
           <div className="space-y-2.5 flex flex-col items-center sm:items-start">
-            <Link to="/" className="inline-block max-w-[260px]">
-              <img
-                src="/footer-logo.png"
-                alt="Akirapa Home Care"
-                width={621}
-                height={272}
-                className="h-16 sm:h-20 w-auto max-w-full object-contain object-center sm:object-left transition-transform hover:scale-105"
-              />
+            <Link to="/" className="inline-flex items-center gap-3 group" title="Akirapa Home Care">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white border-2 border-white shadow-md flex items-center justify-center p-1.5 overflow-hidden shrink-0 transition-transform duration-300 group-hover:scale-105 group-hover:shadow-lg">
+                <img
+                  src="/akirapa-logo.png"
+                  alt="Akirapa Home Care"
+                  className="w-full h-full object-contain"
+                />
+              </div>
+              <span className="text-base sm:text-lg font-black text-white uppercase tracking-wider leading-tight">
+                Akirapa Home Care
+              </span>
             </Link>
             <p className="text-white/85 text-[15px] leading-snug max-w-sm">
               <strong className="text-[#40ddd3] font-bold block mb-0.5">#1 Best Home Care Company in Massachusetts</strong>
