@@ -143,7 +143,6 @@ export const GoogleReviewsCarousel = () => {
       className="relative overflow-hidden py-8 sm:py-10 bg-gradient-to-br from-[#340944] via-[#561868] to-[#76248a] text-white border-b-2 border-[#fde047]/60"
     >
       {/* Exotic Ambient Orbs & Starry Backdrop */}
-      <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none" />
       <div className="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none" />
       <div className="absolute -bottom-20 -right-20 w-72 h-72 rounded-full bg-[#fde047]/20 blur-3xl pointer-events-none" />
 

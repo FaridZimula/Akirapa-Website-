@@ -4,10 +4,7 @@ import { Expand, X } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
-import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
-import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
-import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
-import { ChristmasTreeGiftIllustration } from "@/components/christmas/ChristmasTreeGiftIllustration";
+import { leaders } from "@/data/leadership";
 
 const CATHY_PORTRAIT_SRC = "/Blog Posters/WhatsApp Image 2026-12-21 at 12.36.11 AM (1).jpeg";
 
@@ -37,30 +34,27 @@ const Leadership = () => {
         ]}
       />
 
-      {/* Hero Header with Bright Christmas Company Purple Banner & Snow Drift */}
-      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
-        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
+      {/* Hero Header with 29% Opacity Background Image & Living Canvas */}
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden">
         {/* Background Image with Ken Burns Motion */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/CARE GIVER  (18).jpg"
             alt="About Akirapa Home Care"
-            className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105 animate-ken-burns"
+            className="w-full h-full object-cover opacity-[0.29] mix-blend-luminosity scale-105 animate-ken-burns"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#561868]/90 via-[#76248a]/80 to-[#8e24aa]/88" />
-          <div className="absolute inset-0 xmas-snow-dots opacity-45 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#76248a]/90 via-[#76248a]/75 to-[#561868]/90" />
+          <div className="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-[#40ddd3]/20 blur-3xl pointer-events-none animate-aurora" />
         </div>
-        <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
 
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-20">
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10">
           <h1 className="text-3xl sm:text-5xl font-black text-white animate-word-fade">
             About Akirapa Home Care
           </h1>
-          <p className="text-white/95 text-lg max-w-2xl mx-auto font-medium animate-word-fade [animation-delay:150ms]">
+          <p className="text-white/90 text-lg max-w-2xl mx-auto font-medium animate-word-fade [animation-delay:150ms]">
             Dedicated to providing dignified, personalized, and contract-free in-home care for seniors and individuals across Massachusetts.
           </p>
         </div>
-        <SnowDriftDivider fillColor="#ffffff" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
 
       {/* History & Timeline */}
@@ -80,7 +74,7 @@ const Leadership = () => {
 
               {/* Milestones List */}
               <div className="space-y-4 pt-2">
-                <div className="flex items-start gap-4 p-4 rounded-2xl xmas-snow-card">
+                <div className="flex items-start gap-4 p-4 rounded-2xl bg-gray-50 border border-gray-100">
                   <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-xs">
                     2013
                   </div>
@@ -90,8 +84,8 @@ const Leadership = () => {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 p-4 rounded-2xl xmas-snow-card">
-                  <div className="w-10 h-10 rounded-xl bg-[#561868] text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-xs">
+                <div className="flex items-start gap-4 p-4 rounded-2xl bg-gray-50 border border-gray-100">
+                  <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-xs">
                     2015
                   </div>
                   <div>
@@ -100,7 +94,7 @@ const Leadership = () => {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 p-4 rounded-2xl xmas-snow-card">
+                <div className="flex items-start gap-4 p-4 rounded-2xl bg-gray-50 border border-gray-100">
                   <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-xs">
                     2017
                   </div>
@@ -113,12 +107,12 @@ const Leadership = () => {
             </div>
 
             <div className="lg:col-span-6 space-y-6">
-              <div className="xmas-red-panel text-white p-5 sm:p-8 md:p-10 rounded-3xl space-y-6 relative overflow-hidden">
-                <div className="w-14 h-14 rounded-2xl bg-[#40ddd3] text-[#561868] flex items-center justify-center shadow-md relative z-10">
-                  <i className="fa-solid fa-award text-2xl"></i>
+              <div className="bg-[#76248a] text-white p-5 sm:p-8 md:p-10 rounded-3xl shadow-xl space-y-6 border border-white/20">
+                <div className="w-14 h-14 rounded-2xl bg-[#40ddd3] text-white flex items-center justify-center shadow-md">
+                  <i className="fa-solid fa-award text-2xl text-white"></i>
                 </div>
-                <h3 className="text-2xl font-black text-white relative z-10">Our Mission & Promises</h3>
-                <ul className="space-y-4 text-sm text-white/95 relative z-10">
+                <h3 className="text-2xl font-black text-white">Our Mission & Promises</h3>
+                <ul className="space-y-4 text-sm text-white/90">
                   <li className="flex items-start gap-3">
                     <i className="fa-solid fa-circle-check text-[#40ddd3] text-lg shrink-0 mt-0.5"></i>
                     <span><strong>Dignity & Respect:</strong> Treating every client like a cherished family member.</span>
@@ -133,7 +127,7 @@ const Leadership = () => {
                   </li>
                 </ul>
 
-                <div className="pt-4 border-t border-white/25 text-xs text-[#fef08a] font-semibold relative z-10">
+                <div className="pt-4 border-t border-white/20 text-xs text-[#40ddd3] font-semibold">
                   Headquarters: 281 Cambridge Street, Burlington, MA 01803
                 </div>
               </div>
@@ -141,6 +135,8 @@ const Leadership = () => {
           </div>
         </div>
       </section>
+
+
 
       {/* The Woman Behind Akirapa Home Care - Founder's Story */}
       <section id="founders-story" className="section-padding bg-gradient-to-b from-purple-50/70 via-white to-white border-t border-purple-100">
@@ -163,12 +159,12 @@ const Leadership = () => {
           </div>
 
           {/* Story Content */}
-          <article className="xmas-snow-card rounded-3xl p-6 sm:p-10 md:p-12 space-y-6 text-gray-700 text-base sm:text-[17px] leading-relaxed">
+          <article className="bg-white border border-purple-100 shadow-xl rounded-3xl p-6 sm:p-10 md:p-12 space-y-6 text-gray-700 text-base sm:text-[17px] leading-relaxed">
             {/* Editorial Split Opening: Portrait + Lead Narrative */}
             <div className="grid lg:grid-cols-12 gap-7 lg:gap-10 items-center pb-2">
               {/* Cathy Akirapa Portrait Frame */}
               <figure className="lg:col-span-6 w-full max-w-md mx-auto lg:max-w-none">
-                <div className="p-[3px] rounded-2xl bg-gradient-to-br from-[#76248a] via-[#d4af37]/75 to-[#40ddd3] shadow-[0_20px_48px_-14px_rgba(86,24,104,0.3)]">
+                <div className="p-[3px] rounded-2xl bg-gradient-to-br from-[#76248a] via-[#40ddd3]/75 to-[#561868] shadow-[0_20px_48px_-14px_rgba(86,24,104,0.3)]">
                   <div className="overflow-hidden rounded-[13px] bg-white">
                     <button
                       type="button"
@@ -187,7 +183,7 @@ const Leadership = () => {
                         <p className="text-sm font-black tracking-wide leading-tight truncate">
                           Cathy Akirapa
                         </p>
-                        <p className="text-[11px] font-semibold text-[#fef08a] leading-tight truncate">
+                        <p className="text-[11px] font-semibold text-[#40ddd3] leading-tight truncate">
                           Founder &amp; Entrepreneur · Akirapa Home Care Inc.
                         </p>
                       </div>
@@ -293,8 +289,8 @@ const Leadership = () => {
 
             {/* Closing Tagline */}
             <div className="pt-4">
-              <div className="xmas-red-panel rounded-2xl px-6 py-5 text-center text-white">
-                <p className="text-sm sm:text-base font-black tracking-wide text-[#fef08a]">
+              <div className="bg-gradient-to-r from-[#561868] via-[#76248a] to-[#561868] border border-[#40ddd3]/40 shadow-lg rounded-2xl px-6 py-5 text-center text-white">
+                <p className="text-sm sm:text-base font-black tracking-wide text-[#40ddd3]">
                   Akirapa Home Care – Predictive Care. Connected Families. Empowered Independence.
                 </p>
               </div>
@@ -304,9 +300,8 @@ const Leadership = () => {
       </section>
 
       {/* Free Senior Care Decision Guides & Downloadable Resources */}
-      <section className="section-padding xmas-winter-sky border-t border-purple-100 relative overflow-hidden">
-        <ChristmasTreeGiftIllustration className="hidden lg:block absolute bottom-4 right-6 w-28 opacity-90 pointer-events-none" />
-        <div className="container-narrow mx-auto text-center space-y-8 relative z-10">
+      <section className="section-padding bg-gray-50 border-t border-gray-200">
+        <div className="container-narrow mx-auto text-center space-y-8">
           <div className="max-w-2xl mx-auto space-y-3">
             <h2 className="text-3xl font-black text-gray-900">
               Senior Care Decision Guides & Handbooks
@@ -317,29 +312,29 @@ const Leadership = () => {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 text-left">
-            <div className="xmas-snow-card p-6 rounded-2xl space-y-3 relative">
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">
               <i className="fa-solid fa-file-lines text-3xl text-[#76248a]"></i>
               <h4 className="font-bold text-gray-900">Senior In-Home Care Decision Guide</h4>
               <p className="text-xs text-gray-600">A step-by-step checklist comparing home care vs assisted living facilities.</p>
-              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a] hover:bg-[#76248a] hover:text-white">
+              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a]">
                 <Link to="/contact">Request PDF Copy</Link>
               </Button>
             </div>
 
-            <div className="xmas-snow-card p-6 rounded-2xl space-y-3 relative">
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">
               <i className="fa-solid fa-file-lines text-3xl text-[#76248a]"></i>
               <h4 className="font-bold text-gray-900">Caregiver Burnout & Respite Handbook</h4>
               <p className="text-xs text-gray-600">Strategies for family members managing elder care responsibilities.</p>
-              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a] hover:bg-[#76248a] hover:text-white">
+              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a]">
                 <Link to="/contact">Request PDF Copy</Link>
               </Button>
             </div>
 
-            <div className="xmas-snow-card p-6 rounded-2xl space-y-3 relative">
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">
               <i className="fa-solid fa-file-lines text-3xl text-[#76248a]"></i>
               <h4 className="font-bold text-gray-900">Massachusetts Consumer Rights Guide</h4>
               <p className="text-xs text-gray-600">Understanding home health care regulations, privacy, and client safeguards.</p>
-              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a] hover:bg-[#76248a] hover:text-white">
+              <Button variant="outline" size="sm" asChild className="w-full border-[#76248a] text-[#76248a]">
                 <Link to="/contact">Request PDF Copy</Link>
               </Button>
             </div>
@@ -357,7 +352,7 @@ const Leadership = () => {
           onClick={() => setIsPortraitOpen(false)}
         >
           <div
-            className="relative max-h-[92vh] max-w-3xl overflow-hidden rounded-2xl border-2 border-[#d4af37]/70 bg-[#2e0744] shadow-2xl"
+            className="relative max-h-[92vh] max-w-3xl overflow-hidden rounded-2xl border-2 border-[#40ddd3]/70 bg-[#2e0744] shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button

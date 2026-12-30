@@ -85,13 +85,12 @@ export const CookieConsent = () => {
       aria-label="Cookie and Privacy Consent Banner"
       className="fixed bottom-3 left-3 right-3 sm:bottom-6 sm:left-6 sm:right-auto sm:max-w-xl z-50 animate-in fade-in slide-in-from-bottom-5 duration-500"
     >
-      <div className="bg-white/95 backdrop-blur-xl border border-purple-100 shadow-2xl rounded-2xl p-5 sm:p-6 text-gray-900 ring-1 ring-purple-900/5 relative overflow-hidden">
-        <div className="h-1 w-full xmas-candy-border absolute top-0 left-0 right-0" />
+      <div className="bg-white/95 backdrop-blur-xl border border-gray-200 shadow-2xl rounded-2xl p-5 sm:p-6 text-gray-900 ring-1 ring-black/5">
         {!showPreferences ? (
           <div>
             <div className="flex items-start justify-between gap-3 mb-3">
               <div className="flex items-center gap-2.5">
-                <div className="w-9 h-9 rounded-xl bg-purple-50 text-[#76248a] flex items-center justify-center shrink-0 border border-purple-100">
+                <div className="w-9 h-9 rounded-xl bg-[#76248a]/10 text-[#76248a] flex items-center justify-center shrink-0">
                   <Shield className="w-5 h-5 text-[#76248a]" />
                 </div>
                 <div>

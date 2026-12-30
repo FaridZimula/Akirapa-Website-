@@ -3,9 +3,6 @@ import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
-import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
-import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
-import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
 
 export default function LocationsHub() {
   const hubItemListSchema = {
@@ -37,13 +34,10 @@ export default function LocationsHub() {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden text-center">
-        <ChristmasGarlandStrip className="absolute top-0 inset-x-0 z-20" />
-        <div className="absolute inset-0 xmas-snow-dots opacity-45 pointer-events-none" />
-        <SantaSleighIllustration className="hidden lg:block absolute top-10 right-12 w-60 opacity-95 z-10" />
-        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-6 relative z-20">
-          <span className="inline-flex items-center gap-2 bg-[#40ddd3] text-[#561868] font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-map-location-dot text-[#561868]"></i>
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden text-center">
+        <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-6 relative z-10">
+          <span className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-map-location-dot"></i>
             <span>Middlesex County & Greater Massachusetts</span>
           </span>
 
@@ -51,25 +45,24 @@ export default function LocationsHub() {
             Massachusetts Communities We Proudly Serve
           </h1>
 
-          <p className="text-white/95 text-lg sm:text-xl max-w-3xl mx-auto font-medium leading-relaxed">
+          <p className="text-white/90 text-lg sm:text-xl max-w-3xl mx-auto font-medium leading-relaxed">
             Headquartered at 281 Cambridge Street in Burlington, MA, Akirapa Home Care provides dedicated local caregiver pods and immediate nurse supervisor check-ins across Eastern Massachusetts.
           </p>
 
           <div className="pt-2">
             <a
               href="tel:+17812269910"
-              className="inline-flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-black px-8 py-3.5 rounded-2xl shadow-lg transition-transform hover:scale-105 active:scale-95 text-sm sm:text-base button-shimmer"
+              className="inline-flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black px-8 py-3.5 rounded-2xl shadow-lg transition-transform hover:scale-105 active:scale-95 text-sm sm:text-base"
             >
-              <i className="fa-solid fa-phone text-[#561868]"></i>
+              <i className="fa-solid fa-phone"></i>
               <span>24/7 Care Helpline: +1 781-226-9910</span>
             </a>
           </div>
         </div>
-        <SnowDriftDivider fillColor="#ffffff" className="absolute bottom-0 inset-x-0 z-20" />
       </section>
 
       {/* Locations Grid */}
-      <section className="py-16 md:py-24 bg-white border-b border-purple-100">
+      <section className="py-16 md:py-24 bg-white border-b border-gray-100">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-4">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-gray-900">
@@ -86,15 +79,15 @@ export default function LocationsHub() {
               return (
                 <div
                   key={loc.slug}
-                  className={`rounded-2xl p-6 border transition-all duration-300 flex flex-col justify-between relative ${
+                  className={`rounded-2xl p-6 border transition-all duration-300 flex flex-col justify-between ${
                     isHQ
-                      ? "bg-purple-50/70 border-[#76248a] shadow-md ring-2 ring-[#fde047]"
-                      : "xmas-snow-card hover:border-[#76248a]/50"
+                      ? "bg-purple-50/60 border-[#76248a] shadow-md ring-2 ring-[#76248a]/20"
+                      : "bg-white border-gray-200 hover:border-[#76248a]/50 hover:shadow-md"
                   }`}
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <span className="text-xs font-black uppercase tracking-wider text-[#76248a] bg-white px-3 py-1 rounded-full border border-purple-200">
+                      <span className="text-xs font-black uppercase tracking-wider text-[#76248a] bg-white px-3 py-1 rounded-full border border-[#76248a]/20">
                         {isHQ ? "★ Headquarters" : loc.county}
                       </span>
                       <span className="text-xs font-semibold text-gray-500">
@@ -116,7 +109,7 @@ export default function LocationsHub() {
                     </p>
                   </div>
 
-                  <div className="pt-6 mt-4 border-t border-purple-100 flex items-center justify-between">
+                  <div className="pt-6 mt-4 border-t border-gray-100 flex items-center justify-between">
                     <Link
                       to={`/locations/${loc.slug}`}
                       className="text-sm font-bold text-[#76248a] hover:text-[#561868] inline-flex items-center gap-1.5"
@@ -124,7 +117,7 @@ export default function LocationsHub() {
                       <span>View {loc.cityName} Care Page</span>
                       <i className="fa-solid fa-arrow-right text-xs"></i>
                     </Link>
-                    <span className="text-[11px] font-bold bg-[#40ddd3]/20 text-[#0f766e] px-2 py-0.5 rounded-full">
+                    <span className="text-[11px] font-bold bg-[#40ddd3]/20 text-[#0f5c56] px-2 py-0.5 rounded-full">
                       CNAs Available
                     </span>
                   </div>
@@ -134,7 +127,7 @@ export default function LocationsHub() {
           </div>
 
           {/* Quick FAQ / Guidance */}
-          <div className="xmas-snow-card rounded-3xl p-8 max-w-4xl mx-auto space-y-4 relative overflow-hidden">
+          <div className="bg-gray-50 rounded-3xl p-8 max-w-4xl mx-auto border border-gray-200 space-y-4">
             <h3 className="text-xl font-bold text-gray-900">
               Don't See Your Exact Massachusetts Town Listed?
             </h3>

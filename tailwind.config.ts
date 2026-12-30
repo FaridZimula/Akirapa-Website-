@@ -25,9 +25,6 @@ export default {
           cyan: "#40ddd3",
           darkPurple: "#561868",
           lightCyan: "#e6faf8",
-          christmasGold: "#f59e0b",
-          snowWhite: "#fffafa",
-          winterSky: "#f0f9ff",
         },
         primary: {
           DEFAULT: "hsl(var(--primary))",

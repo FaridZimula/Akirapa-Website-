@@ -1,5 +1,4 @@
 import { useState, useRef, useEffect } from "react";
-import { SantaHatOrnament } from "@/components/christmas/SantaHatOrnament";
 
 declare global {
   interface Window {
@@ -147,10 +146,9 @@ export const ChatBot = () => {
       {!isOpen && (
         <button
           onClick={toggleChat}
-          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#76248a] to-[#561868] hover:from-[#561868] hover:to-[#76248a] text-white shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group border-2 border-[#fde047] focus:outline-none focus:ring-2 focus:ring-[#76248a]/50"
+          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#76248a] hover:bg-[#561868] text-white shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group border-2 border-white focus:outline-none focus:ring-2 focus:ring-[#76248a]/50"
           aria-label="Open Live Chatbot"
         >
-          <SantaHatOrnament className="w-7 h-7 -top-3.5 -left-1.5" />
           <div className="absolute -top-1 -right-1 w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full bg-[#40ddd3] border-2 border-white animate-pulse" />
           <i className="fa-solid fa-robot text-xl sm:text-2xl text-white transition-transform group-hover:rotate-12"></i>
         </button>
@@ -158,19 +156,18 @@ export const ChatBot = () => {
 
       {/* Interactive Floating Chat Window */}
       {isOpen && (
-        <div className="w-[calc(100vw-2rem)] sm:w-[380px] max-w-[380px] h-[520px] max-h-[75vh] bg-white rounded-3xl shadow-2xl border border-purple-100 flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-300">
+        <div className="w-[calc(100vw-2rem)] sm:w-[380px] max-w-[380px] h-[520px] max-h-[75vh] bg-white rounded-3xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-300">
           {/* Header */}
-          <div className="bg-gradient-to-r from-[#561868] via-[#76248a] to-[#561868] text-white p-4 flex items-center justify-between shadow-md border-b border-purple-900/20">
+          <div className="bg-[#76248a] text-white p-4 flex items-center justify-between shadow-md">
             <div className="flex items-center gap-3">
-              <div className="relative w-10 h-10 rounded-2xl bg-white/20 flex items-center justify-center border border-[#fde047]/60">
-                <SantaHatOrnament className="w-6 h-6 -top-2.5 -left-1.5" />
+              <div className="w-10 h-10 rounded-2xl bg-white/20 flex items-center justify-center border border-white/30">
                 <i className="fa-solid fa-robot text-lg text-white"></i>
               </div>
               <div>
                 <h3 className="font-extrabold text-sm leading-tight text-white">Akirapa Assistant</h3>
                 <div className="flex items-center gap-1.5 pt-0.5">
                   <span className="w-2 h-2 rounded-full bg-[#40ddd3] animate-pulse"></span>
-                  <span className="text-[11px] text-white/95 font-medium">24/7 Support Online</span>
+                  <span className="text-[11px] text-white/90 font-medium">24/7 Support Online</span>
                 </div>
               </div>
             </div>
@@ -193,7 +190,7 @@ export const ChatBot = () => {
           </div>
 
           {/* Messages Area */}
-          <div className="flex-1 p-4 overflow-y-auto space-y-3.5 bg-[#f0f9ff]/50 text-xs">
+          <div className="flex-1 p-4 overflow-y-auto space-y-3.5 bg-gray-50/60 text-xs">
             {messages.map((msg) => (
               <div
                 key={msg.id}
@@ -208,13 +205,13 @@ export const ChatBot = () => {
                   className={`max-w-[80%] p-3.5 rounded-2xl space-y-1 ${
                     msg.sender === "user"
                       ? "bg-[#76248a] text-white rounded-br-none shadow-sm"
-                      : "bg-white text-gray-800 rounded-bl-none border border-purple-100 shadow-sm"
+                      : "bg-white text-gray-800 rounded-bl-none border border-gray-100 shadow-sm"
                   }`}
                 >
                   <p className="leading-relaxed">{msg.text}</p>
                   <span
                     className={`block text-[10px] text-right ${
-                      msg.sender === "user" ? "text-white/80" : "text-gray-400"
+                      msg.sender === "user" ? "text-white/70" : "text-gray-400"
                     }`}
                   >
                     {msg.timestamp}
@@ -226,10 +223,10 @@ export const ChatBot = () => {
           </div>
 
           {/* Quick Action Chips */}
-          <div className="p-2.5 bg-white border-t border-purple-100 flex flex-wrap gap-1.5 text-[11px]">
+          <div className="p-2.5 bg-white border-t border-gray-100 flex flex-wrap gap-1.5 text-[11px]">
             <button
               onClick={() => handleSend("Tell me about care services")}
-              className="px-3 py-1.5 rounded-full bg-purple-50/70 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-purple-100"
+              className="px-3 py-1.5 rounded-full bg-gray-100 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group"
             >
               <span className="w-4 h-4 rounded-full bg-[#76248a] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
                 <i className="fa-solid fa-heart text-white group-hover:text-[#76248a]"></i>
@@ -239,7 +236,7 @@ export const ChatBot = () => {
 
             <button
               onClick={() => handleSend("How can I schedule a free assessment?")}
-              className="px-3 py-1.5 rounded-full bg-purple-50/70 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-purple-100"
+              className="px-3 py-1.5 rounded-full bg-gray-100 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group"
             >
               <span className="w-4 h-4 rounded-full bg-[#76248a] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
                 <i className="fa-solid fa-calendar-check text-white group-hover:text-[#76248a]"></i>
@@ -249,7 +246,7 @@ export const ChatBot = () => {
 
             <button
               onClick={() => handleSend("What is your helpline phone number?")}
-              className="px-3 py-1.5 rounded-full bg-purple-50/70 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group border border-purple-100"
+              className="px-3 py-1.5 rounded-full bg-gray-100 hover:bg-[#76248a] hover:text-white text-gray-700 transition-colors font-medium flex items-center gap-1.5 group"
             >
               <span className="w-4 h-4 rounded-full bg-[#76248a] group-hover:bg-white flex items-center justify-center text-[9px] shrink-0">
                 <i className="fa-solid fa-phone text-white group-hover:text-[#76248a]"></i>
@@ -264,7 +261,7 @@ export const ChatBot = () => {
               e.preventDefault();
               handleSend();
             }}
-            className="p-3 bg-white border-t border-purple-100 flex items-center gap-2"
+            className="p-3 bg-white border-t border-gray-100 flex items-center gap-2"
           >
             <input
               type="text"

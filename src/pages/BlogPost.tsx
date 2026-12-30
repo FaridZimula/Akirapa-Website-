@@ -5,9 +5,6 @@ import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { useData } from "@/context/DataContext";
 import FacebookVideoEmbed from "@/components/blog/FacebookVideoEmbed";
-import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
-import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
-import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 
 const parseBoldText = (text: string) => {
   const parts = text.split(/(\*\*.*?\*\*)/g);
@@ -35,7 +32,7 @@ const renderArticleContent = (content: string) => {
           {currentList.map((item, idx) => (
             <div
               key={idx}
-              className="flex items-start gap-4 p-4 rounded-2xl bg-purple-50/40 border border-purple-100 shadow-xs hover:border-[#76248a]/40 transition-colors text-left"
+              className="flex items-start gap-4 p-4 rounded-2xl bg-gray-50/90 border border-gray-200/80 shadow-xs hover:border-[#76248a]/40 transition-colors text-left"
             >
               <div className="flex-shrink-0 w-8 h-8 rounded-xl bg-[#76248a] text-white font-black flex items-center justify-center text-sm shadow-sm mt-0.5">
                 {item.num ? item.num : <i className="fa-solid fa-check text-xs"></i>}
@@ -194,33 +191,28 @@ const BlogPostPage = () => {
       )}
 
       {/* Hero */}
-      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
-        <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-20" />
-        <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none z-0" />
-        <div className="hidden lg:block absolute top-14 right-8 w-52 opacity-90 pointer-events-none z-10">
-          <SantaSleighIllustration className="w-full h-auto" />
-        </div>
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src={post.image}
             alt={post.title}
-            className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105"
+            className="w-full h-full object-cover opacity-[0.29] mix-blend-luminosity scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#76248a]/70 via-[#561868]/65 to-[#76248a]/80" />
+          <div className="absolute inset-0 bg-[#76248a]/70" />
         </div>
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-4">
-          <div className="flex items-center gap-2 text-xs text-white/80 font-medium">
+          <div className="flex items-center gap-2 text-xs text-white/70 font-medium">
             <Link to="/blog" className="hover:text-white transition-colors">
               Blog
             </Link>
             <span>›</span>
-            <span className="text-white/95">{post.category}</span>
+            <span className="text-white/90">{post.category}</span>
           </div>
           {post.isBreaking && (
-            <div className="inline-flex items-center gap-2 rounded-full bg-[#dc2626] px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-md ring-2 ring-[#fde047]/80">
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#561868] px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-md ring-2 ring-[#40ddd3]/80">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fef08a] opacity-90" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#fef08a]" />
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#40ddd3] opacity-90" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#40ddd3]" />
               </span>
               <span>Official State Approval</span>
             </div>
@@ -228,7 +220,7 @@ const BlogPostPage = () => {
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight max-w-3xl">
             {post.title}
           </h1>
-          <div className="flex flex-wrap items-center gap-4 text-xs text-white/90 font-medium pt-1">
+          <div className="flex flex-wrap items-center gap-4 text-xs text-white/80 font-medium pt-1">
             <span className="flex items-center gap-1.5">
               <i className="fa-solid fa-user text-[#40ddd3]"></i>
               {post.author}
@@ -241,7 +233,7 @@ const BlogPostPage = () => {
               <i className="fa-solid fa-clock text-[#40ddd3]"></i>
               {post.readTime}
             </span>
-            <span className="bg-white/20 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide border border-white/20">
+            <span className="bg-white/20 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide">
               {post.category}
             </span>
             <span className="flex items-center gap-1.5 bg-[#40ddd3]/20 text-[#40ddd3] text-xs font-bold px-3 py-1 rounded-full border border-[#40ddd3]/40">
@@ -250,17 +242,16 @@ const BlogPostPage = () => {
             </span>
           </div>
         </div>
-        <SnowDriftDivider fillColor="#f0f9ff" className="z-10" />
       </section>
 
       {/* Article Body */}
-      <section className="section-padding xmas-winter-sky">
+      <section className="section-padding bg-gray-50">
         <div className="container-narrow mx-auto">
           <div className="grid lg:grid-cols-12 gap-10 items-start">
 
             {/* Main Content */}
             <article className="lg:col-span-8">
-              <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 md:p-12 space-y-6">
+              <div className="bg-white rounded-3xl p-5 sm:p-8 md:p-12 shadow-xl border border-gray-100 space-y-6">
                 {/* Featured Image or Local Video */}
                 {post.videoUrl ? (
                   <div className="rounded-2xl overflow-hidden bg-gradient-to-b from-[#230435] via-[#350a4e] to-[#0f3d47] w-full shadow-xl border-2 border-[#40ddd3]/50 flex items-center justify-center">
@@ -280,7 +271,7 @@ const BlogPostPage = () => {
                   <div
                     className={`rounded-2xl overflow-hidden w-full shadow-md ${
                       post.isBreaking
-                        ? "bg-[#2e0744] border-2 border-[#fde047]/60 flex items-center justify-center max-h-[680px]"
+                        ? "bg-[#2e0744] border-2 border-[#40ddd3]/60 flex items-center justify-center max-h-[680px]"
                         : "h-52 sm:h-80 md:h-96"
                     }`}
                   >
@@ -297,7 +288,7 @@ const BlogPostPage = () => {
                 )}
 
                 {/* Excerpt highlight */}
-                <p className="font-semibold text-lg text-gray-900 text-left border-l-4 border-[#76248a] pl-4 py-1 bg-purple-50/70 rounded-r-xl">
+                <p className="font-semibold text-lg text-gray-900 text-left border-l-4 border-[#76248a] pl-4 py-1 bg-[#76248a]/5 rounded-r-xl">
                   {post.excerpt}
                 </p>
 
@@ -336,7 +327,7 @@ const BlogPostPage = () => {
                 )}
 
                 {/* CTA Box */}
-                <div className="p-6 rounded-2xl bg-purple-50/70 border border-purple-200 mt-8 text-left space-y-2">
+                <div className="p-6 rounded-2xl bg-[#76248a]/5 border border-[#76248a]/20 mt-8 text-left space-y-2">
                   <h3 className="font-bold text-[#76248a] text-lg text-left">
                     Need Dedicated Care Support in Burlington, MA?
                   </h3>
@@ -347,18 +338,18 @@ const BlogPostPage = () => {
                     <Button asChild className="bg-[#76248a] hover:bg-[#561868] text-white font-bold rounded-xl">
                       <Link to="/contact">Schedule Free Assessment</Link>
                     </Button>
-                    <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] hover:bg-purple-50 rounded-xl">
+                    <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] rounded-xl">
                       <Link to="/contact">View Burlington Office</Link>
                     </Button>
-                    <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] hover:bg-purple-50 rounded-xl">
+                    <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] rounded-xl">
                       <a href="tel:+17812269910">Call +1 781-226-9910</a>
                     </Button>
                   </div>
                 </div>
 
                 {/* Back Link */}
-                <div className="pt-4 border-t border-purple-100">
-                  <Button asChild variant="outline" className="border-[#76248a] text-[#76248a] hover:bg-purple-50">
+                <div className="pt-4 border-t border-gray-200">
+                  <Button asChild variant="outline" className="border-[#76248a] text-[#76248a]">
                     <Link to="/blog">← Back to All Articles</Link>
                   </Button>
                 </div>
@@ -368,7 +359,7 @@ const BlogPostPage = () => {
             {/* Sidebar */}
             <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
               {/* More Articles */}
-              <div className="xmas-snow-card rounded-3xl p-6 space-y-5">
+              <div className="bg-white rounded-3xl p-6 shadow-md border border-gray-100 space-y-5">
                 <h2 className="font-black text-gray-900 text-lg">More Articles</h2>
                 <div className="space-y-4">
                   {otherPosts.map((p) => (
@@ -377,7 +368,7 @@ const BlogPostPage = () => {
                       to={`/blog/${p.slug}`}
                       className="flex items-start gap-3 group"
                     >
-                      <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 border border-purple-100">
+                      <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 border border-gray-100">
                         <img
                           src={p.image}
                           alt={p.title}
@@ -396,19 +387,19 @@ const BlogPostPage = () => {
               </div>
 
               {/* Contact CTA */}
-              <div className="xmas-red-panel text-white p-6 rounded-3xl shadow-lg space-y-4">
+              <div className="bg-[#76248a] text-white p-6 rounded-3xl shadow-lg space-y-4">
                 <i className="fa-solid fa-phone-volume text-3xl text-[#40ddd3]"></i>
                 <h3 className="font-black text-white text-lg leading-snug">
                   Ready for a Free Care Assessment?
                 </h3>
-                <p className="text-white/90 text-sm">
+                <p className="text-white/80 text-sm">
                   Our Burlington care team is available 24/7 to discuss your family's options.
                 </p>
                 <a
                   href="tel:+17812269910"
-                  className="flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] font-extrabold px-5 py-3 rounded-xl transition-all hover:scale-105 text-sm border border-[#fde047]"
+                  className="flex items-center gap-2 bg-[#40ddd3] hover:bg-[#34c4ba] text-white font-extrabold px-5 py-3 rounded-xl transition-all hover:scale-105 text-sm"
                 >
-                  <i className="fa-solid fa-phone text-[#561868]"></i>
+                  <i className="fa-solid fa-phone"></i>
                   Call +1 781-226-9910
                 </a>
               </div>

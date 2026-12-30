@@ -8,9 +8,6 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { useData, JobOpening } from "@/context/DataContext";
-import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
-import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
-import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 
 interface JobOpening {
   id: string;
@@ -335,41 +332,31 @@ const Careers = () => {
         schemaExtra={jobPostingSchemas}
       />
 
-      {/* Hero Header - Bright Christmas Company Purple */}
-      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
-        <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-20" />
-        <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none z-0" />
-        <div className="hidden lg:block absolute top-14 right-8 w-52 opacity-90 pointer-events-none z-10">
-          <SantaSleighIllustration className="w-full h-auto" />
-        </div>
-        {/* Background Image */}
+      {/* Hero Header with 29% Opacity Background Image */}
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-[#76248a] text-white overflow-hidden">
+        {/* Background Image at 29% Opacity */}
         <div className="absolute inset-0 z-0">
           <img
             src="/CARE GIVER  (17).jpg"
             alt="Akirapa Caregivers Careers"
-            className="w-full h-full object-cover opacity-[0.22] mix-blend-luminosity scale-105"
+            className="w-full h-full object-cover opacity-[0.29] mix-blend-luminosity scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#76248a]/70 via-[#561868]/65 to-[#76248a]/80" />
+          <div className="absolute inset-0 bg-[#76248a]/70" />
         </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md text-[#fef08a] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border border-[#fde047]/40">
-            <i className="fa-solid fa-snowflake text-[#40ddd3]"></i>
-            <span>Hiring Compassionate Professionals</span>
-          </div>
-          <h1 className="text-4xl sm:text-5xl font-black text-white drop-shadow-sm">
+          <h1 className="text-4xl sm:text-5xl font-black text-white">
             Join the Akirapa Home Care Team
           </h1>
-          <p className="text-white/95 text-lg max-w-2xl mx-auto font-medium">
+          <p className="text-white/90 text-lg max-w-2xl mx-auto font-medium">
             Build a rewarding career helping seniors live with dignity, comfort, and independence in Burlington, MA and surrounding communities.
           </p>
         </div>
-        <SnowDriftDivider fillColor={activeDetailJob ? "#f0f9ff" : "#ffffff"} className="z-10" />
       </section>
 
       {/* Employee Benefits Cards Section (Hidden when viewing a specific job detail) */}
       {!activeDetailJob && (
-        <section className="py-12 bg-white border-b border-purple-100">
+        <section className="py-12 bg-white border-b border-gray-100">
           <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div className="text-center max-w-2xl mx-auto space-y-2">
               <h2 className="text-3xl font-extrabold text-[#76248a] tracking-tight">
@@ -381,7 +368,7 @@ const Careers = () => {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
+              <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 space-y-2 text-left">
                 <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-dollar-sign"></i>
                 </div>
@@ -391,7 +378,7 @@ const Careers = () => {
                 </p>
               </div>
 
-              <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
+              <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 space-y-2 text-left">
                 <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-clock"></i>
                 </div>
@@ -401,7 +388,7 @@ const Careers = () => {
                 </p>
               </div>
 
-              <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
+              <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 space-y-2 text-left">
                 <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-graduation-cap"></i>
                 </div>
@@ -411,7 +398,7 @@ const Careers = () => {
                 </p>
               </div>
 
-              <div className="xmas-snow-card p-6 rounded-2xl space-y-2 text-left">
+              <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 space-y-2 text-left">
                 <div className="w-10 h-10 rounded-xl bg-[#76248a] text-white flex items-center justify-center font-bold text-lg mb-2 shadow-xs">
                   <i className="fa-solid fa-headset"></i>
                 </div>
@@ -426,7 +413,7 @@ const Careers = () => {
       )}
 
       {/* Main Section: Switch Between All Job Board Listings and Specific Job Detail & Quick Application */}
-      <section className="section-padding xmas-winter-sky">
+      <section className="section-padding bg-gray-50">
         <div className="container-narrow mx-auto space-y-8">
           
           {activeDetailJob ? (
@@ -451,7 +438,7 @@ const Careers = () => {
               </div>
 
               {/* Job Header Card */}
-              <div className="xmas-snow-card rounded-3xl p-5 sm:p-8 space-y-4">
+              <div className="bg-white rounded-3xl p-5 sm:p-8 shadow-sm border border-gray-200 space-y-4">
                 <h2 className="text-2xl sm:text-4xl font-extrabold text-[#76248a] tracking-tight leading-tight">
                   {activeDetailJob.title}
                 </h2>
@@ -484,10 +471,10 @@ const Careers = () => {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 
                 {/* Left Column: Comprehensive Job Description & Culture */}
-                <div className="lg:col-span-7 xmas-snow-card rounded-3xl p-5 sm:p-8 space-y-6 sm:space-y-8 text-left">
+                <div className="lg:col-span-7 bg-white rounded-3xl p-5 sm:p-8 shadow-sm border border-gray-200 space-y-6 sm:space-y-8 text-left">
                   
                   {/* Culture Headline */}
-                  <div className="space-y-3 border-b border-purple-100 pb-6">
+                  <div className="space-y-3 border-b border-gray-100 pb-6">
                     <h3 className="text-2xl font-extrabold text-[#76248a] leading-snug">
                       There is something different about Akirapa. Our Caregivers feel it right away.
                     </h3>
@@ -514,7 +501,7 @@ const Careers = () => {
                   </div>
 
                   {/* What we offer */}
-                  <div className="space-y-3 border-b border-purple-100 pb-6">
+                  <div className="space-y-3 border-b border-gray-100 pb-6">
                     <h4 className="text-lg font-bold text-gray-900">What we offer</h4>
                     <ul className="space-y-2 text-sm text-gray-700">
                       <li className="flex items-start gap-2">
@@ -545,7 +532,7 @@ const Careers = () => {
                   </div>
 
                   {/* Who does well here */}
-                  <div className="space-y-3 border-b border-purple-100 pb-6">
+                  <div className="space-y-3 border-b border-gray-100 pb-6">
                     <h4 className="text-lg font-bold text-gray-900">Who does well here</h4>
                     <p className="text-gray-700 text-sm leading-relaxed">
                       You have a personal reason you do this work. You communicate warmly and listen well. You are flexible about travel and scheduling. You show up for every client the way you would want someone to show up for the people you love most. You will be proud of the caregivers you work alongside.
@@ -553,7 +540,7 @@ const Careers = () => {
                   </div>
 
                   {/* What we need from you */}
-                  <div className="space-y-3 border-b border-purple-100 pb-6">
+                  <div className="space-y-3 border-b border-gray-100 pb-6">
                     <h4 className="text-lg font-bold text-gray-900">What we need from you</h4>
                     <ul className="space-y-2 text-sm text-gray-700">
                       {activeDetailJob.requirements.map((req, idx) => (
@@ -582,10 +569,10 @@ const Careers = () => {
 
                 {/* Right Column: Sticky Quick 3-Minute Application Form (Matching Screenshots) */}
                 <div className="lg:col-span-5 space-y-6 text-left">
-                  <div className="xmas-snow-card rounded-3xl overflow-hidden">
+                  <div className="rounded-3xl overflow-hidden shadow-xl border border-gray-200 bg-white">
                     
                     {/* Header */}
-                    <div className="bg-gradient-to-r from-[#76248a] to-[#561868] text-white p-6 text-center space-y-1">
+                    <div className="bg-[#76248a] text-white p-6 text-center space-y-1">
                       <h3 className="text-xl font-extrabold text-white">Apply Now</h3>
                       <p className="text-[#40ddd3] text-xs font-semibold">
                         with our quick 3 minute Application!
@@ -778,7 +765,7 @@ const Careers = () => {
                   </div>
 
                   {/* Sidebar Job Alerts Card */}
-                  <div className="xmas-snow-card rounded-2xl overflow-hidden">
+                  <div className="rounded-2xl overflow-hidden border border-gray-200 shadow-md">
                     <div className="bg-[#76248a] text-white p-4 font-bold text-center text-sm">
                       Sign Up For Job Alerts!
                     </div>
@@ -856,7 +843,7 @@ const Careers = () => {
               </div>
 
               {/* Search & Filters Controls Container */}
-              <div className="xmas-snow-card p-6 rounded-2xl space-y-4 text-left">
+              <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm space-y-4 text-left">
                 {/* Search Input Row */}
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                   <div className="relative flex-1">
@@ -865,7 +852,7 @@ const Careers = () => {
                       placeholder="Search for job titles or locations..."
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
-                      className="pl-10 h-12 rounded-xl bg-gray-50 border-purple-100 text-gray-800 text-sm focus:ring-[#40ddd3]"
+                      className="pl-10 h-12 rounded-xl bg-gray-50 border-gray-200 text-gray-800 text-sm focus:ring-[#40ddd3]"
                     />
                     <i className="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-sm"></i>
                   </div>
@@ -886,7 +873,7 @@ const Careers = () => {
                   <select
                     value={cityFilter}
                     onChange={(e) => setCityFilter(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="All">All Cities</option>
                     <option value="Burlington">Burlington, MA</option>
@@ -899,7 +886,7 @@ const Careers = () => {
                   <select
                     value={employmentTypeFilter}
                     onChange={(e) => setEmploymentTypeFilter(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="All">Employment Type</option>
                     <option value="Full Time">Full Time</option>
@@ -911,7 +898,7 @@ const Careers = () => {
                   <select
                     value={payTypeFilter}
                     onChange={(e) => setPayTypeFilter(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="All">Pay Frequency</option>
                     <option value="Hourly">Hourly Rate</option>
@@ -921,7 +908,7 @@ const Careers = () => {
                   <select
                     value={sortBy}
                     onChange={(e) => setSortBy(e.target.value)}
-                    className="h-10 px-3 rounded-lg bg-gray-50 border border-purple-100 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
+                    className="h-10 px-3 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium focus:ring-[#40ddd3]"
                   >
                     <option value="recent">Sort By: Recent</option>
                     <option value="title">Sort By: Title</option>
@@ -930,7 +917,7 @@ const Careers = () => {
                 </div>
 
                 {/* Jobs Status Counter Bar */}
-                <div className="pt-2 border-t border-purple-100 flex items-center justify-between text-xs text-gray-500 italic">
+                <div className="pt-2 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500 italic">
                   <span>Number of Jobs: <strong className="text-gray-800 not-italic font-bold">{filteredJobs.length}</strong></span>
                   <span>Click any title or Apply Now to open full job details</span>
                 </div>
@@ -940,9 +927,9 @@ const Careers = () => {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 
                 {/* Left Column: List of Job Openings */}
-                <div className="lg:col-span-8 xmas-snow-card rounded-2xl p-6 sm:p-8 text-left space-y-6">
+                <div className="lg:col-span-8 bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 text-left space-y-6">
                   {filteredJobs.length > 0 ? (
-                    <div className="divide-y divide-purple-100">
+                    <div className="divide-y divide-gray-100">
                       {filteredJobs.map((job) => (
                         <div key={job.id} className="py-6 first:pt-0 last:pb-0 space-y-3">
                           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -993,8 +980,8 @@ const Careers = () => {
                 <div className="lg:col-span-4 space-y-6 text-left">
                   
                   {/* Sidebar Card 1: Job Alerts */}
-                  <div className="xmas-snow-card rounded-2xl overflow-hidden">
-                    <div className="bg-gradient-to-r from-[#76248a] to-[#561868] text-white p-4 font-bold text-center text-base tracking-wide">
+                  <div className="rounded-2xl overflow-hidden border border-gray-200 shadow-md">
+                    <div className="bg-[#76248a] text-white p-4 font-bold text-center text-base tracking-wide">
                       Sign Up For Job Alerts!
                     </div>
                     <div className="bg-white p-6 space-y-4">
@@ -1062,8 +1049,8 @@ const Careers = () => {
                   </div>
 
                   {/* Sidebar Card 2: Resources & Culture */}
-                  <div className="xmas-snow-card rounded-2xl p-6 space-y-4">
-                    <h4 className="font-bold text-base border-b border-purple-100 pb-3 text-[#76248a]">
+                  <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-md space-y-4">
+                    <h4 className="font-bold text-gray-900 text-base border-b border-gray-100 pb-3 text-[#76248a]">
                       Resources & Culture
                     </h4>
                     <ul className="space-y-3 text-xs font-semibold text-gray-700">

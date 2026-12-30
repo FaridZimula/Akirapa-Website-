@@ -5,9 +5,6 @@ import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
-import { ChristmasGarlandStrip } from "@/components/christmas/ChristmasGarlandStrip";
-import { SnowDriftDivider } from "@/components/christmas/SnowDriftDivider";
-import { SantaSleighIllustration } from "@/components/christmas/SantaSleighIllustration";
 
 interface TrapQuestion {
   id: string;
@@ -159,17 +156,15 @@ export default function QuestionsToAsk() {
         ]}
       />
 
-      {/* Header Banner - Bright Christmas */}
-      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 xmas-bright-hero text-white overflow-hidden">
-        <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-20" />
-        <div className="absolute inset-0 xmas-snow-dots opacity-40 pointer-events-none z-0" />
-        <div className="hidden lg:block absolute top-14 right-8 w-52 opacity-90 pointer-events-none z-10">
-          <SantaSleighIllustration className="w-full h-auto" />
+      {/* Header Banner */}
+      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-[#76248a] via-[#561868] to-[#3a0d48] text-white overflow-hidden">
+        <div className="absolute inset-0 z-0 opacity-15">
+          <div className="absolute inset-0 bg-[radial-gradient(#40ddd3_1px,transparent_1px)] [background-size:24px_24px]"></div>
         </div>
 
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-[#561868] font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
-            <i className="fa-solid fa-list-check text-sm text-[#561868]"></i>
+          <div className="inline-flex items-center gap-2 bg-[#40ddd3] text-gray-950 font-black px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow-sm">
+            <i className="fa-solid fa-list-check text-sm"></i>
             Objective Consumer Guide
           </div>
 
@@ -177,28 +172,27 @@ export default function QuestionsToAsk() {
             10 Questions to Ask Any Home Care Agency (Before Signing Anything)
           </h1>
 
-          <p className="text-base sm:text-lg md:text-xl text-white/95 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
             When you're searching for in-home care for an aging parent, glossy brochures all sound identical. Use this fair, objective checklist to uncover the truth about caregiver vetting, contracts, GPS verification, and hidden fees.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button
               onClick={() => window.print()}
-              className="bg-white hover:bg-purple-50 text-gray-900 font-bold px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-sm transition-all"
+              className="bg-white hover:bg-gray-100 text-gray-900 font-bold px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-sm transition-all"
             >
               <i className="fa-solid fa-print text-[#76248a]"></i>
               <span>Print This Checklist</span>
             </button>
-            <Button asChild variant="outline" className="border-2 border-white/70 text-white hover:bg-white hover:text-[#76248a] font-bold px-5 py-2.5 rounded-xl text-sm">
+            <Button asChild variant="outline" className="border-2 border-white/60 text-white hover:bg-white hover:text-[#76248a] font-bold px-5 py-2.5 rounded-xl text-sm">
               <Link to="/pricing">See Our Transparent Pricing</Link>
             </Button>
           </div>
         </div>
-        <SnowDriftDivider fillColor="#ffffff" className="z-10" />
       </section>
 
       {/* Filter and Overview */}
-      <section className="bg-white border-b border-purple-100 py-6 sticky top-20 z-20 shadow-2xs">
+      <section className="bg-white border-b border-gray-100 py-6 sticky top-20 z-20 shadow-2xs">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-gray-700">
             <i className="fa-solid fa-filter text-[#76248a]"></i>
@@ -218,7 +212,7 @@ export default function QuestionsToAsk() {
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
                   activeCategory === tab.id
                     ? "bg-[#76248a] text-white shadow-xs"
-                    : "bg-purple-50 text-gray-700 hover:bg-purple-100 border border-purple-100"
+                    : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                 }`}
               >
                 {tab.label}
@@ -229,24 +223,24 @@ export default function QuestionsToAsk() {
       </section>
 
       {/* Main Questions List */}
-      <section className="py-16 sm:py-20 xmas-winter-sky">
+      <section className="py-16 sm:py-20 bg-gray-50">
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl space-y-8">
           
           {filteredQuestions.map((item) => (
             <div
               key={item.id}
-              className="xmas-snow-card rounded-3xl p-6 sm:p-8 hover:shadow-md transition-all"
+              className="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all"
             >
               <div className="flex items-center justify-between gap-4 mb-4">
                 <div className="flex items-center gap-3">
-                  <span className="w-10 h-10 rounded-2xl bg-purple-50 text-[#76248a] border border-purple-200 font-mono font-black text-sm flex items-center justify-center shrink-0">
+                  <span className="w-10 h-10 rounded-2xl bg-purple-100 text-[#76248a] font-mono font-black text-sm flex items-center justify-center shrink-0">
                     {item.number}
                   </span>
-                  <Badge variant="outline" className="border-purple-100 text-xs font-bold text-gray-600 bg-purple-50/40">
+                  <Badge variant="outline" className="border-gray-200 text-xs font-bold text-gray-600 bg-gray-50">
                     {item.category}
                   </Badge>
                 </div>
-                <span className="text-xs font-bold text-[#0f766e] bg-[#40ddd3]/15 px-2.5 py-1 rounded-full border border-[#40ddd3]/40">
+                <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
                   Fair Test Question
                 </span>
               </div>
@@ -307,17 +301,16 @@ export default function QuestionsToAsk() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="relative py-16 xmas-bright-hero text-white text-center overflow-hidden">
-        <ChristmasGarlandStrip className="absolute top-0 left-0 right-0 z-10" />
-        <div className="container-narrow mx-auto px-4 max-w-3xl space-y-5 relative z-10 pt-4">
+      <section className="py-16 bg-gradient-to-r from-[#76248a] to-[#561868] text-white text-center">
+        <div className="container-narrow mx-auto px-4 max-w-3xl space-y-5">
           <h2 className="text-2xl sm:text-3xl font-black">
             Put Us to the Test
           </h2>
-          <p className="text-white/95 text-sm sm:text-base leading-relaxed">
+          <p className="text-white/90 text-sm sm:text-base leading-relaxed">
             Call our team and ask us every single one of these 10 questions. We believe total transparency is the only way to earn a family's trust.
           </p>
           <div className="flex flex-wrap justify-center gap-4 pt-2">
-            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-[#561868] border-2 border-[#fde047] font-black px-6 rounded-xl shadow-md button-shimmer">
+            <Button asChild size="lg" className="bg-[#40ddd3] hover:bg-[#34c4ba] text-gray-950 font-black px-6 rounded-xl shadow-md button-shimmer">
               <Link to="/contact">Schedule Free Consultation</Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-[#76248a] font-bold px-6 rounded-xl">
