@@ -60,11 +60,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12 text-center sm:text-left">
           {/* Brand Column */}
           <div className="space-y-4 flex flex-col items-center sm:items-start">
-            <Link to="/" className="inline-block py-2 max-w-[280px]">
+            <Link to="/" className="inline-block max-w-[260px]">
               <img
                 src="/footer-logo.png"
                 alt="Akirapa Home Care"
-                className="h-16 sm:h-20 w-auto max-w-[240px] sm:max-w-[280px] object-contain transition-transform hover:scale-105"
+                width={621}
+                height={272}
+                className="h-20 sm:h-24 w-auto max-w-full object-contain object-center sm:object-left transition-transform hover:scale-105"
               />
             </Link>
             <p className="text-white/90 text-sm sm:text-base leading-relaxed max-w-sm">
