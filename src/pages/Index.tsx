@@ -23,18 +23,18 @@ const heroHeadlineContainerVariants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.085,
-      delayChildren: 0.08,
+      staggerChildren: 0.09,
+      delayChildren: 0.05,
     },
   },
 };
 
 const heroHeadlineWordVariants = {
   hidden: {
-    y: "110%",
+    y: "115%",
     opacity: 0,
-    rotateZ: 1.5,
-    filter: "blur(6px)",
+    rotateZ: 3,
+    filter: "blur(8px)",
   },
   visible: {
     y: "0%",
@@ -42,7 +42,7 @@ const heroHeadlineWordVariants = {
     rotateZ: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.85,
+      duration: 0.75,
       ease: [0.22, 1, 0.36, 1] as const,
     },
   },
@@ -327,22 +327,38 @@ const Index = () => {
         <div className="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full">
           <div className="max-w-2xl lg:max-w-3xl space-y-6 text-left">
             <div className="space-y-4">
-              <motion.div
-                animate={shouldReduceMotion ? undefined : { y: [0, -3.5, 0] }}
-                transition={
-                  shouldReduceMotion
-                    ? undefined
-                    : { duration: 6, ease: "easeInOut", repeat: Infinity, delay: 1.3 }
-                }
+              <motion.h1
+                variants={shouldReduceMotion ? undefined : heroHeadlineContainerVariants}
+                initial={shouldReduceMotion ? false : "hidden"}
+                animate="visible"
+                className="text-4xl lg:text-5xl font-black text-[#76248a] tracking-tight leading-[1.15] text-left"
               >
-                <motion.h1
-                  variants={shouldReduceMotion ? undefined : heroHeadlineContainerVariants}
-                  initial={shouldReduceMotion ? false : "hidden"}
-                  animate="visible"
-                  className="text-4xl lg:text-5xl font-black text-[#76248a] tracking-tight leading-[1.15] text-left"
-                >
-                  {heroHeadlineWords.map((word, index) => (
-                    <span key={word}>
+                {heroHeadlineWords.map((word, index) => (
+                  <span key={word}>
+                    <motion.span
+                      animate={
+                        shouldReduceMotion
+                          ? undefined
+                          : {
+                              y: [0, -10, 0],
+                              scale: [1, 1.06, 1],
+                              rotateZ: [0, -1.8, 0],
+                              opacity: [1, 0.82, 1],
+                            }
+                      }
+                      transition={
+                        shouldReduceMotion
+                          ? undefined
+                          : {
+                              duration: 1.4,
+                              ease: [0.45, 0, 0.55, 1],
+                              repeat: Infinity,
+                              repeatDelay: 2.0,
+                              delay: 1.1 + index * 0.2,
+                            }
+                      }
+                      className="inline-block will-change-transform origin-bottom"
+                    >
                       <span className="inline-block overflow-hidden align-bottom pb-[0.08em] -mb-[0.08em]">
                         <motion.span
                           variants={shouldReduceMotion ? undefined : heroHeadlineWordVariants}
@@ -351,11 +367,11 @@ const Index = () => {
                           {word}
                         </motion.span>
                       </span>
-                      {index < heroHeadlineWords.length - 1 ? " " : null}
-                    </span>
-                  ))}
-                </motion.h1>
-              </motion.div>
+                    </motion.span>
+                    {index < heroHeadlineWords.length - 1 ? " " : null}
+                  </span>
+                ))}
+              </motion.h1>
               <p className="text-xs sm:text-sm font-bold text-gray-500 -mt-2 text-left">
                 Akirapa Home Care · Concierge Home Care Serving Greater Boston
               </p>
