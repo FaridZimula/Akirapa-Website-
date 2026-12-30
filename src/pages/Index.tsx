@@ -1238,13 +1238,13 @@ const Index = () => {
       </section>
 
       {/* Frequently Asked Questions Section with Interactive Accordion */}
-      <section className="py-16 md:py-24 bg-gray-50/70 border-b border-gray-100">
-        <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-12">
-          <div className="text-center max-w-3xl mx-auto space-y-3">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 tracking-tight">
+      <section className="py-10 md:py-14 bg-gray-50/70 border-b border-gray-100">
+        <div className="container-narrow mx-auto px-6 sm:px-12 lg:px-16 space-y-7">
+          <div className="text-center max-w-3xl mx-auto space-y-2">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
               Common Questions About Home Care in Massachusetts
             </h2>
-            <p className="text-gray-600 text-base sm:text-lg">
+            <p className="text-gray-600 text-sm sm:text-base">
               Clear, transparent answers from our Burlington clinical coordination team to help you make informed decisions.
             </p>
           </div>
@@ -1254,26 +1254,26 @@ const Index = () => {
             <BurlingtonCareQuestions />
           </div>
 
-          <div className="max-w-4xl mx-auto space-y-4">
+          <div className="max-w-4xl mx-auto space-y-2">
             {homepageFaqs.map((faq, idx) => {
               const isOpen = openFaq === idx;
               return (
                 <div
                   key={idx}
-                  className="bg-white rounded-2xl border border-gray-200/80 shadow-xs overflow-hidden transition-all duration-200 hover:border-[#76248a]/30"
+                  className="bg-white rounded-xl border border-gray-200/80 shadow-xs overflow-hidden transition-all duration-200 hover:border-[#76248a]/30"
                 >
                   <button
                     type="button"
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
-                    className="w-full p-6 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-[#76248a] transition-colors focus:outline-none"
+                    className="w-full px-4 py-3 text-left flex items-center justify-between gap-3 font-bold text-gray-900 hover:text-[#76248a] transition-colors focus:outline-none"
                   >
-                    <span className="text-base sm:text-lg">{faq.question}</span>
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors ${isOpen ? "bg-[#76248a] text-white" : "bg-gray-100 text-gray-600"}`}>
-                      <i className={`fa-solid ${isOpen ? "fa-minus" : "fa-plus"} text-xs`}></i>
+                    <span className="text-sm sm:text-[15px] leading-snug">{faq.question}</span>
+                    <div className={`w-6 h-6 rounded-full flex items-center justify-center shrink-0 transition-colors ${isOpen ? "bg-[#76248a] text-white" : "bg-gray-100 text-gray-600"}`}>
+                      <i className={`fa-solid ${isOpen ? "fa-minus" : "fa-plus"} text-[10px]`}></i>
                     </div>
                   </button>
                   {isOpen && (
-                    <div className="px-6 pb-6 pt-1 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-gray-100">
+                    <div className="px-4 pb-3 pt-2 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100">
                       {faq.answer}
                     </div>
                   )}
@@ -1282,20 +1282,20 @@ const Index = () => {
             })}
           </div>
 
-          <div className="text-center pt-4">
-            <p className="text-gray-600 text-sm mb-3">
+          <div className="text-center pt-2">
+            <p className="text-gray-600 text-xs sm:text-sm mb-2">
               Have a question specific to your family's care situation?
             </p>
-            <div className="inline-flex flex-wrap gap-4 justify-center">
+            <div className="inline-flex flex-wrap gap-3 justify-center">
               <a
                 href="tel:+17812269910"
-                className="inline-flex items-center gap-2 text-[#76248a] font-black hover:text-[#0d9488] text-base"
+                className="inline-flex items-center gap-2 text-[#76248a] font-black hover:text-[#0d9488] text-sm"
               >
                 <i className="fa-solid fa-phone"></i>
                 <span>Call +1 781-226-9910</span>
               </a>
               <span className="text-gray-400">•</span>
-              <Link to="/contact" className="text-[#76248a] font-bold hover:underline text-base">
+              <Link to="/contact" className="text-[#76248a] font-bold hover:underline text-sm">
                 Request Free Care Consultation
               </Link>
             </div>
