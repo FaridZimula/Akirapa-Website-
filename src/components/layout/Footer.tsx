@@ -82,6 +82,31 @@ const Footer = () => {
               <strong className="text-[#40ddd3] font-bold block mb-0.5">#1 Best Home Care Company in Massachusetts</strong>
               Providing compassionate, licensed in-home care tailored around your schedule. 24/7 peace of mind with AkiVault™ GPS verification.
             </p>
+
+            {/* Partners */}
+            <div className="pt-4 mt-2 border-t border-white/15 w-full flex flex-col items-center sm:items-start">
+              <span className="text-[13px] uppercase font-extrabold tracking-wider text-[#40ddd3] block mb-3 leading-tight">
+                Partners
+              </span>
+              <div className="flex items-center justify-center sm:justify-start gap-5">
+                <img
+                  src="/Associates/mass-gov-seal.png"
+                  alt="Commonwealth of Massachusetts Official Seal"
+                  title="Commonwealth of Massachusetts"
+                  width={229}
+                  height={220}
+                  className="h-14 sm:h-[60px] w-auto object-contain shrink-0 drop-shadow-[0_2px_6px_rgba(0,0,0,0.28)] transition-transform duration-300 hover:scale-105"
+                />
+                <img
+                  src="/Associates/masshealth-962x480.png"
+                  alt="MassHealth"
+                  title="MassHealth — State-Approved HCBS Provider"
+                  width={962}
+                  height={480}
+                  className="h-11 sm:h-12 w-auto object-contain shrink-0 drop-shadow-[0_2px_6px_rgba(0,0,0,0.25)] transition-transform duration-300 hover:scale-105"
+                />
+              </div>
+            </div>
           </div>
 
           {/* Quick Links */}
