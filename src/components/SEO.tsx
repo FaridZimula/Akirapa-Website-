@@ -1,8 +1,15 @@
 import { Helmet } from "react-helmet-async";
+import {
+  SITE_CONFIG,
+  buildFaqSchema,
+  buildOrganizationSchema,
+  buildWebsiteSchema,
+} from "@/data/siteAEO";
+import { detailedServices } from "@/data/detailedServicesData";
 
-const SITE_URL = "https://akirapahomecareus.com";
-const SITE_NAME = "Akirapa Home Care";
-const DEFAULT_OG_IMAGE = `${SITE_URL}/akirapa-og-image.jpg`;
+const SITE_URL = SITE_CONFIG.url;
+const SITE_NAME = SITE_CONFIG.name;
+const DEFAULT_OG_IMAGE = `${SITE_URL}${SITE_CONFIG.ogImagePath}`;
 
 export interface BreadcrumbItem {
   name: string;
@@ -37,156 +44,15 @@ export interface SEOProps {
   googleSiteVerification?: string;
 }
 
-export const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalBusiness", "MedicalOrganization", "LocalBusiness"],
-  "@id": `${SITE_URL}/#organization`,
-  "name": SITE_NAME,
-  "legalName": "Akirapa Home Care Inc.",
-  "url": `${SITE_URL}/`,
-  "logo": {
-    "@type": "ImageObject",
-    "url": `${SITE_URL}/akirapa-logo.png`,
-    "width": "400",
-    "height": "120"
-  },
-  "image": DEFAULT_OG_IMAGE,
-  "description": "Premier Massachusetts in-home senior care headquartered in Burlington, MA. Specializing in hourly care, 24/7 live-in care, hospital-to-home recovery, certified Alzheimer's & dementia care, and respite services with AkiVault™ real-time GPS EVV verification.",
-  "telephone": "+1 781-226-9910",
-  "email": "info@akirapahomecareus.com",
-  "priceRange": "$$",
-  "currenciesAccepted": "USD",
-  "paymentAccepted": "Cash, Credit Card, Check, Long-Term Care Insurance, Private Duty",
-  "knowsAbout": [
-    "In-Home Senior Care",
-    "Alzheimer's and Dementia Care",
-    "24/7 Around the Clock Live-In Care",
-    "Hospital-to-Home Post-Discharge Recovery",
-    "Respite Care for Family Caregivers",
-    "Activities of Daily Living (ADL) Assistance",
-    "Companion Care",
-    "Personal Care Services",
-    "Electronic Visit Verification (EVV) & GPS Verification",
-    "Medication Reminders",
-    "Massachusetts Senior Care Services"
-  ],
-  "medicalSpecialty": ["Geriatric", "PrimaryCare"],
-  "isAcceptingNewPatients": true,
-  "founder": [
-    {
-      "@type": "Person",
-      "name": "Cathy Akirapa",
-      "jobTitle": "Co-Founder & Clinical Director (CNA)"
-    },
-    {
-      "@type": "Person",
-      "name": "Stuart Ssemwogerere",
-      "jobTitle": "Co-Founder & Managing Director"
-    }
-  ],
-  "foundingLocation": {
-    "@type": "Place",
-    "name": "Burlington, Massachusetts, USA"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "281 Cambridge Street",
-    "addressLocality": "Burlington",
-    "addressRegion": "MA",
-    "postalCode": "01803",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 42.50289,
-    "longitude": -71.19694
-  },
-  "areaServed": [
-    { "@type": "AdministrativeArea", "name": "Massachusetts", "sameAs": "https://en.wikipedia.org/wiki/Massachusetts" },
-    { "@type": "City", "name": "Burlington" },
-    { "@type": "City", "name": "Woburn" },
-    { "@type": "City", "name": "Lexington" },
-    { "@type": "City", "name": "Bedford" },
-    { "@type": "City", "name": "Billerica" },
-    { "@type": "City", "name": "Winchester" },
-    { "@type": "City", "name": "Arlington" },
-    { "@type": "City", "name": "Belmont" },
-    { "@type": "City", "name": "Concord" },
-    { "@type": "City", "name": "Waltham" },
-    { "@type": "City", "name": "Newton" },
-    { "@type": "City", "name": "Brookline" },
-    { "@type": "City", "name": "Boston" },
-    { "@type": "City", "name": "Cambridge" },
-    { "@type": "City", "name": "Somerville" },
-    { "@type": "City", "name": "Medford" },
-    { "@type": "City", "name": "Malden" },
-    { "@type": "City", "name": "Melrose" },
-    { "@type": "City", "name": "Reading" },
-    { "@type": "City", "name": "North Reading" },
-    { "@type": "City", "name": "Wakefield" },
-    { "@type": "City", "name": "Stoneham" },
-    { "@type": "City", "name": "Lynnfield" },
-    { "@type": "City", "name": "Peabody" },
-    { "@type": "City", "name": "Danvers" },
-    { "@type": "City", "name": "Beverly" },
-    { "@type": "City", "name": "Salem" },
-    { "@type": "City", "name": "Wellesley" },
-    { "@type": "City", "name": "Needham" },
-    { "@type": "City", "name": "Natick" },
-    { "@type": "City", "name": "Framingham" },
-    { "@type": "City", "name": "Worcester" },
-    { "@type": "City", "name": "Quincy" }
-  ],
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "00:00",
-      "closes": "23:59"
-    }
-  ],
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "telephone": "+1 781-226-9910",
-      "contactType": "Customer Service & Care Intake",
-      "areaServed": "US-MA",
-      "availableLanguage": ["English"],
-      "hoursAvailable": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "00:00",
-        "closes": "23:59"
-      }
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/profile.php?id=61593883607014",
-    "https://www.instagram.com/akirapahomecare/",
-    "https://x.com/akirapahomecare",
-    "https://www.google.com/maps?q=281+Cambridge+Street+Burlington+MA+01803"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Massachusetts In-Home Care Services",
-    "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hourly Home Care" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "24/7 Daily & Live-In Home Care" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hospital to Home Recovery Care" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Respite Care for Family Caregivers" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alzheimer's & Dementia Care" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Companion Care Services" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal Care & ADL Support" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Skilled Nursing Oversight" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Post-Hospitalization Transitional Care" } }
-    ]
-  }
-};
+export const localBusinessSchema = buildOrganizationSchema([
+  ...SITE_CONFIG.approvedMassHealthServices.map((s) => `${s} (MassHealth HCBS)`),
+  ...detailedServices.map((s) => s.title),
+]);
 
 const SEO = ({
   title = `${SITE_NAME} | In-Home Senior Care in Massachusetts`,
-  description = "Akirapa Home Care provides licensed, compassionate in-home care in Burlington & across Massachusetts. 24/7 care, CNAs, Alzheimer's support. Call +1 781-226-9910.",
-  keywords = "Akirapa Home Care, home care Massachusetts, senior care Burlington MA, in-home care MA, 24-hour home care Massachusetts, Alzheimer's care MA, dementia home care, respite care Burlington MA, caregiver Burlington MA, elder care Middlesex County, home health aide MA",
+  description = SITE_CONFIG.shortSummary,
+  keywords = SITE_CONFIG.defaultKeywords,
   image = DEFAULT_OG_IMAGE,
   path = "/",
   type = "website",
@@ -221,18 +87,7 @@ const SEO = ({
   } : null;
 
   // Auto-generate FAQPage schema if faqs are provided
-  const faqSchema = faqs && faqs.length > 0 ? {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": faqs.map((faq) => ({
-      "@type": "Question",
-      "name": faq.question,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": faq.answer
-      }
-    }))
-  } : null;
+  const faqSchema = faqs && faqs.length > 0 ? buildFaqSchema(faqs) : null;
 
   // Auto-generate BlogPosting / Article schema if type is article
   const articleSchema = type === "article" && article ? {
@@ -268,29 +123,8 @@ const SEO = ({
     "inLanguage": "en-US"
   } : null;
 
-  // WebSite Schema with Sitelinks SearchBox
-  const websiteSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": `${SITE_URL}/#website`,
-    "url": `${SITE_URL}/`,
-    "name": SITE_NAME,
-    "description": "Premier Massachusetts In-Home Senior Care & 24/7 Services",
-    "publisher": {
-      "@type": "Organization",
-      "@id": `${SITE_URL}/#organization`,
-      "name": SITE_NAME
-    },
-    "inLanguage": "en-US",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": `${SITE_URL}/ma-home-care-directory?search={search_term_string}`
-      },
-      "query-input": "required name=search_term_string"
-    }
-  };
+  // WebSite Schema with Sitelinks SearchBox (from single source of truth)
+  const websiteSchema = buildWebsiteSchema();
 
   // WebPage Schema with Speakable specification for Voice Search & AI Assistants
   const webPageSchema = {
@@ -322,6 +156,9 @@ const SEO = ({
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
       <link rel="canonical" href={canonicalUrl} />
+      <link rel="alternate" type="text/plain" href="/llms.txt" title="Akirapa Home Care LLM Summary" />
+      <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Akirapa Home Care Complete AI Knowledge Base" />
+      <link rel="alternate" type="application/json" href="/ai-knowledge.json" title="Akirapa Home Care Structured AI Facts" />
       {noindex ? (
         <meta name="robots" content="noindex, nofollow" />
       ) : (

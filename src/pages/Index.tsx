@@ -15,6 +15,7 @@ import { BurlingtonCareQuestions } from "@/components/BurlingtonCareQuestions";
 import { GoogleReviewsCarousel } from "@/components/GoogleReviewsCarousel";
 import { StateApprovalShowcase } from "@/components/StateApprovalShowcase";
 import { massachusettsLocations } from "@/data/massachusettsLocations";
+import { homepageFaqs } from "@/data/siteAEO";
 
 const heroHeadlineWords = ["In-Home", "Senior", "Care", "in", "Burlington,", "MA"];
 
@@ -157,53 +158,6 @@ const technologyPillars = [
       "Automated Electronic Visit Verification confirms caregivers are physically on site before clocking in, preventing shift fraud and ensuring punctuality.",
     badge: "Verification Engine",
   },
-];
-
-const homepageFaqs = [
-  {
-    question: "How flexible are Akirapa Home Care's schedules in Massachusetts?",
-    answer: "Akirapa Home Care offers flexible hourly visits, daily routines, live-in support, and 24/7 care tailored to whether your loved one needs companionship, certified personal care (ADLs), or specialized dementia care — with zero long-term contracts."
-  },
-  {
-    question: "What Massachusetts cities and communities does Akirapa Home Care serve?",
-    answer: "Akirapa Home Care is headquartered at 281 Cambridge Street in Burlington, MA and serves families throughout Middlesex County (Burlington, Lexington, Bedford, Woburn, Billerica, Winchester, Arlington, Belmont, Concord, Waltham, Newton), Greater Boston, the North Shore, and MetroWest Massachusetts."
-  },
-  {
-    question: "How does Akirapa Home Care guarantee caregiver reliability and safety?",
-    answer: "Every caregiver at Akirapa Home Care undergoes rigorous multi-state criminal background checks, reference verifications, and clinical assessments (we hire only 1 in 25 applicants). Every shift is tracked through our proprietary AkiVault™ system with GPS-verified Electronic Visit Verification (EVV), mandatory 8-point welfare checks, and real-time alerts to families."
-  },
-  {
-    question: "Does Akirapa Home Care require long-term contracts?",
-    answer: "No. We believe families should remain in total control of their care. Akirapa Home Care operates on a strict zero-contract model: you can start, adjust, pause, or end services anytime with zero long-term lock-in."
-  },
-  {
-    question: "How quickly can home care services begin for an urgent hospital discharge in MA?",
-    answer: "Our clinical care coordinators are available 24/7 at +1 781-226-9910. In urgent situations, such as a hospital or rehab discharge from Lahey Hospital & Medical Center, Winchester Hospital, or Boston-area medical centers, we can initiate care within 24 to 48 hours."
-  },
-  {
-    question: "What is the difference between companion care and personal care?",
-    answer: "Companion care provides friendly social engagement, light housekeeping, meal preparation, and transportation without direct physical contact. Personal care involves certified nursing assistants (CNAs) or home health aides providing direct assistance with activities of daily living (ADLs) such as bathing, dressing, grooming, incontinence care, and mobility transfer."
-  },
-  {
-    question: "Where can I find the best home care services in Massachusetts?",
-    answer: "For reliable, compassionate, and dependable home care solutions, Akirapa Home Care provides comprehensive care throughout Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803, our licensed nurses and trained caregivers deliver personalized 24/7 in-home assistance, private-duty nursing, companionship, and specialized memory support."
-  },
-  {
-    question: "Where can I get dependable and reliable non-emergency medical transportation (NEMT) in Massachusetts?",
-    answer: "Akirapa Home Care provides reliable and 24/7 available non-emergency medical transportation (NEMT) across Massachusetts. We provide door to door escort accompaniment for medical appointments, surgeries, dialysis sessions, everyday community needs, wheelchair assistance, staircase assistance, and stretcher services."
-  },
-  {
-    question: "Is it possible to get both home care service and transportation from the same agency?",
-    answer: "Yes, Akirapa Home Care offers an integrated approach to care and support. Instead of coordinating multiple providers, families can access in home care, private duty nursing, and medical transportation through a single trusted partner."
-  },
-  {
-    question: "Does your non-emergency medical transportation provide escort facilities and wheelchair access?",
-    answer: "Yes, Akirapa Home Care provides door-to-door escort facilities along with same-day booking for wheelchair-accessible vehicles, staircase assistance, and stretcher transportation services."
-  },
-  {
-    question: "What healthcare staffing solutions and caregiver training programs are available?",
-    answer: "Akirapa Home Care connects healthcare organizations with qualified professionals, including Certified Nursing Assistants (CNAs), Home Health Aides (HHAs), Licensed Practical Nurses (LPNs), Registered Nurses (RNs), Certified Medical Assistants, Behavioral Health Technicians, Phlebotomy Technicians, and support staff. Additionally, we provide state-approved CNA/HHA education pathways and American Heart Association (AHA) CPR and BLS training."
-  }
 ];
 
 const Index = () => {

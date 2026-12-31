@@ -1,0 +1,2143 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-12-31",
+  "organization": {
+    "name": "Akirapa Home Care",
+    "legalName": "Akirapa Home Care Inc.",
+    "url": "https://akirapahomecareus.com/",
+    "slogan": "Predictive Care. Connected Families. Empowered Independence.",
+    "shortSummary": "State-approved MassHealth Home & Community-Based Services (HCBS) provider and private-duty in-home senior care agency in Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803 with offices in Burlington and Springfield. 24/7 Helpline: +1 781-226-9910.",
+    "description": "Akirapa Home Care is a Massachusetts-based, woman-founded, state-approved MassHealth HCBS provider and private-duty in-home senior care agency headquartered in Burlington, MA (with regional offices in Burlington and Springfield). Serving Middlesex County, the Boston Area, Springfield, and statewide Massachusetts with hourly care, 24/7 live-in care, hospital-to-home recovery, Alzheimer's & dementia care, respite care, and AkiVault™ real-time GPS Electronic Visit Verification (EVV).",
+    "telephone": "+1 781-226-9910",
+    "email": "info@akirapahomecareus.com",
+    "hours": "Open 24 hours a day, 7 days a week, 365 days a year",
+    "priceRange": "$$",
+    "paymentAccepted": "MassHealth (HCBS), Long-Term Care Insurance, Private Duty, Cash, Credit Card, Check",
+    "headquarters": {
+      "name": "Akirapa Home Care Headquarters (Burlington)",
+      "streetAddress": "281 Cambridge Street",
+      "addressLocality": "Burlington",
+      "addressRegion": "MA",
+      "postalCode": "01803",
+      "addressCountry": "US",
+      "latitude": 42.50289,
+      "longitude": -71.19694
+    },
+    "offices": [
+      {
+        "name": "Burlington Headquarters",
+        "city": "Burlington",
+        "state": "MA",
+        "address": "281 Cambridge Street, Burlington, MA 01803",
+        "phone": "+1 781-226-9910"
+      },
+      {
+        "name": "Springfield Regional Office",
+        "city": "Springfield",
+        "state": "MA",
+        "address": "Springfield, MA (accepting MassHealth HCBS & private-duty referrals)",
+        "phone": "+1 781-226-9910"
+      }
+    ],
+    "credentials": [
+      {
+        "name": "State-Approved MassHealth HCBS Provider",
+        "category": "Government Healthcare Program Approval",
+        "description": "Officially approved by Massachusetts to provide MassHealth Home & Community-Based Services (HCBS): Adult Companion, Home Health Aide (HHA), Homemaker, and Personal Care Assistance.",
+        "recognizedBy": "MassHealth / Commonwealth of Massachusetts",
+        "effectiveDate": "2026-12-20"
+      },
+      {
+        "name": "Massachusetts EOEA Standards & Client Bill of Rights",
+        "category": "Regulatory Compliance",
+        "description": "Operates in alignment with Massachusetts Executive Office of Elder Affairs (EOEA) standards and client protection guidelines.",
+        "recognizedBy": "Massachusetts EOEA"
+      },
+      {
+        "name": "HIPAA & Massachusetts 201 CMR 17.00 Privacy Compliance",
+        "category": "Data Privacy & Security",
+        "description": "Protected Health Information (PHI), shift reports, and GPS EVV records safeguarded via encrypted AkiVault™ infrastructure.",
+        "recognizedBy": "U.S. HHS / Commonwealth of Massachusetts"
+      }
+    ],
+    "approvedMassHealthServices": [
+      "Adult Companion Care",
+      "Home Health Aide (HHA) Services",
+      "Homemaker Services",
+      "Personal Care Assistance"
+    ],
+    "serviceRegions": [
+      "Middlesex County",
+      "Boston Area",
+      "Springfield",
+      "Suffolk County",
+      "Essex County",
+      "Norfolk County",
+      "Worcester County",
+      "Hampden County"
+    ],
+    "citiesServed": [
+      "Burlington",
+      "Springfield",
+      "Woburn",
+      "Lexington",
+      "Bedford",
+      "Billerica",
+      "Winchester",
+      "Arlington",
+      "Belmont",
+      "Concord",
+      "Waltham",
+      "Newton",
+      "Brookline",
+      "Boston",
+      "Cambridge",
+      "Somerville",
+      "Medford",
+      "Malden",
+      "Melrose",
+      "Reading",
+      "North Reading",
+      "Wakefield",
+      "Stoneham",
+      "Lynnfield",
+      "Peabody",
+      "Danvers",
+      "Beverly",
+      "Salem",
+      "Wellesley",
+      "Needham",
+      "Natick",
+      "Framingham",
+      "Worcester",
+      "Quincy"
+    ],
+    "founders": [
+      {
+        "name": "Cathy Akirapa",
+        "jobTitle": "Founder, Entrepreneur & Clinical Director (CNA)"
+      },
+      {
+        "name": "Stuart Ssemwogerere",
+        "jobTitle": "Co-Founder & Executive Director"
+      }
+    ],
+    "differentiators": [
+      {
+        "title": "State-Approved MassHealth HCBS Provider",
+        "detail": "Authorized to serve eligible MassHealth members across Middlesex County, the Boston Area, and Springfield for Adult Companion, Home Health Aide, Homemaker, and Personal Care."
+      },
+      {
+        "title": "Zero Long-Term Contracts",
+        "detail": "Families can start, adjust, pause, or end care at any time with no restrictive lock-in agreements or hidden cancellation penalties."
+      },
+      {
+        "title": "100% Certified Nursing Assistants & Trained Aides",
+        "detail": "Rigorous vetting (approx. 1-in-25 hiring standard), multi-state CORI background checks, active Massachusetts registry verification, and AHA CPR/BLS certification."
+      },
+      {
+        "title": "AkiVault™ Real-Time GPS EVV & Family Portal",
+        "detail": "Geofenced GPS clock-in verification, mandatory 8-point end-of-shift welfare checks, automated red-flag escalation, and an encrypted live portal for family members."
+      },
+      {
+        "title": "Consistent Care Pod Allocation",
+        "detail": "Dedicated small Care Pods of 2–3 familiar caregivers ensure continuity, trust, and dignity rather than rotating strangers."
+      },
+      {
+        "title": "24/7 Local Care Coordination & Rapid Start",
+        "detail": "On-call coordinators available 24/7/365 at +1 781-226-9910, supporting urgent hospital discharges from Lahey Hospital, Winchester Hospital, and Boston-area medical centers."
+      },
+      {
+        "title": "Integrated Home Care & Medical Transportation (NEMT)",
+        "detail": "Coordinated in-home care alongside door-to-door Non-Emergency Medical Transportation with escort accompaniment, wheelchair, staircase, and stretcher support."
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61593883607014",
+      "https://www.instagram.com/akirapahomecare/",
+      "https://x.com/akirapahomecare",
+      "https://www.google.com/maps?q=281+Cambridge+Street+Burlington+MA+01803",
+      "https://akivualt.vercel.app/"
+    ]
+  },
+  "services": [
+    {
+      "slug": "companion-care",
+      "title": "Companion Care Services",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/companion-care",
+      "tagline": "Heartfelt Social Connection & Daily Living Companionship in Burlington, MA",
+      "shortDescription": "Compassionate, engaging companion care designed to alleviate isolation, foster emotional wellbeing, and assist with daily home routines.",
+      "fullDefinition": "Companion care provides non-medical emotional support, social interaction, and practical assistance with light everyday tasks for seniors and adults recovering from illness. At Akirapa Home Care, our companion caregivers offer friendly conversation, cognitive engagement, recreational hobbies, and gentle encouragement to help seniors thrive independently at home in Burlington and surrounding Middlesex County communities.",
+      "whatIsIncluded": [
+        "Engaging conversation, memory sharing, and mental games/puzzles",
+        "Accompaniment on daily neighborhood walks and local outings in Burlington",
+        "Assistance with recreational hobbies, reading aloud, and writing letters",
+        "Light meal preparation and hydration encouragement",
+        "Reminders for daily medication, appointments, and routines",
+        "General supervision and safety oversight around the home"
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between companion care and personal care?",
+          "answer": "Companion care focuses on social connection, emotional support, hobbies, and light household help without direct physical contact. Personal care includes direct assistance with activities of daily living such as bathing, dressing, grooming, and mobility."
+        },
+        {
+          "question": "Can companion caregivers drive clients to local appointments in Burlington?",
+          "answer": "Yes, our caregivers can accompany clients to appointments, grocery stores, and local community activities throughout Burlington, Bedford, and nearby towns."
+        }
+      ]
+    },
+    {
+      "slug": "skilled-nursing",
+      "title": "Skilled Nursing Services",
+      "category": "Clinical & Recovery Support",
+      "url": "https://akirapahomecareus.com/services/skilled-nursing",
+      "tagline": "Professional In-Home Clinical & Nursing Oversight in Burlington, MA",
+      "shortDescription": "Certified nursing care delivered directly at home, including medication management, wound assessment, and post-clinical monitoring.",
+      "fullDefinition": "Skilled nursing at home delivers professional clinical assessment, medical treatment administration, and health monitoring under the supervision of licensed nurses. Akirapa Home Care connects families with qualified healthcare professionals to manage complex medical protocols, postoperative recovery, and chronic health condition management in the comfort of home.",
+      "whatIsIncluded": [
+        "Comprehensive nursing health assessments and vital sign monitoring",
+        "Medication setup, administration, and physician order compliance",
+        "Post-surgical wound care, dressing changes, and skin integrity inspection",
+        "Chronic condition tracking (diabetes, hypertension, congestive heart failure)",
+        "Communication and reporting to primary care physicians and specialists",
+        "Family instruction on medical device management and home safety"
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a doctor's order for skilled nursing services at home?",
+          "answer": "While non-medical home care does not require a prescription, skilled clinical nursing procedures are coordinated in alignment with your physician's treatment plan."
+        },
+        {
+          "question": "Are skilled nursing visits available in Burlington and nearby towns?",
+          "answer": "Yes, Akirapa Home Care provides skilled clinical support throughout Burlington, Bedford, Lexington, Concord, Billerica, and neighboring communities."
+        },
+        {
+          "question": "What private-duty nursing and healthcare staffing services are provided?",
+          "answer": "Akirapa Home Care provides private-duty nursing through licensed nurses (RNs, LPNs), therapists, and experienced healthcare professionals in the home, as well as connecting hospitals and healthcare facilities with qualified CNAs, HHAs, and clinical specialists."
+        }
+      ]
+    },
+    {
+      "slug": "hospice-supportive-care",
+      "title": "Hospice Supportive Care",
+      "category": "Clinical & Recovery Support",
+      "url": "https://akirapahomecareus.com/services/hospice-supportive-care",
+      "tagline": "Compassionate End-of-Life Care & Comfort Support at Home",
+      "shortDescription": "Dignified, soothing supportive care for individuals facing advanced illness, providing peace of mind and comfort to families.",
+      "fullDefinition": "Hospice supportive care provides dedicated non-medical assistance, personal hygiene comfort, physical positioning, and gentle companionship for individuals receiving end-of-life care. Working hand-in-hand with hospice agency medical teams, Akirapa caregivers ensure clients remain peaceful, comfortable, and surrounded by dignity in their home environment.",
+      "whatIsIncluded": [
+        "Gentle personal hygiene, mouth care, and skin preservation support",
+        "Frequent repositioning to prevent pressure sores and maximize physical comfort",
+        "Calming presence, soothing companionship, and emotional support for loved ones",
+        "Respite relief for exhausted family members during critical moments",
+        "Coordination with hospice nurses, social workers, and spiritual support teams",
+        "Assistance with ambient environment control (lighting, quiet music, aromatherapy)"
+      ],
+      "faqs": [
+        {
+          "question": "How does Akirapa work alongside a hospice agency?",
+          "answer": "Our caregivers provide continuous direct personal care, positioning, and family support, while the hospice agency manages clinical medications, medical equipment, and physician visits."
+        },
+        {
+          "question": "Can hospice supportive care be provided 24/7 in Burlington?",
+          "answer": "Yes, we offer continuous 24-hour shifts so your loved one is never left unattended."
+        }
+      ]
+    },
+    {
+      "slug": "personal-care",
+      "title": "Personal Care Services",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/personal-care",
+      "tagline": "Dignified Assistance with Activities of Daily Living in Burlington, MA",
+      "shortDescription": "Respectful, direct personal assistance with bathing, dressing, mobility, grooming, and personal hygiene.",
+      "fullDefinition": "Personal care encompasses dedicated one-on-one support for individuals who experience physical limitations, mobility challenges, or cognitive changes that impair their ability to perform daily self-care tasks. Akirapa Home Care certified caregivers treat every client with profound respect, ensuring privacy, physical safety, and personal dignity.",
+      "whatIsIncluded": [
+        "Bathing, shower assistance, sponge baths, and hair washing",
+        "Dressing, wardrobe selection, and grooming care",
+        "Restroom assistance, mobility transfer, and incontinence management",
+        "Oral hygiene, skin hydration, and nail filing support",
+        "Safe transfer from bed to wheelchair or recliner",
+        "Assistance with morning routines and evening bedtime preparation"
+      ],
+      "faqs": [
+        {
+          "question": "What safety protocols are followed during shower/bath assistance?",
+          "answer": "Caregivers utilize non-slip mats, shower chairs, grab bars, and steady two-person stability methods where needed to ensure 100% fall prevention during bathing."
+        },
+        {
+          "question": "Is personal care available on weekends in Burlington?",
+          "answer": "Yes, personal care services are available 7 days a week, 365 days a year."
+        }
+      ]
+    },
+    {
+      "slug": "dementia-care",
+      "title": "Dementia Care Services",
+      "category": "Specialized Care",
+      "url": "https://akirapahomecareus.com/services/dementia-care",
+      "tagline": "Specialized, Patient Memory Care & Cognitive Support in Burlington, MA",
+      "shortDescription": "Structured, calm, and reassuring in-home care tailored to the unique behavioral and cognitive needs of individuals with dementia.",
+      "fullDefinition": "Dementia care requires exceptional empathy, specialized communication skills, structured routines, and environmental safety management. Akirapa Home Care provides tailored dementia support that honors the client's past, reduces anxiety, manages wandering or agitation, and maintains cognitive engagement in comfortable surroundings.",
+      "whatIsIncluded": [
+        "Consistent daily routines to minimize anxiety, confusion, and agitation",
+        "Cognitive exercises, sensory stimulation, music therapy, and photo reflection",
+        "Wandering prevention and secure door/home safety monitoring",
+        "Gentle redirection and validation therapy during moments of confusion",
+        "Assistance with personal hygiene, hydration, and nutritional intake",
+        "Regular communication and updates with family care managers"
+      ],
+      "faqs": [
+        {
+          "question": "How is dementia care planned and tailored in Burlington?",
+          "answer": "Dementia and memory care in Burlington is delivered by certified CNAs with specialized cognitive engagement training, tailored to your loved one's stage and daily routine. There are zero intake fees, zero assessment charges, and zero weekend surge fees."
+        },
+        {
+          "question": "Is there a minimum number of hours for dementia care?",
+          "answer": "Yes, Akirapa Home Care maintains a 4-hour minimum per visit. Routine and predictability are vital for individuals with dementia; 4-hour blocks allow our caregivers to establish calming routines, prepare balanced meals, and safely assist with hygiene without rushing."
+        },
+        {
+          "question": "Do I have to sign a long-term contract for dementia care?",
+          "answer": "No long-term contracts. You only sign a straightforward service agreement. You can adjust hours, increase supervision, or pause visits anytime with 24 to 48 hours notice without cancellation fees."
+        },
+        {
+          "question": "Does Medicare pay for dementia home care?",
+          "answer": "Traditional Medicare does not cover non-medical in-home dementia supervision or daily living assistance. However, Long-Term Care Insurance (LTCI) and Veterans Aid & Attendance benefits (up to $2,431+/month) do cover our certified CNA care, and we provide all necessary claim documentation."
+        },
+        {
+          "question": "How do caregivers manage 'sundowning' in dementia clients?",
+          "answer": "Caregivers establish calming late-afternoon routines, adjust indoor lighting, minimize noise, and engage clients in reassuring activities to ease evening confusion."
+        },
+        {
+          "question": "Can dementia care help prevent senior wandering?",
+          "answer": "Yes, continuous caregiver supervision and structured activities significantly reduce unescorted wandering and promote safety."
+        }
+      ]
+    },
+    {
+      "slug": "alzheimers-care",
+      "title": "Alzheimer's Care Services",
+      "category": "Specialized Care",
+      "url": "https://akirapahomecareus.com/services/alzheimers-care",
+      "tagline": "Expert In-Home Memory Care Tailored to Every Stage of Alzheimer's",
+      "shortDescription": "Compassionate, stage-appropriate care designed to enhance quality of life and safety for individuals with Alzheimer's disease.",
+      "fullDefinition": "Alzheimer's disease alters how individuals experience the world around them. Akirapa Home Care's dedicated Alzheimer's care program provides stage-specific support, focusing on memory stimulation, emotional comfort, behavioral management, and dignity preservation, allowing seniors to remain at home safely.",
+      "whatIsIncluded": [
+        "Stage-appropriate cognitive activities and familiar memory recall exercises",
+        "Safety management for cooking, stairs, doors, and electrical safety",
+        "Personal care assistance with patience, dignity, and step-by-step guidance",
+        "Nutritious meal preparation and gentle encouragement during dining",
+        "Support with emotional changes, anxiety, and sleep pattern disruptions",
+        "Family caregiver education and coping guidance"
+      ],
+      "faqs": [
+        {
+          "question": "Why is in-home Alzheimer's care preferred over a care facility?",
+          "answer": "In-home care preserves familiar surroundings, daily personal routines, and beloved memories, which reduces disorientation and emotional distress."
+        },
+        {
+          "question": "How quickly can Alzheimer's care be established in Burlington?",
+          "answer": "We can perform a home safety assessment and start care within 24 to 48 hours."
+        }
+      ]
+    },
+    {
+      "slug": "respite-care",
+      "title": "Respite Care Services",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/respite-care",
+      "tagline": "Contract-Free, Flexible Relief Care for Family Caregivers in Burlington, MA",
+      "shortDescription": "Temporary, reliable in-home care giving primary family caregivers essential rest, peace of mind, and time to recharge.",
+      "fullDefinition": "Family caregiving is an act of deep love, but without periodic rest, it can lead to physical exhaustion and burnout. Respite care from Akirapa Home Care provides short-term, flexible caregiver relief (whether for a few hours, a weekend, or several weeks), ensuring your loved one receives seamless, high-quality care while you restore your own energy.",
+      "whatIsIncluded": [
+        "Seamless continuation of established daily routines and personal care",
+        "Medication reminders, meal preparation, and light housekeeping",
+        "Companionship, social interaction, and recreational engagement",
+        "Contract-free booking options tailored to family schedules",
+        "Detailed status reporting upon the primary caregiver's return"
+      ],
+      "faqs": [
+        {
+          "question": "Is there a long-term contract required for respite care?",
+          "answer": "No, Akirapa Home Care offers flexible, contract-free respite care schedules tailored to your exact timeline."
+        },
+        {
+          "question": "Can I request respite care on short notice in Burlington?",
+          "answer": "Yes, we accommodate short-notice requests whenever emergency caregiver coverage is required."
+        }
+      ]
+    },
+    {
+      "slug": "live-in-care",
+      "title": "Live-In Care Services",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/live-in-care",
+      "tagline": "Dedicated 24-Hour Residential Caregiver Presence in Burlington, MA",
+      "shortDescription": "Continuous caregiver residence providing daytime personal care, overnight security, and constant peace of mind.",
+      "fullDefinition": "Live-in care provides a single primary caregiver (or dedicated pair) who resides in the client's home to provide comprehensive daytime assistance, meal preparation, personal care, and overnight peace of mind. This model offers high continuity of care and cost-efficiency for seniors requiring round-the-clock home presence.",
+      "whatIsIncluded": [
+        "Full daily personal care, grooming, and mobility transfer assistance",
+        "Home cooked meal preparation tailored to dietary guidelines",
+        "Light housekeeping, laundry, and maintaining a clean environment",
+        "Medication reminders and accompaniment to doctor visits",
+        "Overnight presence for safety reassurance and emergency response",
+        "Continuous companionship and emotional warmth"
+      ],
+      "faqs": [
+        {
+          "question": "What is required for a live-in caregiver's living arrangement?",
+          "answer": "The caregiver needs a private bedroom and access to standard bathroom facilities."
+        },
+        {
+          "question": "How does live-in care differ from 24-hour hourly shift care?",
+          "answer": "Live-in care utilizes one primary caregiver who lives on site with designated sleep hours, whereas 24-hour shift care uses multiple caregivers working rotating awake shifts."
+        }
+      ]
+    },
+    {
+      "slug": "24-hour-home-care",
+      "title": "24-Hour Home Care Services",
+      "category": "Clinical & Recovery Support",
+      "url": "https://akirapahomecareus.com/services/24-hour-home-care",
+      "tagline": "Continuous, Awake Round-the-Clock Nursing & Caregiver Shifts",
+      "shortDescription": "Uninterrupted, continuous awake care provided by rotating caregiver shifts for maximum safety day and night.",
+      "fullDefinition": "For clients who require vigilant, awake supervision 24 hours a day, Akirapa Home Care delivers continuous 24-hour shift care. Dedicated caregivers work in 8-hour or 12-hour rotating shifts so that someone is alert, active, and available every second of the day and night to respond to health needs, mobility support, or emergencies.",
+      "whatIsIncluded": [
+        "100% awake, alert caregiver monitoring 24 hours a day, 365 days a year",
+        "Overnight turning, incontinence care, and bathroom transfer support",
+        "Immediate assistance for nocturnal agitation, anxiety, or disorientation",
+        "Continuous health monitoring, medication reminders, and vital check-ins",
+        "Complete personal care, daily housekeeping, and customized meals",
+        "Seamless shift handoffs with real-time family updates"
+      ],
+      "faqs": [
+        {
+          "question": "How is 24-hour home care structured in Burlington?",
+          "answer": "In Burlington and Middlesex County, continuous 24-hour care is arranged with rotating 100% awake CNA shifts (two 12-hour or three 8-hour shifts) for uninterrupted day-and-night oversight. For stable clients where the caregiver receives private sleeping quarters and 8 hours of uninterrupted rest, we also offer dedicated live-in care arrangements. Contact us for a complimentary in-home assessment."
+        },
+        {
+          "question": "Is there a minimum number of hours for 24-hour care?",
+          "answer": "24-hour shift care is arranged in 8-hour or 12-hour continuous shifts to guarantee continuous, vigilant awake monitoring day and night, 365 days a year."
+        },
+        {
+          "question": "Do I have to sign a long-term contract for 24-hour care?",
+          "answer": "No long-term contracts. Families can establish 24-hour care temporarily during a post-hospital crisis or for ongoing months, with total freedom to adjust or pause care with 24 to 48 hours notice."
+        },
+        {
+          "question": "Does Medicare pay for 24-hour home care?",
+          "answer": "Traditional Medicare does not pay for 24-hour non-medical home care or around-the-clock companionship. Most families fund 24-hour care through private pay, Long-Term Care Insurance (LTCI), or Veterans Aid & Attendance benefits."
+        },
+        {
+          "question": "Are 24-hour caregivers awake during the night?",
+          "answer": "Yes! In 24-hour shift care, caregivers work rotating awake shifts, ensuring someone is vigilant at all times."
+        },
+        {
+          "question": "Can 24-hour care be established post-hospitalization in Burlington?",
+          "answer": "Yes, we frequently arrange immediate 24-hour home care for hospital discharges."
+        }
+      ]
+    },
+    {
+      "slug": "medication-assistance",
+      "title": "Medication Assistance Services",
+      "category": "Clinical & Recovery Support",
+      "url": "https://akirapahomecareus.com/services/medication-assistance",
+      "tagline": "Reliable In-Home Medication Reminders & Management in Burlington, MA",
+      "shortDescription": "Ensuring timely, accurate prescription adherence and health safety oversight to prevent medication errors.",
+      "fullDefinition": "Managing multiple daily prescriptions, dosage schedules, and pharmacy refills can become overwhelming for aging seniors. Akirapa Home Care provides dependable medication reminders, pill organizer setup oversight, and compliance tracking to prevent missed doses, double dosing, and dangerous drug interactions.",
+      "whatIsIncluded": [
+        "Timely verbal reminders for scheduled oral medications, drops, and topicals",
+        "Assistance opening pill bottles and reading prescription labels",
+        "Pill organizer box verification and prescription inventory tracking",
+        "Pharmacy refill coordination and pickup delivery support",
+        "Monitoring and logging adverse side effects or behavioral changes",
+        "Real-time communication with family and prescribing physicians"
+      ],
+      "faqs": [
+        {
+          "question": "Can caregivers open pill boxes for clients?",
+          "answer": "Yes, caregivers can open pill containers, remind clients to take medications, and assist with water or food requirements."
+        },
+        {
+          "question": "What happens if a client refuses their medication?",
+          "answer": "Our caregiver immediately documents the refusal, attempts calm redirection, and notifies the family care manager."
+        }
+      ]
+    },
+    {
+      "slug": "meal-preparation",
+      "title": "Meal Preparation & Nutrition Care",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/meal-preparation",
+      "tagline": "Wholesome, Dietary-Tailored Home Cooking & Hydration Support",
+      "shortDescription": "Freshly prepared, nutritious meals customized to dietary restrictions, promoting senior vitality and wellness.",
+      "fullDefinition": "Proper nutrition and adequate hydration are fundamental to senior health, energy, and immune strength. Akirapa Home Care meal preparation services ensure clients enjoy delicious, freshly cooked meals tailored to their dietary guidelines (diabetic, low sodium, renal, soft food) while making mealtime an enjoyable, social experience.",
+      "whatIsIncluded": [
+        "Personalized weekly menu planning in collaboration with client preferences",
+        "Grocery shopping, pantry organization, and fresh ingredient sourcing",
+        "Preparation of nutritious breakfast, lunch, dinner, and healthy snacks",
+        "Accommodation of special diets (diabetic, low sodium, pureed, renal)",
+        "Hydration tracking and gentle fluid intake encouragement",
+        "Kitchen cleaning, dishwashing, and safe food storage"
+      ],
+      "faqs": [
+        {
+          "question": "Can caregivers follow specific doctor-recommended diets?",
+          "answer": "Absolutely. We strictly customize meal preparation around low-sodium, diabetic, renal, or texture-modified diet protocols."
+        },
+        {
+          "question": "Does meal preparation include grocery shopping?",
+          "answer": "Yes, caregivers can perform grocery shopping or accompany the senior to the store."
+        }
+      ]
+    },
+    {
+      "slug": "transportation",
+      "title": "Senior Transportation & Outing Services",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/transportation",
+      "tagline": "Safe, Accompanied Rides to Medical Appointments & Shopping in Burlington",
+      "shortDescription": "Door-through-door transportation assistance for medical visits, errands, religious services, and social events.",
+      "fullDefinition": "Losing the ability to drive can restrict a senior's independence and access to essential medical care. Akirapa Home Care provides safe, comfortable, accompanied transportation services. Our caregivers assist clients from inside the home into the vehicle, accompany them throughout their appointment or errand, and ensure safe return indoors.",
+      "whatIsIncluded": [
+        "Door-through-door assistance entering and exiting the vehicle",
+        "Transport to medical appointments, dental visits, and therapy sessions",
+        "Accompaniment inside grocery stores, pharmacies, and banks",
+        "Rides to senior centers, religious services, and family gatherings in Greater Boston",
+        "Assistance carrying packages, grocery bags, and medical paperwork",
+        "Wheelchair/walker folding and vehicle loading"
+      ],
+      "faqs": [
+        {
+          "question": "Is this curbside pickup or door-through-door assistance?",
+          "answer": "Our service is full door-through-door assistance: caregivers walk clients inside clinics and wait with them throughout appointments."
+        },
+        {
+          "question": "What areas are covered for senior transportation?",
+          "answer": "We cover Burlington, Bedford, Lexington, Concord, Billerica, Woburn, and healthcare facilities throughout Greater Boston."
+        },
+        {
+          "question": "Where can I get cheap non-emergency medical transportation in Massachusetts?",
+          "answer": "Akirapa Home Care provides reliable and 24/7 available Non-Emergency Medical Transportation (NEMT) services."
+        },
+        {
+          "question": "Is it possible to get the home care service and transportation from same agency?",
+          "answer": "Yes, Akirapa Home Care provides both services."
+        },
+        {
+          "question": "Does Non-Emergency Medical Transportation provider provide the escort facilities?",
+          "answer": "Akirapa Home Care provides dedicated escort accompaniment along with door to door Non-Emergency Medical Transportation."
+        },
+        {
+          "question": "Cheap wheelchair accessible transportation?",
+          "answer": "Akirapa Home Care provides same day booking for wheelchair, staircase assistance, and stretcher transport services."
+        }
+      ]
+    },
+    {
+      "slug": "homemaker-services",
+      "title": "Homemaker Services",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/homemaker-services",
+      "tagline": "Maintaining a Clean, Safe, and Organized Home Environment",
+      "shortDescription": "Essential household assistance, housekeeping, laundry, and organization to keep home safe and comfortable.",
+      "fullDefinition": "A clean, organized home environment is essential for fall prevention, respiratory health, and mental peace of mind. Akirapa Home Care homemaker services take care of routine household chores, allowing seniors to enjoy a safe, comfortable, clutter-free living space without physical strain.",
+      "whatIsIncluded": [
+        "Light housekeeping including dusting, vacuuming, and floor sweeping",
+        "Bathroom and kitchen sanitization",
+        "Washing, folding, and ironing laundry and linens",
+        "Bed making and regular bed sheet changes",
+        "Trash removal and recycling management",
+        "Organizing closets, pantries, and living areas to eliminate fall hazards"
+      ],
+      "faqs": [
+        {
+          "question": "What household tasks are included in homemaker care?",
+          "answer": "Tasks include vacuuming, dusting, laundry, bed making, dishwashing, trash disposal, and light kitchen/bathroom cleaning."
+        },
+        {
+          "question": "Can homemaker services be scheduled weekly in Burlington?",
+          "answer": "Yes, schedules can be set up for weekly, bi-weekly, or daily household visits."
+        }
+      ]
+    },
+    {
+      "slug": "post-hospitalization-care",
+      "title": "Post-Hospitalization Care Services",
+      "category": "Clinical & Recovery Support",
+      "url": "https://akirapahomecareus.com/services/post-hospitalization-care",
+      "tagline": "Smooth Hospital-to-Home Transition & Readmission Prevention",
+      "shortDescription": "Dedicated recovery support following hospital discharge or rehabilitation to ensure safe, complete healing at home.",
+      "fullDefinition": "The days immediately following hospital discharge or rehab stay carry the highest risk for medication errors, falls, and emergency hospital readmissions. Akirapa Home Care post-hospitalization care bridges the gap between clinical discharge orders and daily home recovery, ensuring adherence to recovery plans and personal comfort.",
+      "whatIsIncluded": [
+        "Review and adherence to hospital discharge documentation",
+        "Prescription pickup, medication organization, and reminder schedules",
+        "Transportation home from the hospital or rehab facility",
+        "Home safety check to clear walkways, set up equipment, and prevent falls",
+        "Wound care support, ice/heat application, and rest encouragement",
+        "Coordination of follow-up doctor appointments and physical therapy rides"
+      ],
+      "faqs": [
+        {
+          "question": "How is post-hospital recovery care arranged in Burlington?",
+          "answer": "Post-hospitalization recovery care in Burlington is delivered by certified CNAs assisting with surgical transfers, mobility, and medication reminders, tailored to your discharge plan. Akirapa has zero intake fees and zero cancellation penalties."
+        },
+        {
+          "question": "Is there a minimum number of hours for post-hospital care?",
+          "answer": "Yes, our visit minimum is 4 hours per shift. For the immediate post-discharge window, we frequently provide 8-hour, 12-hour, or 24/7 care for the initial 1 to 2 weeks, stepping down hours as strength returns."
+        },
+        {
+          "question": "Do I have to sign a long-term contract for post-hospital care?",
+          "answer": "No long-term contracts. Post-hospital recovery is naturally short-term. As your loved one regains strength and independent mobility, you can reduce visit hours or conclude care with 24 to 48 hours notice without penalty."
+        },
+        {
+          "question": "Does Medicare pay for post-hospital home care?",
+          "answer": "Medicare covers short, intermittent visits from physical therapists or visiting home health nurses (often 30–45 minutes, 2–3 times a week under a doctor's order), but Medicare does NOT pay for daily personal hygiene, meal preparation, or continuous safety supervision. Our private-duty CNA care fills this critical gap to prevent hospital readmissions."
+        },
+        {
+          "question": "How far in advance should we arrange post-hospitalization care?",
+          "answer": "We recommend contacting us 24 to 48 hours prior to expected discharge, but we can also handle urgent same-day discharge requests."
+        },
+        {
+          "question": "Does Akirapa communicate with hospital discharge planners?",
+          "answer": "Yes, our care coordinators work directly with hospital case managers, social workers, and nurses to review discharge plans."
+        }
+      ]
+    },
+    {
+      "slug": "activities-of-daily-living",
+      "title": "Activities of Daily Living (ADL) Support",
+      "category": "Companion & Daily Care",
+      "url": "https://akirapahomecareus.com/services/activities-of-daily-living",
+      "tagline": "Comprehensive In-Home ADL & IADL Assistance in Burlington, MA",
+      "shortDescription": "Full-spectrum assistance with core daily self-care activities and instrumental home management tasks.",
+      "fullDefinition": "Activities of Daily Living (ADLs) and Instrumental Activities of Daily Living (IADLs) represent the core skills necessary for independent living. Akirapa Home Care provides comprehensive, structured ADL support, helping seniors maintain autonomy while receiving essential physical and operational assistance around the house.",
+      "whatIsIncluded": [
+        "Core ADL Support: Bathing, dressing, eating, mobility transfer, toileting, hygiene",
+        "Instrumental ADL (IADL) Support: Meal cooking, light cleaning, shopping, phone use",
+        "Mobility exercise encouragement and safe ambulation support",
+        "Detailed care logging for family members and long-term care insurance claim filing",
+        "Personal care plan adjustments as physical independence changes over time"
+      ],
+      "faqs": [
+        {
+          "question": "What are the 6 basic Activities of Daily Living (ADLs)?",
+          "answer": "The 6 core ADLs are bathing, dressing, eating, transferring (mobility), toileting, and maintaining continence."
+        },
+        {
+          "question": "Does long-term care insurance cover ADL assistance?",
+          "answer": "Many long-term care insurance policies cover in-home ADL care when a policyholder requires assistance with 2 or more ADLs."
+        }
+      ]
+    },
+    {
+      "slug": "consultancy",
+      "title": "MassHealth, MassAbility, DDS & Federal Provider Enrollment Consultancy",
+      "category": "Agency Consultancy",
+      "url": "https://akirapahomecareus.com/services/consultancy",
+      "tagline": "Become a MassHealth Provider — Without the Guesswork",
+      "shortDescription": "Akirapa Home Care helps Massachusetts home care agencies and individuals become MassHealth providers with confidence — application guidance, HCSIS setup, provider orientation preparation, and step-by-step support from a team that has done it. Book a free discovery call: 781-226-9910.",
+      "fullDefinition": "You started your home care agency to serve families. Becoming a MassHealth state provider opens the door to more clients, steadier referrals, and a stronger business — but the application process can feel long, confusing, and lonely. Akirapa Home Care is an approved MassHealth provider, and today our caregivers are already serving families across Massachusetts. We proudly help fellow agency owners and individual providers navigate the same journey — smoothly, confidently, and without costly mistakes.",
+      "whatIsIncluded": [
+        "Readiness Assessment: honest review of services, staffing, policies, and documentation",
+        "Application Guidance, Step by Step: from start to confident submission",
+        "Document & Policy Preparation with guidance from our legal team and experts",
+        "HCSIS & Virtual Gateway Setup so your team can receive authorizations and serve clients",
+        "Provider Orientation Preparation: what to expect, bring, and set up internally",
+        "After Approval: scheduling, documentation, compliance habits, and billing readiness"
+      ],
+      "faqs": [
+        {
+          "question": "How long does it take to become a MassHealth provider?",
+          "answer": "Timelines vary depending on your agency's readiness and MassHealth's review. What we can control together is submitting a complete, well-prepared application the first time — that is where most delays are won or lost."
+        },
+        {
+          "question": "Can you guarantee our approval?",
+          "answer": "No consultant honestly can — approval decisions rest with MassHealth. What we guarantee is thorough preparation, honest feedback, and guidance based on real, recent experience, so you give your application its best possible chance."
+        },
+        {
+          "question": "We are a brand-new agency. Can you still help?",
+          "answer": "Yes. In fact, starting with the end in mind saves time and money. We will help you build your agency on a foundation that is ready for MassHealth from day one."
+        },
+        {
+          "question": "Which services can we apply to provide?",
+          "answer": "That depends on your agency's capacity and the services, but there are thousands of state programs for which providers are needed in Massachusetts and other states at large. During your discovery call, we will talk through options such as Adult Companion, Home Health Aide, Homemaker, Personal Care, Housing Search and Transition Assistance (TA), Personal Care Management (PCM), and Independent Support."
+        },
+        {
+          "question": "Do you only help agencies in Massachusetts?",
+          "answer": "Our consultancy focuses on Massachusetts and other states in New England where our direct experience lies. If you are outside Massachusetts, call us, and we will tell you honestly whether we can help."
+        },
+        {
+          "question": "What do we need to get started?",
+          "answer": "Just your story. Book a free discovery call, tell us about your agency, and we will map out the rest together."
+        }
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "slug": "burlington-ma",
+      "cityName": "Burlington",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "01803",
+        "01805"
+      ],
+      "distanceFromHQ": "Headquarters Location (0 miles)",
+      "url": "https://akirapahomecareus.com/locations/burlington-ma",
+      "shortDescription": "Headquartered at 281 Cambridge Street, Burlington, MA. We provide contract-free hourly and 24/7 in-home senior care with 100% Certified Nursing Assistants and AkiVault™ GPS verification.",
+      "localHospitals": [
+        "Lahey Hospital & Medical Center",
+        "Winchester Hospital Outpatient Center (Burlington)"
+      ],
+      "localFaqs": [
+        {
+          "question": "Where is Akirapa Home Care located in Burlington, MA?",
+          "answer": "Our headquarters is located at 281 Cambridge Street, Burlington, MA 01803. We provide immediate local dispatch and 24/7 on-call coordinator support for Burlington families."
+        },
+        {
+          "question": "How fast can you begin care for a senior in Burlington?",
+          "answer": "Because our care coordination team and CNA pods are based in Burlington, we can typically perform a free in-home clinical assessment and initiate care within 2 to 4 hours."
+        },
+        {
+          "question": "Do you coordinate post-surgery recovery from Lahey Hospital?",
+          "answer": "Yes. Our caregivers and nurse supervisors frequently coordinate with Lahey Hospital discharge planners to ensure smooth, safe transitions home with zero gaps in care."
+        }
+      ]
+    },
+    {
+      "slug": "lexington-ma",
+      "cityName": "Lexington",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "02420",
+        "02421"
+      ],
+      "distanceFromHQ": "4.2 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/lexington-ma",
+      "shortDescription": "Personalized, contract-free in-home care in Lexington, MA. Certified CNAs, specialized Alzheimer's care, and real-time GPS clock-in verification.",
+      "localHospitals": [
+        "Lahey Hospital & Medical Center (Burlington)",
+        "Mount Auburn Hospital (Cambridge)"
+      ],
+      "localFaqs": [
+        {
+          "question": "How quickly can Akirapa deploy caregivers to Lexington, MA?",
+          "answer": "Because Lexington directly borders our Burlington office (less than 10 minutes away), we can conduct same-day care assessments and dispatch verified CNAs rapidly."
+        },
+        {
+          "question": "Are your caregivers in Lexington licensed CNAs?",
+          "answer": "Yes, 100% of our frontline caregivers are Certified Nursing Assistants (CNAs) with Massachusetts registry verification and thorough criminal background checks."
+        }
+      ]
+    },
+    {
+      "slug": "woburn-ma",
+      "cityName": "Woburn",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "01801",
+        "01888"
+      ],
+      "distanceFromHQ": "3.8 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/woburn-ma",
+      "shortDescription": "Dependable, certified in-home senior care in Woburn, MA. Hourly care, post-rehab assistance, dementia care, and GPS-verified visits.",
+      "localHospitals": [
+        "Winchester Hospital",
+        "Lahey Hospital & Medical Center"
+      ],
+      "localFaqs": [
+        {
+          "question": "Does Akirapa Home Care require minimum contract commitments in Woburn?",
+          "answer": "No. We operate with a strict zero-contract policy. Woburn families can start, pause, or change schedules anytime without cancellation penalties."
+        },
+        {
+          "question": "How do families in Woburn verify caregiver arrival times?",
+          "answer": "Our AkiVault™ platform uses geofenced GPS verification to ensure caregivers are physically present at the home before clocking in, delivering verifiable proof to family phones."
+        }
+      ]
+    },
+    {
+      "slug": "bedford-ma",
+      "cityName": "Bedford",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "01730"
+      ],
+      "distanceFromHQ": "4.5 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/bedford-ma",
+      "shortDescription": "Certified CNA in-home senior care in Bedford, MA. Hourly, live-in, respite, and specialized veteran memory care with GPS verification.",
+      "localHospitals": [
+        "Edith Nourse Rogers Memorial Veterans Hospital (Bedford VA)",
+        "Emerson Hospital (Concord)"
+      ],
+      "localFaqs": [
+        {
+          "question": "Do you serve veterans living in Bedford, MA?",
+          "answer": "Yes. We work closely with veteran families in Bedford to provide private-duty home care and respite services alongside VA healthcare programs."
+        }
+      ]
+    },
+    {
+      "slug": "winchester-ma",
+      "cityName": "Winchester",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "01890"
+      ],
+      "distanceFromHQ": "5.5 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/winchester-ma",
+      "shortDescription": "Premier in-home senior care in Winchester, MA. Experienced CNAs, post-surgical recovery from Winchester Hospital, and 24/7 live-in support.",
+      "localHospitals": [
+        "Winchester Hospital"
+      ],
+      "localFaqs": [
+        {
+          "question": "How do your caregivers coordinate with Winchester Hospital?",
+          "answer": "Our care management team works directly with Winchester Hospital discharge coordinators to review care plans, ensure medical device readiness, and prevent hospital readmissions."
+        }
+      ]
+    },
+    {
+      "slug": "concord-ma",
+      "cityName": "Concord",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "01742"
+      ],
+      "distanceFromHQ": "9.5 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/concord-ma",
+      "shortDescription": "Certified in-home senior care in Concord, MA. Hourly to 24/7 care, Emerson Hospital discharge support, and Alzheimer's care.",
+      "localHospitals": [
+        "Emerson Hospital"
+      ],
+      "localFaqs": [
+        {
+          "question": "Do you provide live-in caregivers in Concord, MA?",
+          "answer": "Yes. We offer both hourly CNA care and continuous 24/7 live-in care arrangements throughout Concord and West Concord."
+        }
+      ]
+    },
+    {
+      "slug": "waltham-ma",
+      "cityName": "Waltham",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "02451",
+        "02452",
+        "02453"
+      ],
+      "distanceFromHQ": "8.2 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/waltham-ma",
+      "shortDescription": "Licensed in-home care in Waltham, MA. Contract-free hourly care, 24/7 daily care, memory support, and GPS visit verification.",
+      "localHospitals": [
+        "Newton-Wellesley Hospital",
+        "Mount Auburn Hospital"
+      ],
+      "localFaqs": [
+        {
+          "question": "How are caregivers vetted for Waltham clients?",
+          "answer": "We hire only 1 in 25 applicants after rigorous Massachusetts state and national background checks, professional reference audits, and clinical CNA evaluations."
+        }
+      ]
+    },
+    {
+      "slug": "arlington-ma",
+      "cityName": "Arlington",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "02474",
+        "02476"
+      ],
+      "distanceFromHQ": "7.1 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/arlington-ma",
+      "shortDescription": "Certified CNA in-home senior care in Arlington, MA. Hourly care, Alzheimer's support, post-hospital care, and GPS arrival verification.",
+      "localHospitals": [
+        "Mount Auburn Hospital",
+        "Winchester Hospital"
+      ],
+      "localFaqs": [
+        {
+          "question": "Can Arlington families review caregiver notes after each shift?",
+          "answer": "Yes. Every shift includes standardized AkiVault™ 8-point welfare checks and caregiver notes delivered directly to your phone via our encrypted portal."
+        }
+      ]
+    },
+    {
+      "slug": "boston-ma",
+      "cityName": "Boston",
+      "state": "MA",
+      "county": "Suffolk County",
+      "zipCodes": [
+        "02108",
+        "02114",
+        "02116",
+        "02129",
+        "02130",
+        "02135"
+      ],
+      "distanceFromHQ": "14 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/boston-ma",
+      "shortDescription": "High-caliber in-home senior care across Boston, MA. Certified CNAs, hospital-to-home recovery, Alzheimer's care, and 24/7 live-in support.",
+      "localHospitals": [
+        "Massachusetts General Hospital (MGH)",
+        "Brigham and Women's Hospital",
+        "Beth Israel Deaconess Medical Center"
+      ],
+      "localFaqs": [
+        {
+          "question": "Does Akirapa Home Care serve private residences and luxury apartments in Boston?",
+          "answer": "Yes. Our caregivers provide discreet, concierge-level private-duty care in single-family homes, condominiums, brownstones, and assisted living communities throughout Boston."
+        }
+      ]
+    },
+    {
+      "slug": "cambridge-ma",
+      "cityName": "Cambridge",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "02138",
+        "02139",
+        "02140",
+        "02141",
+        "02142"
+      ],
+      "distanceFromHQ": "12 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/cambridge-ma",
+      "shortDescription": "Certified in-home senior care in Cambridge, MA. Personalized hourly to 24/7 care, memory support, and Mount Auburn Hospital discharge care.",
+      "localHospitals": [
+        "Mount Auburn Hospital",
+        "Cambridge Health Alliance (CHA Cambridge Hospital)"
+      ],
+      "localFaqs": [
+        {
+          "question": "Are care plans customized for each Cambridge senior?",
+          "answer": "Yes. We design customized, one-on-one care plans tailored to each senior's physical needs, medical history, lifestyle preferences, and cognitive goals."
+        }
+      ]
+    },
+    {
+      "slug": "newton-ma",
+      "cityName": "Newton",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "02458",
+        "02459",
+        "02460",
+        "02461",
+        "02462",
+        "02464",
+        "02465",
+        "02466",
+        "02467",
+        "02468"
+      ],
+      "distanceFromHQ": "13.5 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/newton-ma",
+      "shortDescription": "Concierge in-home senior care in Newton, MA. Certified CNAs, Newton-Wellesley Hospital recovery, 24/7 live-in care, and zero contracts.",
+      "localHospitals": [
+        "Newton-Wellesley Hospital"
+      ],
+      "localFaqs": [
+        {
+          "question": "Do you serve all 13 villages of Newton, MA?",
+          "answer": "Yes, our caregivers serve all villages of Newton, including Newton Centre, Chestnut Hill, Waban, West Newton, Newton Corner, Auburndale, and surrounding neighborhoods."
+        }
+      ]
+    },
+    {
+      "slug": "belmont-ma",
+      "cityName": "Belmont",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "02478"
+      ],
+      "distanceFromHQ": "7.8 miles from Burlington HQ",
+      "url": "https://akirapahomecareus.com/locations/belmont-ma",
+      "shortDescription": "Certified in-home senior care in Belmont, MA. Hourly to 24/7 care, memory care, fall prevention, and GPS arrival verification.",
+      "localHospitals": [
+        "Mount Auburn Hospital",
+        "McLean Hospital"
+      ],
+      "localFaqs": [
+        {
+          "question": "How do I start home care services in Belmont, MA?",
+          "answer": "Call us anytime at +1 781-226-9910. We can conduct an in-person, free clinical assessment in Belmont within 24 hours (or same-day for urgent hospital discharges)."
+        }
+      ]
+    },
+    {
+      "slug": "billerica-ma",
+      "cityName": "Billerica",
+      "state": "MA",
+      "county": "Middlesex County",
+      "zipCodes": [
+        "01821",
+        "01862"
+      ],
+      "distanceFromHQ": "North of Burlington HQ (approx. 7 miles)",
+      "url": "https://akirapahomecareus.com/locations/billerica-ma",
+      "shortDescription": "Serving Billerica families from our headquarters at 281 Cambridge Street, Burlington, MA. Providing 24/7 in-home senior care, private-duty nursing, non-emergency medical transportation, and healthcare staffing across Middlesex, Essex, Norfolk, and Suffolk counties.",
+      "localHospitals": [
+        "Lahey Hospital & Medical Center",
+        "Lowell General Hospital",
+        "Winchester Hospital Outpatient Center"
+      ],
+      "localFaqs": [
+        {
+          "question": "Where can I find the best home care services in Massachusetts?",
+          "answer": "For reliable and compassionate Home Care solutions, contact Akirapa Home Care headquartered at 281 Cambridge Street, Burlington, MA 01803."
+        },
+        {
+          "question": "Where can I get cheap non-emergency medical transportation in Massachusetts?",
+          "answer": "Akirapa Home Care provides reliable and 24/7 available Non-Emergency Transportation Services."
+        },
+        {
+          "question": "Is it possible to get the home care service and transportation from same agency?",
+          "answer": "Yes, Akirapa Home Care provides both services."
+        },
+        {
+          "question": "Does Non-Emergency Medical Transportation provider provide the escort facilities?",
+          "answer": "Akirapa Home Care provides dedicated escort accompaniment along with door to door Non-Emergency Medical Transportation."
+        },
+        {
+          "question": "Cheap wheelchair accessible transportation?",
+          "answer": "Akirapa Home Care provides same day booking for wheelchair, staircase assistance, and stretcher services."
+        },
+        {
+          "question": "Home Care staffing services in Massachusetts?",
+          "answer": "Families receive reliable, compassionate, and certified CNAs, RNs, and LPNs from Akirapa Home Care."
+        },
+        {
+          "question": "Best, state approved and cheap CNA training center in Massachusetts?",
+          "answer": "Akirapa Home Care maintains rigorous training standards with state approved curriculum and certified CNA skill assessments."
+        },
+        {
+          "question": "CPR training near me?",
+          "answer": "Akirapa Home Care ensures all care providers hold active American Heart Association CPR and Basic Life Support (BLS) certification."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How flexible are Akirapa Home Care's schedules in Massachusetts?",
+      "answer": "Akirapa Home Care offers flexible hourly visits, daily routines, live-in support, and 24/7 care tailored to whether your loved one needs companionship, certified personal care (ADLs), or specialized dementia care — with zero long-term contracts.",
+      "category": "Scheduling & Flexibility"
+    },
+    {
+      "question": "What Massachusetts cities and communities does Akirapa Home Care serve?",
+      "answer": "Akirapa Home Care is headquartered at 281 Cambridge Street in Burlington, MA with regional offices in Burlington and Springfield. We serve families throughout Middlesex County (Burlington, Lexington, Bedford, Woburn, Billerica, Winchester, Arlington, Belmont, Concord, Waltham, Newton), the Boston Area, Springfield, the North Shore, and MetroWest Massachusetts.",
+      "category": "Service Areas"
+    },
+    {
+      "question": "Is Akirapa Home Care a state-approved MassHealth HCBS provider?",
+      "answer": "Yes. Akirapa Home Care is officially state-approved as a MassHealth Home & Community-Based Services (HCBS) provider in Massachusetts. Eligible MassHealth members can receive Adult Companion Care, Home Health Aide (HHA) services, Homemaker Services, and Personal Care Assistance across Middlesex County, the Boston Area, and Springfield.",
+      "category": "MassHealth & Insurance"
+    },
+    {
+      "question": "How does Akirapa Home Care guarantee caregiver reliability and safety?",
+      "answer": "Every caregiver at Akirapa Home Care undergoes rigorous multi-state criminal background checks, reference verifications, and clinical assessments (we hire only 1 in 25 applicants). Every shift is tracked through our proprietary AkiVault™ system with GPS-verified Electronic Visit Verification (EVV), mandatory 8-point welfare checks, and real-time alerts to families.",
+      "category": "Safety & Verification"
+    },
+    {
+      "question": "Does Akirapa Home Care require long-term contracts?",
+      "answer": "No. We believe families should remain in total control of their care. Akirapa Home Care operates on a strict zero-contract model: you can start, adjust, pause, or end services anytime with zero long-term lock-in.",
+      "category": "Contracts & Terms"
+    },
+    {
+      "question": "How quickly can home care services begin for an urgent hospital discharge in MA?",
+      "answer": "Our clinical care coordinators are available 24/7 at +1 781-226-9910. In urgent situations, such as a hospital or rehab discharge from Lahey Hospital & Medical Center, Winchester Hospital, or Boston-area medical centers, we can initiate care within 24 to 48 hours.",
+      "category": "Rapid Start & Discharge"
+    },
+    {
+      "question": "What is the difference between companion care and personal care?",
+      "answer": "Companion care provides friendly social engagement, light housekeeping, meal preparation, and transportation without direct physical contact. Personal care involves certified nursing assistants (CNAs) or home health aides providing direct assistance with activities of daily living (ADLs) such as bathing, dressing, grooming, incontinence care, and mobility transfer.",
+      "category": "Services"
+    },
+    {
+      "question": "Where can I find the best home care services in Massachusetts?",
+      "answer": "For reliable, compassionate, and dependable home care solutions, Akirapa Home Care provides comprehensive care throughout Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803 with offices in Burlington and Springfield, our licensed nurses and trained caregivers deliver personalized 24/7 in-home assistance, MassHealth HCBS programs, private-duty nursing, companionship, and specialized memory support.",
+      "category": "General"
+    },
+    {
+      "question": "Where can I get dependable and reliable non-emergency medical transportation (NEMT) in Massachusetts?",
+      "answer": "Akirapa Home Care provides reliable and 24/7 available non-emergency medical transportation (NEMT) across Massachusetts. We provide door to door escort accompaniment for medical appointments, surgeries, dialysis sessions, everyday community needs, wheelchair assistance, staircase assistance, and stretcher services.",
+      "category": "Transportation"
+    },
+    {
+      "question": "Is it possible to get both home care service and transportation from the same agency?",
+      "answer": "Yes, Akirapa Home Care offers an integrated approach to care and support. Instead of coordinating multiple providers, families can access in home care, private duty nursing, and medical transportation through a single trusted partner.",
+      "category": "Transportation"
+    },
+    {
+      "question": "Does your non-emergency medical transportation provide escort facilities and wheelchair access?",
+      "answer": "Yes, Akirapa Home Care provides door-to-door escort facilities along with same-day booking for wheelchair-accessible vehicles, staircase assistance, and stretcher transportation services.",
+      "category": "Transportation"
+    },
+    {
+      "question": "What healthcare staffing solutions and caregiver training programs are available?",
+      "answer": "Akirapa Home Care connects healthcare organizations with qualified professionals, including Certified Nursing Assistants (CNAs), Home Health Aides (HHAs), Licensed Practical Nurses (LPNs), Registered Nurses (RNs), Certified Medical Assistants, Behavioral Health Technicians, Phlebotomy Technicians, and support staff. Additionally, we provide state-approved CNA/HHA education pathways and American Heart Association (AHA) CPR and BLS training.",
+      "category": "Staffing & Training"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "now-state-approved-masshealth-hcbs-provider",
+      "title": "Proudly State Approved: Akirapa Home Care Is an Official MassHealth HCBS Provider",
+      "category": "Official Announcement",
+      "date": "December 20, 2026",
+      "author": "Akirapa Home Care Leadership",
+      "excerpt": "Akirapa Home Care is proudly state approved as an official MassHealth Home & Community-Based Services (HCBS) provider—delivering Adult Companion, Home Health Aide, Homemaker, and Personal Care across Middlesex County, the Boston Area, and Springfield.",
+      "url": "https://akirapahomecareus.com/blog/now-state-approved-masshealth-hcbs-provider",
+      "isBreaking": true
+    },
+    {
+      "slug": "watch-akirapa-home-care-now-state-approved-masshealth-provider",
+      "title": "WATCH: Akirapa Home Care Is Proudly State Approved",
+      "category": "Official Announcement",
+      "date": "December 20, 2026",
+      "author": "Akirapa Home Care Leadership",
+      "excerpt": "Watch our official announcement video celebrating Akirapa Home Care's distinction as a Massachusetts MassHealth Home & Community-Based Services provider serving Middlesex County, the Boston Area, and Springfield.",
+      "url": "https://akirapahomecareus.com/blog/watch-akirapa-home-care-now-state-approved-masshealth-provider",
+      "isBreaking": true
+    },
+    {
+      "slug": "vital-role-of-assisted-senior-transportation",
+      "title": "The Vital Role of Assisted Senior Transportation: Preserving Independence & Health",
+      "category": "Senior Transportation",
+      "date": "November 01, 2026",
+      "author": "Cathy Akirapa, CNA",
+      "excerpt": "Giving up the car keys shouldn't mean losing your freedom. Discover why accompanied door to door senior transportation is critical for healthcare access, fall prevention, and emotional wellbeing.",
+      "url": "https://akirapahomecareus.com/blog/vital-role-of-assisted-senior-transportation",
+      "isBreaking": false
+    },
+    {
+      "slug": "senior-care-consultancy-family-advisory-guide",
+      "title": "Senior Care Consultancy & Care Navigation: How Eldercare Advisors Guide Families",
+      "category": "Care Advisory & Planning",
+      "date": "October 29, 2026",
+      "author": "Stuart Ssemwogerere",
+      "excerpt": "When aging challenges arise, families often feel lost in the healthcare maze. Learn how senior care consultants and geriatric advisors build clear, personalized roadmaps for aging in place.",
+      "url": "https://akirapahomecareus.com/blog/senior-care-consultancy-family-advisory-guide",
+      "isBreaking": false
+    },
+    {
+      "slug": "5-ways-to-regain-your-energy-after-caregiver-burnout",
+      "title": "5 Ways to Regain Your Energy After Caregiver Burnout",
+      "category": "Caregiver Support",
+      "date": "March 21, 2025",
+      "author": "Cathy Akirapa, CNA",
+      "excerpt": "Caring for an aging loved one is physically and emotionally demanding. Discover practical strategies to restore your energy and wellbeing.",
+      "url": "https://akirapahomecareus.com/blog/5-ways-to-regain-your-energy-after-caregiver-burnout",
+      "isBreaking": false
+    },
+    {
+      "slug": "how-family-caregivers-can-benefit-from-respite-care",
+      "title": "How Family Caregivers Can Benefit from Respite Care",
+      "category": "Respite Care",
+      "date": "March 17, 2025",
+      "author": "Stuart Ssemwogerere",
+      "excerpt": "Explore how temporary, contract free respite care services protect your physical health and preserve family relationships.",
+      "url": "https://akirapahomecareus.com/blog/how-family-caregivers-can-benefit-from-respite-care",
+      "isBreaking": false
+    },
+    {
+      "slug": "four-fall-prevention-strategies-for-seniors",
+      "title": "Four Fall Prevention Strategies for Seniors Living at Home",
+      "category": "Senior Safety",
+      "date": "March 14, 2025",
+      "author": "Cathy Akirapa, CNA",
+      "excerpt": "Falls are the leading cause of injury among seniors. Implement these essential environmental and physical modifications to keep your home safe.",
+      "url": "https://akirapahomecareus.com/blog/four-fall-prevention-strategies-for-seniors",
+      "isBreaking": false
+    },
+    {
+      "slug": "when-to-hire-senior-home-care-services",
+      "title": "When Is it Time to Hire Senior Home Care Services?",
+      "category": "Senior Living",
+      "date": "March 10, 2025",
+      "author": "Stuart Ssemwogerere",
+      "excerpt": "Recognize the key indicators that signal it is time for professional in home care support for your aging parent or relative.",
+      "url": "https://akirapahomecareus.com/blog/when-to-hire-senior-home-care-services",
+      "isBreaking": false
+    },
+    {
+      "slug": "supporting-loved-ones-with-early-stage-dementia",
+      "title": "Compassionate Strategies for Supporting Loved Ones with Early Stage Dementia",
+      "category": "Memory & Dementia",
+      "date": "March 05, 2025",
+      "author": "Cathy Akirapa, CNA",
+      "excerpt": "Practical techniques to foster calm, dignity, and cognitive engagement for seniors navigating memory loss and Alzheimer's disease.",
+      "url": "https://akirapahomecareus.com/blog/supporting-loved-ones-with-early-stage-dementia",
+      "isBreaking": false
+    },
+    {
+      "slug": "safe-hospital-to-home-transition-guide",
+      "title": "The Ultimate Hospital to Home Transition Guide for Seniors",
+      "category": "Post-Hospital Recovery",
+      "date": "February 28, 2025",
+      "author": "Stuart Ssemwogerere",
+      "excerpt": "How dedicated post discharge care prevents rehospitalization and speeds up physical recovery in the first 30 days after discharge.",
+      "url": "https://akirapahomecareus.com/blog/safe-hospital-to-home-transition-guide",
+      "isBreaking": false
+    },
+    {
+      "slug": "vital-nutrition-and-hydration-tips-for-seniors",
+      "title": "Vital Nutrition and Hydration Guidelines for Aging Well at Home",
+      "category": "Nutrition & Wellness",
+      "date": "February 20, 2025",
+      "author": "Cathy Akirapa, CNA",
+      "excerpt": "Healthy aging starts on the plate. Discover how balanced meal planning and proper hydration promote vitality and immune resilience.",
+      "url": "https://akirapahomecareus.com/blog/vital-nutrition-and-hydration-tips-for-seniors",
+      "isBreaking": false
+    },
+    {
+      "slug": "navigating-massachusetts-senior-care-options",
+      "title": "Navigating Senior Care Options in Massachusetts: A Family Guide",
+      "category": "Senior Living",
+      "date": "February 12, 2025",
+      "author": "Stuart Ssemwogerere",
+      "excerpt": "Understand private duty home care, Medicaid waivers, and community resources available across Burlington, Middlesex County, and Greater Boston.",
+      "url": "https://akirapahomecareus.com/blog/navigating-massachusetts-senior-care-options",
+      "isBreaking": false
+    },
+    {
+      "slug": "beyond-individual-care-family-confidence-peace-of-mind",
+      "title": "Beyond Individual Care: How In Home Caregiving Restores Family Confidence and Peace of Mind",
+      "category": "Caregiver Support",
+      "date": "November 18, 2026",
+      "author": "Cathy Akirapa, CNA",
+      "excerpt": "Home care is never just about one person. Discover how professional caregiving lifts the silent emotional weight from families, restores parent child bonds, and delivers lasting peace of mind.",
+      "url": "https://akirapahomecareus.com/blog/beyond-individual-care-family-confidence-peace-of-mind",
+      "isBreaking": false
+    },
+    {
+      "slug": "predictive-care-smarter-proactive-senior-wellness-at-home",
+      "title": "The Shift to Predictive Care: Smarter, Proactive Approaches to Senior Wellness at Home",
+      "category": "Senior Safety",
+      "date": "November 15, 2026",
+      "author": "Stuart Ssemwogerere",
+      "excerpt": "Traditional eldercare reacts after a crisis happens. Learn how predictive, proactive home care identifies early warning signs and protects senior wellness before emergencies occur.",
+      "url": "https://akirapahomecareus.com/blog/predictive-care-smarter-proactive-senior-wellness-at-home",
+      "isBreaking": false
+    },
+    {
+      "slug": "proactive-daily-care-in-action-preventing-hospital-readmissions",
+      "title": "Proactive Daily Care in Action: Personalized Routines That Prevent Hospital Readmissions",
+      "category": "Post-Hospital Recovery",
+      "date": "November 12, 2026",
+      "author": "Cathy Akirapa, CNA",
+      "excerpt": "Proactive care is an intentional daily routine. Explore how personalized care schedules, mobility support, and medication vigilance keep seniors safely thriving at home.",
+      "url": "https://akirapahomecareus.com/blog/proactive-daily-care-in-action-preventing-hospital-readmissions",
+      "isBreaking": false
+    },
+    {
+      "slug": "comprehensive-home-care-healthcare-services-massachusetts",
+      "title": "Comprehensive Home Care and Healthcare Support Services in Massachusetts",
+      "category": "Care Coordination & Services",
+      "date": "November 18, 2026",
+      "author": "Akirapa Clinical Care Team",
+      "excerpt": "Discover how Akirapa Home Care supports Massachusetts families with 24/7 in home assistance, certified nursing assistants, non emergency medical transportation, and AkiVault electronic visit verification.",
+      "url": "https://akirapahomecareus.com/blog/comprehensive-home-care-healthcare-services-massachusetts",
+      "isBreaking": false
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "testimonial-1",
+      "author": "Barbara S.",
+      "location": "Newton, MA",
+      "relation": "Client Family",
+      "rating": 5,
+      "text": "i am more than fully satisfied with the excellent service provided so carefully and so sincerely by each and every care giver."
+    },
+    {
+      "id": "testimonial-2",
+      "author": "Habib M.",
+      "location": "Calgary",
+      "relation": "Client Family",
+      "rating": 5,
+      "text": "we are confident leaving mother in akirapa homecare's quality care! they deliver wonderful service with a personal touch!"
+    },
+    {
+      "id": "testimonial-3",
+      "author": "Jennifer R.",
+      "location": "Caregiving daughter",
+      "relation": "Caregiving daughter",
+      "rating": 5,
+      "text": "my mom's primary caregiver is wonderful. the nurse is wonderful and the overall experience was awesome!"
+    }
+  ],
+  "directoryAgencyCount": 500,
+  "resources": [
+    {
+      "title": "All In-Home Care Services",
+      "url": "https://akirapahomecareus.com/services",
+      "description": "Overview of all specialized Massachusetts home care programs."
+    },
+    {
+      "title": "MassHealth HCBS State Approval Announcement",
+      "url": "https://akirapahomecareus.com/blog/now-state-approved-masshealth-hcbs-provider",
+      "description": "Official notice of Akirapa Home Care's state approval as a MassHealth HCBS provider serving Middlesex County, Boston Area, and Springfield."
+    },
+    {
+      "title": "Massachusetts Communities & Locations",
+      "url": "https://akirapahomecareus.com/locations",
+      "description": "Dedicated city-by-city local care pages across Eastern Massachusetts."
+    },
+    {
+      "title": "About Akirapa Home Care & Founder's Story",
+      "url": "https://akirapahomecareus.com/about",
+      "description": "Mission, woman-founded leadership story (Cathy Akirapa), and guiding principles."
+    },
+    {
+      "title": "Care Plans & Pricing Guide",
+      "url": "https://akirapahomecareus.com/pricing",
+      "description": "Transparent, contract-free hourly, 12-hour, 24/7, and live-in care options."
+    },
+    {
+      "title": "AkiVault™ GPS EVV System",
+      "url": "https://akirapahomecareus.com/akivault",
+      "description": "Real-time GPS clock-in verification, 8-point welfare checks, and encrypted family portal."
+    },
+    {
+      "title": "Sample AkiVault™ Shift Report",
+      "url": "https://akirapahomecareus.com/sample-shift-report",
+      "description": "Anonymized sample report demonstrating real-time family transparency."
+    },
+    {
+      "title": "Our Care Standards & CNA Vetting",
+      "url": "https://akirapahomecareus.com/standards",
+      "description": "Documented registry checks, CORI screening, and 60-second red-flag response standards."
+    },
+    {
+      "title": "10 Questions to Ask Any Home Care Agency",
+      "url": "https://akirapahomecareus.com/questions-to-ask-a-home-care-agency",
+      "description": "Objective family checklist for evaluating Massachusetts home care providers."
+    },
+    {
+      "title": "Case Studies & Video Testimonials",
+      "url": "https://akirapahomecareus.com/case-studies",
+      "description": "Anonymized recovery stories and consented family testimonials."
+    },
+    {
+      "title": "Frequently Asked Questions (FAQ)",
+      "url": "https://akirapahomecareus.com/faqs",
+      "description": "Answers on home care, MassHealth HCBS, NEMT transportation, staffing, and training."
+    },
+    {
+      "title": "Senior Care Consultancy & Family Advisory",
+      "url": "https://akirapahomecareus.com/services/consultancy",
+      "description": "Expert advisory services for navigating elder care decisions and transitions."
+    },
+    {
+      "title": "Massachusetts 500+ Home Care Agency Directory",
+      "url": "https://akirapahomecareus.com/ma-home-care-directory",
+      "description": "Public directory comparing Massachusetts home care agencies by city, services, and rates."
+    },
+    {
+      "title": "Senior Care Blog & Family Guides",
+      "url": "https://akirapahomecareus.com/blog",
+      "description": "Articles on dementia care, fall prevention, hospital discharge safety, and caregiver burnout."
+    },
+    {
+      "title": "Caregiver Careers & CNA/HHA Jobs",
+      "url": "https://akirapahomecareus.com/careers",
+      "description": "Open positions for CNAs, HHAs, LPNs, and RNs across Massachusetts."
+    },
+    {
+      "title": "Contact & Free In-Home Assessment",
+      "url": "https://akirapahomecareus.com/contact",
+      "description": "Schedule a complimentary assessment or MassHealth eligibility check."
+    },
+    {
+      "title": "Privacy Policy & HIPAA Notice",
+      "url": "https://akirapahomecareus.com/privacy",
+      "description": "HIPAA and Massachusetts 201 CMR 17.00 privacy and data protection standards."
+    },
+    {
+      "title": "Terms of Service",
+      "url": "https://akirapahomecareus.com/terms",
+      "description": "Contract-free service terms and client agreements."
+    },
+    {
+      "title": "Massachusetts Client Bill of Rights",
+      "url": "https://akirapahomecareus.com/consumer-rights",
+      "description": "Client protections under Massachusetts EOEA regulations."
+    }
+  ],
+  "jsonLdGraph": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://akirapahomecareus.com/#website",
+        "url": "https://akirapahomecareus.com/",
+        "name": "Akirapa Home Care",
+        "description": "State-approved MassHealth Home & Community-Based Services (HCBS) provider and private-duty in-home senior care agency in Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803 with offices in Burlington and Springfield. 24/7 Helpline: +1 781-226-9910.",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://akirapahomecareus.com/#organization",
+          "name": "Akirapa Home Care"
+        },
+        "inLanguage": "en-US",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://akirapahomecareus.com/ma-home-care-directory?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": [
+          "MedicalBusiness",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://akirapahomecareus.com/#organization",
+        "name": "Akirapa Home Care",
+        "legalName": "Akirapa Home Care Inc.",
+        "url": "https://akirapahomecareus.com/",
+        "slogan": "Predictive Care. Connected Families. Empowered Independence.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://akirapahomecareus.com/akirapa-logo.png"
+        },
+        "image": "https://akirapahomecareus.com/akirapa-og-image.jpg",
+        "description": "Akirapa Home Care is a Massachusetts-based, woman-founded, state-approved MassHealth HCBS provider and private-duty in-home senior care agency headquartered in Burlington, MA (with regional offices in Burlington and Springfield). Serving Middlesex County, the Boston Area, Springfield, and statewide Massachusetts with hourly care, 24/7 live-in care, hospital-to-home recovery, Alzheimer's & dementia care, respite care, and AkiVault™ real-time GPS Electronic Visit Verification (EVV).",
+        "telephone": "+1 781-226-9910",
+        "email": "info@akirapahomecareus.com",
+        "priceRange": "$$",
+        "currenciesAccepted": "USD",
+        "paymentAccepted": "MassHealth (HCBS), Long-Term Care Insurance, Private Duty, Cash, Credit Card, Check",
+        "knowsAbout": [
+          "In-Home Senior Care",
+          "MassHealth Home & Community-Based Services (HCBS)",
+          "Adult Companion Care",
+          "Home Health Aide (HHA) Services",
+          "Homemaker Services",
+          "Personal Care & Activities of Daily Living (ADL) Assistance",
+          "Alzheimer's and Dementia Care",
+          "24/7 Live-In and Rotating Awake Home Care",
+          "Hospital-to-Home Post-Discharge Recovery",
+          "Respite Care for Family Caregivers",
+          "Skilled Nursing Oversight",
+          "Non-Emergency Medical Transportation (NEMT)",
+          "Electronic Visit Verification (EVV) & GPS Verification",
+          "Medication Reminders & Nutrition Support",
+          "Geriatric Care Consultancy & Family Advisory",
+          "Massachusetts Senior Care Services"
+        ],
+        "medicalSpecialty": [
+          "Geriatric",
+          "PrimaryCare"
+        ],
+        "isAcceptingNewPatients": true,
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "State-Approved MassHealth HCBS Provider",
+            "credentialCategory": "Government Healthcare Program Approval",
+            "description": "Officially approved by Massachusetts to provide MassHealth Home & Community-Based Services (HCBS): Adult Companion, Home Health Aide (HHA), Homemaker, and Personal Care Assistance.",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "MassHealth / Commonwealth of Massachusetts"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Massachusetts EOEA Standards & Client Bill of Rights",
+            "credentialCategory": "Regulatory Compliance",
+            "description": "Operates in alignment with Massachusetts Executive Office of Elder Affairs (EOEA) standards and client protection guidelines.",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Massachusetts EOEA"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "HIPAA & Massachusetts 201 CMR 17.00 Privacy Compliance",
+            "credentialCategory": "Data Privacy & Security",
+            "description": "Protected Health Information (PHI), shift reports, and GPS EVV records safeguarded via encrypted AkiVault™ infrastructure.",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "U.S. HHS / Commonwealth of Massachusetts"
+            }
+          }
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Cathy Akirapa",
+            "jobTitle": "Founder, Entrepreneur & Clinical Director (CNA)"
+          },
+          {
+            "@type": "Person",
+            "name": "Stuart Ssemwogerere",
+            "jobTitle": "Co-Founder & Executive Director"
+          }
+        ],
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Burlington, Massachusetts, USA"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "281 Cambridge Street",
+          "addressLocality": "Burlington",
+          "addressRegion": "MA",
+          "postalCode": "01803",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 42.50289,
+          "longitude": -71.19694
+        },
+        "areaServed": [
+          {
+            "@type": "AdministrativeArea",
+            "name": "Massachusetts",
+            "sameAs": "https://en.wikipedia.org/wiki/Massachusetts"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Middlesex County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Boston Area, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Springfield, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Suffolk County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Essex County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Norfolk County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Worcester County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Hampden County, MA"
+          },
+          {
+            "@type": "City",
+            "name": "Burlington",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Springfield",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Woburn",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Lexington",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Bedford",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Billerica",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Winchester",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Arlington",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Belmont",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Concord",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Waltham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Newton",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Brookline",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Boston",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Cambridge",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Somerville",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Medford",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Malden",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Melrose",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Reading",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "North Reading",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Wakefield",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Stoneham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Lynnfield",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Peabody",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Danvers",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Beverly",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Salem",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Wellesley",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Needham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Natick",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Framingham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Worcester",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Quincy",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1 781-226-9910",
+            "email": "info@akirapahomecareus.com",
+            "contactType": "Customer Service, MassHealth Referrals & Care Intake",
+            "areaServed": "US-MA",
+            "availableLanguage": [
+              "English"
+            ],
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+              ],
+              "opens": "00:00",
+              "closes": "23:59"
+            }
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=61593883607014",
+          "https://www.instagram.com/akirapahomecare/",
+          "https://x.com/akirapahomecare",
+          "https://www.google.com/maps?q=281+Cambridge+Street+Burlington+MA+01803",
+          "https://akivualt.vercel.app/"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Massachusetts In-Home Care & MassHealth HCBS Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Adult Companion Care (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Home Health Aide (HHA) Services (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Homemaker Services (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Personal Care Assistance (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Companion Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Skilled Nursing Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hospice Supportive Care",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Personal Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Dementia Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Alzheimer's Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Respite Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Live-In Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "24-Hour Home Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Medication Assistance Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Meal Preparation & Nutrition Care",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Transportation & Outing Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Homemaker Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Post-Hospitalization Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Activities of Daily Living (ADL) Support",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "MassHealth, MassAbility, DDS & Federal Provider Enrollment Consultancy",
+                "areaServed": "Massachusetts"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How flexible are Akirapa Home Care's schedules in Massachusetts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care offers flexible hourly visits, daily routines, live-in support, and 24/7 care tailored to whether your loved one needs companionship, certified personal care (ADLs), or specialized dementia care — with zero long-term contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What Massachusetts cities and communities does Akirapa Home Care serve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care is headquartered at 281 Cambridge Street in Burlington, MA with regional offices in Burlington and Springfield. We serve families throughout Middlesex County (Burlington, Lexington, Bedford, Woburn, Billerica, Winchester, Arlington, Belmont, Concord, Waltham, Newton), the Boston Area, Springfield, the North Shore, and MetroWest Massachusetts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Akirapa Home Care a state-approved MassHealth HCBS provider?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Akirapa Home Care is officially state-approved as a MassHealth Home & Community-Based Services (HCBS) provider in Massachusetts. Eligible MassHealth members can receive Adult Companion Care, Home Health Aide (HHA) services, Homemaker Services, and Personal Care Assistance across Middlesex County, the Boston Area, and Springfield."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Akirapa Home Care guarantee caregiver reliability and safety?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every caregiver at Akirapa Home Care undergoes rigorous multi-state criminal background checks, reference verifications, and clinical assessments (we hire only 1 in 25 applicants). Every shift is tracked through our proprietary AkiVault™ system with GPS-verified Electronic Visit Verification (EVV), mandatory 8-point welfare checks, and real-time alerts to families."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Akirapa Home Care require long-term contracts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We believe families should remain in total control of their care. Akirapa Home Care operates on a strict zero-contract model: you can start, adjust, pause, or end services anytime with zero long-term lock-in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How quickly can home care services begin for an urgent hospital discharge in MA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our clinical care coordinators are available 24/7 at +1 781-226-9910. In urgent situations, such as a hospital or rehab discharge from Lahey Hospital & Medical Center, Winchester Hospital, or Boston-area medical centers, we can initiate care within 24 to 48 hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between companion care and personal care?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Companion care provides friendly social engagement, light housekeeping, meal preparation, and transportation without direct physical contact. Personal care involves certified nursing assistants (CNAs) or home health aides providing direct assistance with activities of daily living (ADLs) such as bathing, dressing, grooming, incontinence care, and mobility transfer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I find the best home care services in Massachusetts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For reliable, compassionate, and dependable home care solutions, Akirapa Home Care provides comprehensive care throughout Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803 with offices in Burlington and Springfield, our licensed nurses and trained caregivers deliver personalized 24/7 in-home assistance, MassHealth HCBS programs, private-duty nursing, companionship, and specialized memory support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I get dependable and reliable non-emergency medical transportation (NEMT) in Massachusetts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care provides reliable and 24/7 available non-emergency medical transportation (NEMT) across Massachusetts. We provide door to door escort accompaniment for medical appointments, surgeries, dialysis sessions, everyday community needs, wheelchair assistance, staircase assistance, and stretcher services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it possible to get both home care service and transportation from the same agency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Akirapa Home Care offers an integrated approach to care and support. Instead of coordinating multiple providers, families can access in home care, private duty nursing, and medical transportation through a single trusted partner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does your non-emergency medical transportation provide escort facilities and wheelchair access?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Akirapa Home Care provides door-to-door escort facilities along with same-day booking for wheelchair-accessible vehicles, staircase assistance, and stretcher transportation services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What healthcare staffing solutions and caregiver training programs are available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care connects healthcare organizations with qualified professionals, including Certified Nursing Assistants (CNAs), Home Health Aides (HHAs), Licensed Practical Nurses (LPNs), Registered Nurses (RNs), Certified Medical Assistants, Behavioral Health Technicians, Phlebotomy Technicians, and support staff. Additionally, we provide state-approved CNA/HHA education pathways and American Heart Association (AHA) CPR and BLS training."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

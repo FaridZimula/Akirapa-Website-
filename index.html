@@ -75,7 +75,13 @@
   <meta name="thumbnail" content="https://akirapahomecareus.com/akirapa-og-image.jpg" />
   <link rel="image_src" href="https://akirapahomecareus.com/akirapa-og-image.jpg" />
 
+  <!-- AI / LLM Answer Engine Discovery Links (auto-synced by scripts/generate-aeo.mjs) -->
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Akirapa Home Care LLM Summary" />
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Akirapa Home Care Complete AI Knowledge Base" />
+  <link rel="alternate" type="application/json" href="/ai-knowledge.json" title="Akirapa Home Care Structured AI Facts" />
+
   <!-- Static Schema.org Knowledge Graph for Non-JS Crawlers & Search Engines -->
+  <!-- AEO-JSONLD-START -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -85,7 +91,7 @@
         "@id": "https://akirapahomecareus.com/#website",
         "url": "https://akirapahomecareus.com/",
         "name": "Akirapa Home Care",
-        "description": "Premier Massachusetts In-Home Senior Care & 24/7 Services",
+        "description": "State-approved MassHealth Home & Community-Based Services (HCBS) provider and private-duty in-home senior care agency in Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803 with offices in Burlington and Springfield. 24/7 Helpline: +1 781-226-9910.",
         "publisher": {
           "@type": "Organization",
           "@id": "https://akirapahomecareus.com/#organization",
@@ -102,33 +108,98 @@
         }
       },
       {
-        "@type": ["MedicalBusiness", "MedicalOrganization", "LocalBusiness"],
+        "@type": [
+          "MedicalBusiness",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
         "@id": "https://akirapahomecareus.com/#organization",
         "name": "Akirapa Home Care",
         "legalName": "Akirapa Home Care Inc.",
         "url": "https://akirapahomecareus.com/",
-        "logo": "https://akirapahomecareus.com/akirapa-logo.png",
+        "slogan": "Predictive Care. Connected Families. Empowered Independence.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://akirapahomecareus.com/akirapa-logo.png"
+        },
         "image": "https://akirapahomecareus.com/akirapa-og-image.jpg",
-        "description": "Premier Massachusetts in-home senior care headquartered in Burlington, MA. Hourly care, 24/7 daily & live-in care, hospital-to-home recovery, Alzheimer's & dementia care with GPS-verified EVV.",
+        "description": "Akirapa Home Care is a Massachusetts-based, woman-founded, state-approved MassHealth HCBS provider and private-duty in-home senior care agency headquartered in Burlington, MA (with regional offices in Burlington and Springfield). Serving Middlesex County, the Boston Area, Springfield, and statewide Massachusetts with hourly care, 24/7 live-in care, hospital-to-home recovery, Alzheimer's & dementia care, respite care, and AkiVault™ real-time GPS Electronic Visit Verification (EVV).",
         "telephone": "+1 781-226-9910",
         "email": "info@akirapahomecareus.com",
-        "priceRange": "$$",
+        "priceRange": "$",
         "currenciesAccepted": "USD",
-        "paymentAccepted": "Cash, Credit Card, Check, Long-Term Care Insurance, Private Duty",
+        "paymentAccepted": "MassHealth (HCBS), Long-Term Care Insurance, Private Duty, Cash, Credit Card, Check",
+        "knowsAbout": [
+          "In-Home Senior Care",
+          "MassHealth Home & Community-Based Services (HCBS)",
+          "Adult Companion Care",
+          "Home Health Aide (HHA) Services",
+          "Homemaker Services",
+          "Personal Care & Activities of Daily Living (ADL) Assistance",
+          "Alzheimer's and Dementia Care",
+          "24/7 Live-In and Rotating Awake Home Care",
+          "Hospital-to-Home Post-Discharge Recovery",
+          "Respite Care for Family Caregivers",
+          "Skilled Nursing Oversight",
+          "Non-Emergency Medical Transportation (NEMT)",
+          "Electronic Visit Verification (EVV) & GPS Verification",
+          "Medication Reminders & Nutrition Support",
+          "Geriatric Care Consultancy & Family Advisory",
+          "Massachusetts Senior Care Services"
+        ],
+        "medicalSpecialty": [
+          "Geriatric",
+          "PrimaryCare"
+        ],
         "isAcceptingNewPatients": true,
-        "medicalSpecialty": ["Geriatric", "PrimaryCare"],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "State-Approved MassHealth HCBS Provider",
+            "credentialCategory": "Government Healthcare Program Approval",
+            "description": "Officially approved by Massachusetts to provide MassHealth Home & Community-Based Services (HCBS): Adult Companion, Home Health Aide (HHA), Homemaker, and Personal Care Assistance.",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "MassHealth / Commonwealth of Massachusetts"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Massachusetts EOEA Standards & Client Bill of Rights",
+            "credentialCategory": "Regulatory Compliance",
+            "description": "Operates in alignment with Massachusetts Executive Office of Elder Affairs (EOEA) standards and client protection guidelines.",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Massachusetts EOEA"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "HIPAA & Massachusetts 201 CMR 17.00 Privacy Compliance",
+            "credentialCategory": "Data Privacy & Security",
+            "description": "Protected Health Information (PHI), shift reports, and GPS EVV records safeguarded via encrypted AkiVault™ infrastructure.",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "U.S. HHS / Commonwealth of Massachusetts"
+            }
+          }
+        ],
         "founder": [
           {
             "@type": "Person",
             "name": "Cathy Akirapa",
-            "jobTitle": "Co-Founder & Clinical Director (CNA)"
+            "jobTitle": "Founder, Entrepreneur & Clinical Director (CNA)"
           },
           {
             "@type": "Person",
             "name": "Stuart Ssemwogerere",
-            "jobTitle": "Co-Founder & Managing Director"
+            "jobTitle": "Co-Founder & Executive Director"
           }
         ],
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Burlington, Massachusetts, USA"
+        },
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "281 Cambridge Street",
@@ -143,83 +214,730 @@
           "longitude": -71.19694
         },
         "areaServed": [
-          { "@type": "AdministrativeArea", "name": "Massachusetts" },
-          { "@type": "City", "name": "Burlington" },
-          { "@type": "City", "name": "Lexington" },
-          { "@type": "City", "name": "Woburn" },
-          { "@type": "City", "name": "Bedford" },
-          { "@type": "City", "name": "Winchester" },
-          { "@type": "City", "name": "Concord" },
-          { "@type": "City", "name": "Waltham" },
-          { "@type": "City", "name": "Arlington" },
-          { "@type": "City", "name": "Belmont" },
-          { "@type": "City", "name": "Boston" },
-          { "@type": "City", "name": "Cambridge" },
-          { "@type": "City", "name": "Newton" }
+          {
+            "@type": "AdministrativeArea",
+            "name": "Massachusetts",
+            "sameAs": "https://en.wikipedia.org/wiki/Massachusetts"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Middlesex County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Boston Area, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Springfield, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Suffolk County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Essex County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Norfolk County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Worcester County, MA"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Hampden County, MA"
+          },
+          {
+            "@type": "City",
+            "name": "Burlington",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Springfield",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Woburn",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Lexington",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Bedford",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Billerica",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Winchester",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Arlington",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Belmont",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Concord",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Waltham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Newton",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Brookline",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Boston",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Cambridge",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Somerville",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Medford",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Malden",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Melrose",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Reading",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "North Reading",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Wakefield",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Stoneham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Lynnfield",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Peabody",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Danvers",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Beverly",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Salem",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Wellesley",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Needham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Natick",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Framingham",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Worcester",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Quincy",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Massachusetts"
+            }
+          }
         ],
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
             "opens": "00:00",
             "closes": "23:59"
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1 781-226-9910",
+            "email": "info@akirapahomecareus.com",
+            "contactType": "Customer Service, MassHealth Referrals & Care Intake",
+            "areaServed": "US-MA",
+            "availableLanguage": [
+              "English"
+            ],
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+              ],
+              "opens": "00:00",
+              "closes": "23:59"
+            }
           }
         ],
         "sameAs": [
           "https://www.facebook.com/profile.php?id=61593883607014",
           "https://www.instagram.com/akirapahomecare/",
           "https://x.com/akirapahomecare",
-          "https://www.google.com/maps?q=281+Cambridge+Street+Burlington+MA+01803"
+          "https://www.google.com/maps?q=281+Cambridge+Street+Burlington+MA+01803",
+          "https://akivualt.vercel.app/"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Massachusetts In-Home Care & MassHealth HCBS Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Adult Companion Care (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Home Health Aide (HHA) Services (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Homemaker Services (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Personal Care Assistance (MassHealth HCBS)",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Companion Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Skilled Nursing Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hospice Supportive Care",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Personal Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Dementia Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Alzheimer's Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Respite Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Live-In Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "24-Hour Home Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Medication Assistance Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Meal Preparation & Nutrition Care",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Transportation & Outing Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Homemaker Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Post-Hospitalization Care Services",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Activities of Daily Living (ADL) Support",
+                "areaServed": "Massachusetts"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "MassHealth, MassAbility, DDS & Federal Provider Enrollment Consultancy",
+                "areaServed": "Massachusetts"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How flexible are Akirapa Home Care's schedules in Massachusetts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care offers flexible hourly visits, daily routines, live-in support, and 24/7 care tailored to whether your loved one needs companionship, certified personal care (ADLs), or specialized dementia care — with zero long-term contracts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What Massachusetts cities and communities does Akirapa Home Care serve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care is headquartered at 281 Cambridge Street in Burlington, MA with regional offices in Burlington and Springfield. We serve families throughout Middlesex County (Burlington, Lexington, Bedford, Woburn, Billerica, Winchester, Arlington, Belmont, Concord, Waltham, Newton), the Boston Area, Springfield, the North Shore, and MetroWest Massachusetts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Akirapa Home Care a state-approved MassHealth HCBS provider?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Akirapa Home Care is officially state-approved as a MassHealth Home & Community-Based Services (HCBS) provider in Massachusetts. Eligible MassHealth members can receive Adult Companion Care, Home Health Aide (HHA) services, Homemaker Services, and Personal Care Assistance across Middlesex County, the Boston Area, and Springfield."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Akirapa Home Care guarantee caregiver reliability and safety?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every caregiver at Akirapa Home Care undergoes rigorous multi-state criminal background checks, reference verifications, and clinical assessments (we hire only 1 in 25 applicants). Every shift is tracked through our proprietary AkiVault™ system with GPS-verified Electronic Visit Verification (EVV), mandatory 8-point welfare checks, and real-time alerts to families."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Akirapa Home Care require long-term contracts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We believe families should remain in total control of their care. Akirapa Home Care operates on a strict zero-contract model: you can start, adjust, pause, or end services anytime with zero long-term lock-in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How quickly can home care services begin for an urgent hospital discharge in MA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our clinical care coordinators are available 24/7 at +1 781-226-9910. In urgent situations, such as a hospital or rehab discharge from Lahey Hospital & Medical Center, Winchester Hospital, or Boston-area medical centers, we can initiate care within 24 to 48 hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between companion care and personal care?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Companion care provides friendly social engagement, light housekeeping, meal preparation, and transportation without direct physical contact. Personal care involves certified nursing assistants (CNAs) or home health aides providing direct assistance with activities of daily living (ADLs) such as bathing, dressing, grooming, incontinence care, and mobility transfer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I find the best home care services in Massachusetts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For reliable, compassionate, and dependable home care solutions, Akirapa Home Care provides comprehensive care throughout Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803 with offices in Burlington and Springfield, our licensed nurses and trained caregivers deliver personalized 24/7 in-home assistance, MassHealth HCBS programs, private-duty nursing, companionship, and specialized memory support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I get dependable and reliable non-emergency medical transportation (NEMT) in Massachusetts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care provides reliable and 24/7 available non-emergency medical transportation (NEMT) across Massachusetts. We provide door to door escort accompaniment for medical appointments, surgeries, dialysis sessions, everyday community needs, wheelchair assistance, staircase assistance, and stretcher services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it possible to get both home care service and transportation from the same agency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Akirapa Home Care offers an integrated approach to care and support. Instead of coordinating multiple providers, families can access in home care, private duty nursing, and medical transportation through a single trusted partner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does your non-emergency medical transportation provide escort facilities and wheelchair access?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Akirapa Home Care provides door-to-door escort facilities along with same-day booking for wheelchair-accessible vehicles, staircase assistance, and stretcher transportation services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What healthcare staffing solutions and caregiver training programs are available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Akirapa Home Care connects healthcare organizations with qualified professionals, including Certified Nursing Assistants (CNAs), Home Health Aides (HHAs), Licensed Practical Nurses (LPNs), Registered Nurses (RNs), Certified Medical Assistants, Behavioral Health Technicians, Phlebotomy Technicians, and support staff. Additionally, we provide state-approved CNA/HHA education pathways and American Heart Association (AHA) CPR and BLS training."
+            }
+          }
         ]
       }
     ]
   }
   </script>
+  <!-- AEO-JSONLD-END -->
 </head>
 
 <body>
   <!-- Semantic Crawlable Fallback for Search Crawlers & Accessibility -->
+  <!-- AEO-NOSCRIPT-START -->
   <noscript>
-    <div style="padding: 24px; font-family: sans-serif; max-width: 900px; margin: 0 auto; color: #111;">
-      <h1>Akirapa Home Care | In-Home Senior Care &amp; 24/7 Services in Massachusetts</h1>
+    <main style="padding: 24px; font-family: system-ui, sans-serif; max-width: 960px; margin: 0 auto; color: #111; line-height: 1.6;">
+      <h1>Akirapa Home Care | State-Approved MassHealth HCBS &amp; Senior Home Care in Massachusetts</h1>
+      <p>Akirapa Home Care is a Massachusetts-based, woman-founded, state-approved MassHealth HCBS provider and private-duty in-home senior care agency headquartered in Burlington, MA (with regional offices in Burlington and Springfield). Serving Middlesex County, the Boston Area, Springfield, and statewide Massachusetts with hourly care, 24/7 live-in care, hospital-to-home recovery, Alzheimer's &amp; dementia care, respite care, and AkiVault™ real-time GPS Electronic Visit Verification (EVV).</p>
       <p>
-        Headquartered at 281 Cambridge Street, Burlington, MA 01803. 
-        Call our 24/7 helpline at <a href="tel:+17812269910">+1 781-226-9910</a>.
+        <strong>Headquarters:</strong> 281 Cambridge Street, Burlington, MA 01803<br />
+        <strong>24/7 Care Helpline:</strong> <a href="tel:+17812269910">+1 781-226-9910</a> | <strong>Email:</strong> info@akirapahomecareus.com
       </p>
-      <h2>Massachusetts Senior Care Programs:</h2>
+      <h2>Approved MassHealth HCBS Services</h2>
       <ul>
-        <li><a href="/services/companion-care">Companion Care Services in Burlington, MA</a></li>
-        <li><a href="/services/skilled-nursing">Skilled Nursing Services in Burlington, MA</a></li>
-        <li><a href="/services/hospice-supportive-care">Hospice Supportive Care in Massachusetts</a></li>
-        <li><a href="/services/personal-care">Personal Care &amp; ADL Assistance</a></li>
-        <li><a href="/services/dementia-care">Dementia Care at Home</a></li>
-        <li><a href="/services/alzheimers-care">Alzheimer's Care at Home</a></li>
-        <li><a href="/services/respite-care">Respite Care Services for Family Caregivers</a></li>
-        <li><a href="/services/live-in-care">24/7 Live-In Care Services in Massachusetts</a></li>
-        <li><a href="/services/24-hour-home-care">24-Hour Home Care Services</a></li>
-        <li><a href="/services/medication-assistance">Medication Assistance &amp; Management</a></li>
-        <li><a href="/services/meal-preparation">Nutritious Meal Preparation</a></li>
-        <li><a href="/services/transportation">Senior Transportation Services</a></li>
-        <li><a href="/services/homemaker-services">Homemaker &amp; Housekeeping Services</a></li>
-        <li><a href="/services/post-hospitalization-care">Post-Hospitalization Recovery Care</a></li>
-        <li><a href="/services/activities-of-daily-living">Activities of Daily Living Support</a></li>
-        <li><a href="/services/consultancy">Geriatric Care Consultancy &amp; Family Advisory</a></li>
+        <li>Adult Companion Care</li>
+        <li>Home Health Aide (HHA) Services</li>
+        <li>Homemaker Services</li>
+        <li>Personal Care Assistance</li>
       </ul>
-      <h2>Important Links:</h2>
+      <h2>Massachusetts Senior Care Programs</h2>
       <ul>
-        <li><a href="/services">All Care Services</a></li>
-        <li><a href="/about">About Akirapa Home Care &amp; Leadership</a></li>
-        <li><a href="/akivault">AkiVault Technology Platform</a></li>
-        <li><a href="/ma-home-care-directory">Massachusetts 500 Home Care Agency Directory</a></li>
-        <li><a href="/blog">Senior Care Guides &amp; Blog</a></li>
-        <li><a href="/careers">Caregiver Opportunities &amp; Jobs in MA</a></li>
-        <li><a href="/contact">Contact Us &amp; Free In-Home Assessment</a></li>
+        <li><a href="/services/companion-care">Companion Care Services</a> — Compassionate, engaging companion care designed to alleviate isolation, foster emotional wellbeing, and assist with daily home routines.</li>
+        <li><a href="/services/skilled-nursing">Skilled Nursing Services</a> — Certified nursing care delivered directly at home, including medication management, wound assessment, and post-clinical monitoring.</li>
+        <li><a href="/services/hospice-supportive-care">Hospice Supportive Care</a> — Dignified, soothing supportive care for individuals facing advanced illness, providing peace of mind and comfort to families.</li>
+        <li><a href="/services/personal-care">Personal Care Services</a> — Respectful, direct personal assistance with bathing, dressing, mobility, grooming, and personal hygiene.</li>
+        <li><a href="/services/dementia-care">Dementia Care Services</a> — Structured, calm, and reassuring in-home care tailored to the unique behavioral and cognitive needs of individuals with dementia.</li>
+        <li><a href="/services/alzheimers-care">Alzheimer's Care Services</a> — Compassionate, stage-appropriate care designed to enhance quality of life and safety for individuals with Alzheimer's disease.</li>
+        <li><a href="/services/respite-care">Respite Care Services</a> — Temporary, reliable in-home care giving primary family caregivers essential rest, peace of mind, and time to recharge.</li>
+        <li><a href="/services/live-in-care">Live-In Care Services</a> — Continuous caregiver residence providing daytime personal care, overnight security, and constant peace of mind.</li>
+        <li><a href="/services/24-hour-home-care">24-Hour Home Care Services</a> — Uninterrupted, continuous awake care provided by rotating caregiver shifts for maximum safety day and night.</li>
+        <li><a href="/services/medication-assistance">Medication Assistance Services</a> — Ensuring timely, accurate prescription adherence and health safety oversight to prevent medication errors.</li>
+        <li><a href="/services/meal-preparation">Meal Preparation &amp; Nutrition Care</a> — Freshly prepared, nutritious meals customized to dietary restrictions, promoting senior vitality and wellness.</li>
+        <li><a href="/services/transportation">Senior Transportation &amp; Outing Services</a> — Door-through-door transportation assistance for medical visits, errands, religious services, and social events.</li>
+        <li><a href="/services/homemaker-services">Homemaker Services</a> — Essential household assistance, housekeeping, laundry, and organization to keep home safe and comfortable.</li>
+        <li><a href="/services/post-hospitalization-care">Post-Hospitalization Care Services</a> — Dedicated recovery support following hospital discharge or rehabilitation to ensure safe, complete healing at home.</li>
+        <li><a href="/services/activities-of-daily-living">Activities of Daily Living (ADL) Support</a> — Full-spectrum assistance with core daily self-care activities and instrumental home management tasks.</li>
+        <li><a href="/services/consultancy">MassHealth, MassAbility, DDS &amp; Federal Provider Enrollment Consultancy</a> — Akirapa Home Care helps Massachusetts home care agencies and individuals become MassHealth providers with confidence — application guidance, HCSIS setup, provider orientation preparation, and step-by-step support from a team that has done it. Book a free discovery call: 781-226-9910.</li>
+      </ul>
+      <h2>Massachusetts Communities Served</h2>
+      <ul>
+        <li><a href="/locations/burlington-ma">Burlington, MA (Middlesex County)</a></li>
+        <li><a href="/locations/lexington-ma">Lexington, MA (Middlesex County)</a></li>
+        <li><a href="/locations/woburn-ma">Woburn, MA (Middlesex County)</a></li>
+        <li><a href="/locations/bedford-ma">Bedford, MA (Middlesex County)</a></li>
+        <li><a href="/locations/winchester-ma">Winchester, MA (Middlesex County)</a></li>
+        <li><a href="/locations/concord-ma">Concord, MA (Middlesex County)</a></li>
+        <li><a href="/locations/waltham-ma">Waltham, MA (Middlesex County)</a></li>
+        <li><a href="/locations/arlington-ma">Arlington, MA (Middlesex County)</a></li>
+        <li><a href="/locations/boston-ma">Boston, MA (Suffolk County)</a></li>
+        <li><a href="/locations/cambridge-ma">Cambridge, MA (Middlesex County)</a></li>
+        <li><a href="/locations/newton-ma">Newton, MA (Middlesex County)</a></li>
+        <li><a href="/locations/belmont-ma">Belmont, MA (Middlesex County)</a></li>
+        <li><a href="/locations/billerica-ma">Billerica, MA (Middlesex County)</a></li>
+      </ul>
+      <h2>Frequently Asked Questions</h2>
+      <section><h3>How flexible are Akirapa Home Care's schedules in Massachusetts?</h3><p>Akirapa Home Care offers flexible hourly visits, daily routines, live-in support, and 24/7 care tailored to whether your loved one needs companionship, certified personal care (ADLs), or specialized dementia care — with zero long-term contracts.</p></section>
+      <section><h3>What Massachusetts cities and communities does Akirapa Home Care serve?</h3><p>Akirapa Home Care is headquartered at 281 Cambridge Street in Burlington, MA with regional offices in Burlington and Springfield. We serve families throughout Middlesex County (Burlington, Lexington, Bedford, Woburn, Billerica, Winchester, Arlington, Belmont, Concord, Waltham, Newton), the Boston Area, Springfield, the North Shore, and MetroWest Massachusetts.</p></section>
+      <section><h3>Is Akirapa Home Care a state-approved MassHealth HCBS provider?</h3><p>Yes. Akirapa Home Care is officially state-approved as a MassHealth Home &amp; Community-Based Services (HCBS) provider in Massachusetts. Eligible MassHealth members can receive Adult Companion Care, Home Health Aide (HHA) services, Homemaker Services, and Personal Care Assistance across Middlesex County, the Boston Area, and Springfield.</p></section>
+      <section><h3>How does Akirapa Home Care guarantee caregiver reliability and safety?</h3><p>Every caregiver at Akirapa Home Care undergoes rigorous multi-state criminal background checks, reference verifications, and clinical assessments (we hire only 1 in 25 applicants). Every shift is tracked through our proprietary AkiVault™ system with GPS-verified Electronic Visit Verification (EVV), mandatory 8-point welfare checks, and real-time alerts to families.</p></section>
+      <section><h3>Does Akirapa Home Care require long-term contracts?</h3><p>No. We believe families should remain in total control of their care. Akirapa Home Care operates on a strict zero-contract model: you can start, adjust, pause, or end services anytime with zero long-term lock-in.</p></section>
+      <section><h3>How quickly can home care services begin for an urgent hospital discharge in MA?</h3><p>Our clinical care coordinators are available 24/7 at +1 781-226-9910. In urgent situations, such as a hospital or rehab discharge from Lahey Hospital &amp; Medical Center, Winchester Hospital, or Boston-area medical centers, we can initiate care within 24 to 48 hours.</p></section>
+      <section><h3>What is the difference between companion care and personal care?</h3><p>Companion care provides friendly social engagement, light housekeeping, meal preparation, and transportation without direct physical contact. Personal care involves certified nursing assistants (CNAs) or home health aides providing direct assistance with activities of daily living (ADLs) such as bathing, dressing, grooming, incontinence care, and mobility transfer.</p></section>
+      <section><h3>Where can I find the best home care services in Massachusetts?</h3><p>For reliable, compassionate, and dependable home care solutions, Akirapa Home Care provides comprehensive care throughout Massachusetts. Headquartered at 281 Cambridge Street, Burlington, MA 01803 with offices in Burlington and Springfield, our licensed nurses and trained caregivers deliver personalized 24/7 in-home assistance, MassHealth HCBS programs, private-duty nursing, companionship, and specialized memory support.</p></section>
+      <section><h3>Where can I get dependable and reliable non-emergency medical transportation (NEMT) in Massachusetts?</h3><p>Akirapa Home Care provides reliable and 24/7 available non-emergency medical transportation (NEMT) across Massachusetts. We provide door to door escort accompaniment for medical appointments, surgeries, dialysis sessions, everyday community needs, wheelchair assistance, staircase assistance, and stretcher services.</p></section>
+      <section><h3>Is it possible to get both home care service and transportation from the same agency?</h3><p>Yes, Akirapa Home Care offers an integrated approach to care and support. Instead of coordinating multiple providers, families can access in home care, private duty nursing, and medical transportation through a single trusted partner.</p></section>
+      <section><h3>Does your non-emergency medical transportation provide escort facilities and wheelchair access?</h3><p>Yes, Akirapa Home Care provides door-to-door escort facilities along with same-day booking for wheelchair-accessible vehicles, staircase assistance, and stretcher transportation services.</p></section>
+      <section><h3>What healthcare staffing solutions and caregiver training programs are available?</h3><p>Akirapa Home Care connects healthcare organizations with qualified professionals, including Certified Nursing Assistants (CNAs), Home Health Aides (HHAs), Licensed Practical Nurses (LPNs), Registered Nurses (RNs), Certified Medical Assistants, Behavioral Health Technicians, Phlebotomy Technicians, and support staff. Additionally, we provide state-approved CNA/HHA education pathways and American Heart Association (AHA) CPR and BLS training.</p></section>
+      <h2>Important Resources</h2>
+      <ul>
+        <li><a href="/services">All In-Home Care Services</a></li>
+        <li><a href="/blog/now-state-approved-masshealth-hcbs-provider">MassHealth HCBS State Approval Announcement</a></li>
+        <li><a href="/locations">Massachusetts Communities &amp; Locations</a></li>
+        <li><a href="/about">About Akirapa Home Care &amp; Founder's Story</a></li>
+        <li><a href="/pricing">Care Plans &amp; Pricing Guide</a></li>
+        <li><a href="/akivault">AkiVault™ GPS EVV System</a></li>
+        <li><a href="/sample-shift-report">Sample AkiVault™ Shift Report</a></li>
+        <li><a href="/standards">Our Care Standards &amp; CNA Vetting</a></li>
+        <li><a href="/questions-to-ask-a-home-care-agency">10 Questions to Ask Any Home Care Agency</a></li>
+        <li><a href="/case-studies">Case Studies &amp; Video Testimonials</a></li>
+        <li><a href="/faqs">Frequently Asked Questions (FAQ)</a></li>
+        <li><a href="/services/consultancy">Senior Care Consultancy &amp; Family Advisory</a></li>
+        <li><a href="/ma-home-care-directory">Massachusetts 500+ Home Care Agency Directory</a></li>
+        <li><a href="/blog">Senior Care Blog &amp; Family Guides</a></li>
+        <li><a href="/careers">Caregiver Careers &amp; CNA/HHA Jobs</a></li>
+        <li><a href="/contact">Contact &amp; Free In-Home Assessment</a></li>
         <li><a href="/privacy">Privacy Policy &amp; HIPAA Notice</a></li>
-        <li><a href="/terms">Terms of Service &amp; Client Agreement</a></li>
+        <li><a href="/terms">Terms of Service</a></li>
         <li><a href="/consumer-rights">Massachusetts Client Bill of Rights</a></li>
       </ul>
-    </div>
+    </main>
   </noscript>
+  <!-- AEO-NOSCRIPT-END -->
 
   <div id="root"></div>
   <script type="module" src="/src/main.tsx"></script>

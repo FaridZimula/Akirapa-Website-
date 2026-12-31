@@ -24,8 +24,9 @@ async function run() {
   const { blogPosts } = await import('../src/data/blogPosts.ts');
   const { detailedServices } = await import('../src/data/detailedServicesData.ts');
   const { massachusettsLocations } = await import('../src/data/massachusettsLocations.ts');
+  const { SITE_CONFIG, homepageFaqs, buildFaqSchema } = await import('../src/data/siteAEO.ts');
 
-  console.log(`📊 Loaded: ${maCompetitors.length} competitors, ${blogPosts.length} blog posts, ${detailedServices.length} services, ${massachusettsLocations.length} locations.`);
+  console.log(`📊 Loaded: ${maCompetitors.length} competitors, ${blogPosts.length} blog posts, ${detailedServices.length} services, ${massachusettsLocations.length} locations, ${homepageFaqs.length} core FAQs.`);
 
   let pageCount = 0;
 
@@ -76,15 +77,40 @@ async function run() {
       html = html.replace('</head>', `${thumbnailTags}\n</head>`);
     }
 
-    // 7. Inject JSON-LD Schema scripts before </head>
-    if (jsonLdList && jsonLdList.length > 0) {
-      const jsonLdHtml = jsonLdList
-        .map(schema => `  <script type="application/ld+json">\n${JSON.stringify(schema, null, 2)}\n  </script>`)
-        .join('\n');
-      html = html.replace('</head>', `${jsonLdHtml}\n</head>`);
-    }
+    // 7. Inject WebPage (Speakable) + page-specific JSON-LD Schema scripts before </head>
+    const webPageSpeakableSchema = {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonical}#webpage`,
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": `${SITE_CONFIG.url}/#website` },
+      "about": { "@id": `${SITE_CONFIG.url}/#organization` },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", "h2", "h3", "p"]
+      },
+      "inLanguage": "en-US"
+    };
+    const allSchemas = [webPageSpeakableSchema, ...(jsonLdList || [])];
+    const jsonLdHtml = allSchemas
+      .map(schema => `  <script type="application/ld+json">\n${JSON.stringify(schema, null, 2)}\n  </script>`)
+      .join('\n');
+    html = html.replace('</head>', `${jsonLdHtml}\n</head>`);
 
-    // 8. Leave <div id="root"></div> empty so users don't see a pre-render flash before React mounts
+    // 8. Inject page-specific semantic HTML inside <noscript> so non-JS AI crawlers
+    // (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) read full real content while
+    // JS users see zero pre-render flash when React mounts into <div id="root">.
+    // Keep the comprehensive auto-synced AEO-NOSCRIPT block on the root homepage.
+    if (bodyHtml && !isRoot) {
+      const noscriptReplacement = `<!-- AEO-NOSCRIPT-START -->\n  <noscript>\n${bodyHtml}\n  </noscript>\n  <!-- AEO-NOSCRIPT-END -->`;
+      if (html.includes('<!-- AEO-NOSCRIPT-START -->')) {
+        html = html.replace(/<!-- AEO-NOSCRIPT-START -->[\s\S]*?<!-- AEO-NOSCRIPT-END -->/, noscriptReplacement);
+      } else {
+        html = html.replace(/<noscript>[\s\S]*?<\/noscript>/i, `<noscript>\n${bodyHtml}\n  </noscript>`);
+      }
+    }
 
     fs.writeFileSync(path.join(targetDir, 'index.html'), html, 'utf8');
     pageCount++;
@@ -1277,10 +1303,16 @@ async function run() {
   ];
 
   for (const page of corePages) {
+    const pageSchemas = [];
+    if (page.path === 'faqs') {
+      pageSchemas.push(buildFaqSchema(homepageFaqs));
+    }
     writePage(page.path, {
       title: page.title,
-      description: page.description,
+      description: page.path === '' ? SITE_CONFIG.shortSummary : page.description,
+      keywords: SITE_CONFIG.defaultKeywords,
       canonical: page.canonical,
+      jsonLdList: pageSchemas,
       bodyHtml: page.bodyHtml
     });
   }
@@ -1582,14 +1614,23 @@ ${videoBlogPosts.map(vp => {
     fs.copyFileSync(robotsSrc, path.join(distDir, 'robots.txt'));
   }
 
-  // Copy llms.txt and llms-full.txt to dist/ if not already copied
+  // Copy llms.txt, llms-full.txt, ai-knowledge.json, and .well-known/llms.txt to dist/
   const llmsSrc = path.join(publicDir, 'llms.txt');
   const llmsFullSrc = path.join(publicDir, 'llms-full.txt');
+  const aiKnowledgeSrc = path.join(publicDir, 'ai-knowledge.json');
+  const wellKnownLlmsSrc = path.join(publicDir, '.well-known', 'llms.txt');
   if (fs.existsSync(llmsSrc)) {
     fs.copyFileSync(llmsSrc, path.join(distDir, 'llms.txt'));
   }
   if (fs.existsSync(llmsFullSrc)) {
     fs.copyFileSync(llmsFullSrc, path.join(distDir, 'llms-full.txt'));
+  }
+  if (fs.existsSync(aiKnowledgeSrc)) {
+    fs.copyFileSync(aiKnowledgeSrc, path.join(distDir, 'ai-knowledge.json'));
+  }
+  if (fs.existsSync(wellKnownLlmsSrc)) {
+    fs.mkdirSync(path.join(distDir, '.well-known'), { recursive: true });
+    fs.copyFileSync(wellKnownLlmsSrc, path.join(distDir, '.well-known', 'llms.txt'));
   }
   const manifestSrc = path.join(publicDir, 'site.webmanifest');
   if (fs.existsSync(manifestSrc)) {

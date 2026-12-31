@@ -6,7 +6,8 @@
   "scripts": {
     "start": "vite",
     "dev": "vite",
-    "build": "node --max-old-space-size=4096 ./node_modules/vite/bin/vite.js build && node --experimental-strip-types scripts/generate-static-pages.mjs",
+    "aeo": "node --experimental-strip-types scripts/generate-aeo.mjs",
+    "build": "node --experimental-strip-types scripts/generate-aeo.mjs && node --max-old-space-size=4096 ./node_modules/vite/bin/vite.js build && node --experimental-strip-types scripts/generate-static-pages.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview"
